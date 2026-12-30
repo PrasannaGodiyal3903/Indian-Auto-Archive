@@ -1,0 +1,61 @@
+name: Indian Auto Archive — Market Data Refresh
+
+on:
+  schedule:
+    # Daily launch & news discovery (02:00 UTC)
+    - cron: "0 2 * * *"
+    # Weekly manufacturer catalogue, price & variant check (Monday 03:00 UTC)
+    - cron: "0 3 * * 1"
+    # Monthly full catalogue audit (1st of month 04:00 UTC)
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Refresh mode"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - weekly
+          - monthly
+
+jobs:
+  refresh-market-data:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: indian-auto-archive
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: indian-auto-archive/package-lock.json
+      - run: npm ci
+      - name: Determine refresh mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "val=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 4 1 * *" ]; then
+            echo "val=monthly" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 3 * * 1" ]; then
+            echo "val=weekly" >> $GITHUB_OUTPUT
+          else
+            echo "val=daily" >> $GITHUB_OUTPUT
+          fi
+      - name: Run market refresh pipeline (proposals only)
+        run: node scripts/market-refresh.mjs --mode=${{ steps.mode.outputs.val }}
+      - name: Run catalog & gallery audits
+        if: steps.mode.outputs.val == 'monthly'
+        run: |
+          node scripts/audit-catalog.cjs
+          node scripts/audit-image-resolution.cjs
+          node scripts/build_overhaul_audits.cjs
+      - name: Commit proposed updates for human review
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(market): refresh proposed updates (${{ steps.mode.outputs.val }})"
+          file_pattern: "indian-auto-archive/src/data/market/proposed-updates.json"

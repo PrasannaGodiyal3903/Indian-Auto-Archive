@@ -1,0 +1,603 @@
+{
+  "referenceDate": "2026-12-29",
+  "totalLaunchRecords": 16,
+  "byStatus": {
+    "Launched": 9,
+    "Discontinued": 3,
+    "Upcoming": 2,
+    "Price Revised": 1,
+    "Announced": 1
+  },
+  "byCategory": {
+    "Electric vehicle launches": 3,
+    "Newly launched": 1,
+    "New variants": 2,
+    "Facelifts": 1,
+    "New generations": 2,
+    "Discontinued models": 3,
+    "Upcoming launches": 2,
+    "Price revisions": 1,
+    "Recently announced": 1
+  },
+  "records": [
+    {
+      "id": "lnch-honda-alpha-2026",
+      "manufacturer": "Honda",
+      "manufacturerSlug": "honda",
+      "modelName": "Alpha",
+      "vehicleSlug": "alpha",
+      "modelYear": 2026,
+      "category": "Electric vehicle launches",
+      "categories": [
+        "Newly launched",
+        "Electric vehicle launches"
+      ],
+      "announcementDate": "2026-12-02",
+      "revealDate": "2026-12-02",
+      "bookingStartDate": "2026-12-02",
+      "launchDate": "2026-12-02",
+      "deliveryStartDate": "2027-01",
+      "startingPriceLabel": "₹18.99 Lakh (outright) / ₹10.89 Lakh + ₹3.89/km BaaS",
+      "powertrain": "Electric (51.3 kWh LFP · 162.26 bhp / 196 Nm · FWD)",
+      "keySpecs": [
+        "502 km ARAI claimed range",
+        "90 kW DC fast charge (15–80% in ~32 min)",
+        "Core / Pro / Ultra trims",
+        "Level-2 ADAS, 6 airbags, 360° camera, 12.9-inch screen"
+      ],
+      "summary": "Honda's first battery-electric vehicle for India, locally built at Tapukara, Rajasthan for domestic sales and export. Bookings open at ₹21,000; deliveries begin January 2027.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "Honda Cars India — Official Press Release",
+          "url": "https://www.hondacarindia.com/",
+          "publishedDate": "2026-12-02"
+        },
+        {
+          "title": "CarDekho — Honda Alpha India Launch",
+          "url": "https://www.cardekho.com/",
+          "publishedDate": "2026-12-02"
+        },
+        {
+          "title": "CarWale — Honda Alpha Specifications",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026-12-02"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-jsw-combat-2026",
+      "manufacturer": "JSW Motors",
+      "manufacturerSlug": "jsw-motors",
+      "modelName": "Combat",
+      "vehicleSlug": "combat",
+      "modelYear": 2026,
+      "category": "Newly launched",
+      "categories": [
+        "Newly launched",
+        "New generations"
+      ],
+      "announcementDate": "2026-12-05",
+      "revealDate": "2026-12-05",
+      "bookingStartDate": "2026-12-05",
+      "launchDate": "2026-12",
+      "deliveryStartDate": "2027-01",
+      "startingPriceLabel": "₹40.99 Lakh – ₹42.99 Lakh (ex-showroom introductory)",
+      "powertrain": "Plug-in Hybrid (1.5T petrol + dual motor + 18.4 kWh LFP)",
+      "keySpecs": [
+        "354 bhp / 590 Nm combined output",
+        "89 km EV-only range (ARAI); 1,100+ km combined",
+        "JX5 (₹40.99 L) and JX7 (₹42.99 L)",
+        "Level-2+ ADAS, 540° camera, 205 mm ground clearance, 580 L boot"
+      ],
+      "summary": "Debut model from JSW Group's standalone passenger vehicle brand (separate from JSW MG Motor India), built at Chhatrapati Sambhajinagar, Maharashtra as India's first locally manufactured dual-motor PHEV SUV.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "Autocar India — JSW Combat Debut",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2026-12"
+        },
+        {
+          "title": "CarWale — JSW Combat Specifications",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026-12"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-mahindra-xev-9e-stiluxe-2026",
+      "manufacturer": "Mahindra",
+      "manufacturerSlug": "mahindra",
+      "modelName": "XEV 9e STILUXE",
+      "vehicleSlug": "xev-9e",
+      "modelYear": 2026,
+      "category": "New variants",
+      "categories": [
+        "New variants",
+        "Electric vehicle launches"
+      ],
+      "announcementDate": "2026-12",
+      "revealDate": "2026-12",
+      "launchDate": "2026-12",
+      "startingPriceLabel": "₹22.75 Lakh – ₹32.19 Lakh (ex-showroom)",
+      "powertrain": "Electric (70 kWh & 79 kWh packs · INGLO)",
+      "keySpecs": [
+        "Restructured into ONE, TWO, THREE, and FOUR trims",
+        "79 kWh pack rated ~676 km claimed (500+ km real-world)",
+        "20–80% DC fast charge in ~20 min",
+        "Ventilated rear Boss Mode, Chestnut Brown cabin, SixthSense Drive OTA (Apr 2027)"
+      ],
+      "summary": "Mahindra restructured its flagship electric coupe-SUV lineup in December 2026 into the STILUXE series featuring new interior luxury trims, satin colours, and Gemini-backed TEQ_Talk suite.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "Mahindra Official Press Release — XEV 9e STILUXE",
+          "url": "https://auto.mahindra.com/",
+          "publishedDate": "2026-12"
+        },
+        {
+          "title": "CarDekho — XEV 9e STILUXE Range",
+          "url": "https://www.cardekho.com/",
+          "publishedDate": "2026-12"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-vw-virtus-facelift-2026",
+      "manufacturer": "Volkswagen",
+      "manufacturerSlug": "volkswagen",
+      "modelName": "Virtus Facelift",
+      "vehicleSlug": "virtus",
+      "modelYear": 2026,
+      "category": "Facelifts",
+      "categories": [
+        "Newly launched",
+        "Facelifts"
+      ],
+      "announcementDate": "2026-12-11",
+      "revealDate": "2026-12-11",
+      "launchDate": "2026-12-11",
+      "deliveryStartDate": "2027-01",
+      "startingPriceLabel": "₹10.80 Lakh – ₹19.70 Lakh (ex-showroom, estimated)",
+      "powertrain": "1.0L TSI (6MT / new 8AT) · 1.5L TSI EVO (DSG)",
+      "keySpecs": [
+        "New 8-speed torque converter AT replaces 6AT on 1.0 TSI",
+        "Level-2 ADAS & 360° camera",
+        "10.25-inch digital driver cluster & rear-seat massage",
+        "All-four-wheel disc brakes on 1.5L variants"
+      ],
+      "summary": "Comprehensive December 2026 refresh to Volkswagen's India 2.0 sedan with revised bumpers, Chrome & Sport themes, Level-2 ADAS, and a new 8-speed automatic gearbox.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "carandbike — VW Virtus Facelift Launch",
+          "url": "https://www.carandbike.com/",
+          "publishedDate": "2026-12-11"
+        },
+        {
+          "title": "V3Cars — Virtus Facelift Updates",
+          "url": "https://www.v3cars.com/",
+          "publishedDate": "2026-12"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-maruti-evitara-2026",
+      "manufacturer": "Maruti Suzuki",
+      "manufacturerSlug": "maruti-suzuki",
+      "modelName": "e Vitara",
+      "vehicleSlug": "e-vitara",
+      "modelYear": 2026,
+      "category": "Electric vehicle launches",
+      "categories": [
+        "Newly launched",
+        "Electric vehicle launches"
+      ],
+      "announcementDate": "2025",
+      "launchDate": "2026-12",
+      "startingPriceLabel": "Not officially disclosed (see Maruti Suzuki India)",
+      "powertrain": "Battery Electric (500+ km claimed class)",
+      "keySpecs": [
+        "Maruti Suzuki's first mainstream mass-market EV",
+        "Dedicated electric SUV architecture"
+      ],
+      "summary": "Maruti Suzuki's debut mainstream battery-electric SUV entered the Indian market in December 2026, targeting rivals such as the Hyundai Creta Electric, Honda Alpha, and Mahindra BE lineup.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "CarDekho — Maruti Suzuki e Vitara",
+          "url": "https://www.cardekho.com/",
+          "publishedDate": "2026-12"
+        },
+        {
+          "title": "CarWale — Maruti e Vitara Launch",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026-12"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-mercedes-glc-electric-2026",
+      "manufacturer": "Mercedes-Benz",
+      "manufacturerSlug": "mercedes-benz",
+      "modelName": "GLC Electric (GLC 400 4MATIC)",
+      "vehicleSlug": "glc-electric",
+      "modelYear": 2026,
+      "category": "Electric vehicle launches",
+      "categories": [
+        "Newly launched",
+        "Electric vehicle launches"
+      ],
+      "revealDate": "2026-11",
+      "launchDate": "2026-11",
+      "startingPriceLabel": "₹78.50 Lakh (ex-showroom)",
+      "powertrain": "Dual-Motor AWD EV (94 kWh · 483 bhp / 800 Nm)",
+      "keySpecs": [
+        "711 km WLTP range (800V architecture)",
+        "330 kW DC fast charge (10–80% in ~22 min)",
+        "0–100 km/h in 4.3 s; 570 L boot + 128 L frunk",
+        "Locally assembled at Chakan, Pune"
+      ],
+      "summary": "Mercedes-Benz's locally assembled GLC 400 4MATIC electric SUV arrived in November 2026 with MBUX Hyperscreen, AMG Line pack, 9 airbags, and Level-2 ADAS.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "CarWale — Mercedes-Benz GLC Electric",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026-11"
+        },
+        {
+          "title": "EVIndia — GLC 400 4MATIC Launch",
+          "url": "https://evindia.online/",
+          "publishedDate": "2026-11"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-tata-aeris-2026",
+      "manufacturer": "Tata Motors",
+      "manufacturerSlug": "tata",
+      "modelName": "Aeris",
+      "vehicleSlug": "aeris",
+      "modelYear": 2026,
+      "category": "New generations",
+      "categories": [
+        "Newly launched",
+        "New generations"
+      ],
+      "launchDate": "2026-09-25",
+      "startingPriceLabel": "₹5.29 Lakh – ₹9.74 Lakh (ex-showroom)",
+      "powertrain": "1.2L Petrol & 1.2L iCNG (5MT / 5AMT)",
+      "keySpecs": [
+        "Replaced Tata Tigor in the private passenger segment",
+        "5 trims: Smart, Pure, Pure Plus, Creative, Accomplished",
+        "419 L boot, 10.25-inch touchscreen, ventilated seats, 360° camera",
+        "6 airbags & ESP standard"
+      ],
+      "summary": "All-new sub-4m compact sedan launched September 25, 2026, replacing the discontinued Tata Tigor for private buyers while the Tigor architecture shifted to Xpres fleet sales.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "V3Cars — Tata Aeris Launch & Prices",
+          "url": "https://www.v3cars.com/",
+          "publishedDate": "2026-09-25"
+        },
+        {
+          "title": "Autocar India — Tata Aeris Specs",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2026-09"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-tata-tigor-discontinued-2026",
+      "manufacturer": "Tata Motors",
+      "manufacturerSlug": "tata",
+      "modelName": "Tigor (Private Passenger Line)",
+      "vehicleSlug": "tigor",
+      "modelYear": 2025,
+      "category": "Discontinued models",
+      "categories": [
+        "Discontinued models"
+      ],
+      "launchDate": "2026-09",
+      "startingPriceLabel": "Discontinued (replaced by Tata Aeris)",
+      "powertrain": "1.2L Revotron Petrol / iCNG",
+      "keySpecs": [
+        "Private retail line ended September 2026",
+        "Fleet/commercial platform continues separately as Tata Xpres / Xpres-T EV"
+      ],
+      "summary": "Tata Motors retired the Tigor nameplate from personal retail in September 2026 to eliminate fleet overlap. Personal buyers moved to the new Tata Aeris; fleet operators remain served by Xpres.",
+      "launchStatus": "Discontinued",
+      "sourceLinks": [
+        {
+          "title": "carandbike — Tigor Replaced by Aeris",
+          "url": "https://www.carandbike.com/",
+          "publishedDate": "2026-09"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-maruti-ignis-discontinued-2026",
+      "manufacturer": "Maruti Suzuki",
+      "manufacturerSlug": "maruti-suzuki",
+      "modelName": "Ignis",
+      "vehicleSlug": "ignis",
+      "modelYear": 2025,
+      "category": "Discontinued models",
+      "categories": [
+        "Discontinued models"
+      ],
+      "launchDate": "2026-04",
+      "startingPriceLabel": "Discontinued (April 2026)",
+      "powertrain": "1.2L K12 Petrol",
+      "keySpecs": [
+        "Phased out from Nexa lineup after ~9-year run",
+        "Declining sub-2,000 monthly sales and lack of CNG/6-airbag update"
+      ],
+      "summary": "Maruti Suzuki quietly discontinued the Ignis from Nexa dealerships in April 2026, focusing compact volumes on the Fronx and Baleno.",
+      "launchStatus": "Discontinued",
+      "sourceLinks": [
+        {
+          "title": "V3Cars — Maruti Ignis Discontinued",
+          "url": "https://www.v3cars.com/",
+          "publishedDate": "2026-04"
+        },
+        {
+          "title": "Spinny — Discontinued Cars India 2026",
+          "url": "https://www.spinny.com/",
+          "publishedDate": "2026-04"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-maruti-ciaz-discontinued-2025",
+      "manufacturer": "Maruti Suzuki",
+      "manufacturerSlug": "maruti-suzuki",
+      "modelName": "Ciaz",
+      "vehicleSlug": "ciaz",
+      "modelYear": 2024,
+      "category": "Discontinued models",
+      "categories": [
+        "Discontinued models"
+      ],
+      "launchDate": "2025",
+      "startingPriceLabel": "Discontinued (2025)",
+      "powertrain": "1.5L K15 Smart Hybrid Petrol",
+      "keySpecs": [
+        "Production ended early 2025",
+        "Maruti exited the traditional mid-size sedan segment"
+      ],
+      "summary": "Maruti Suzuki ended Ciaz production in early 2025 amid shrinking mid-size sedan demand and lack of generational updates.",
+      "launchStatus": "Discontinued",
+      "sourceLinks": [
+        {
+          "title": "Autocar India — Maruti Ciaz Discontinued",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2025"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-mahindra-beacon-2027",
+      "manufacturer": "Mahindra",
+      "manufacturerSlug": "mahindra",
+      "modelName": "Beacon",
+      "vehicleSlug": "beacon",
+      "modelYear": 2027,
+      "category": "Upcoming launches",
+      "categories": [
+        "Upcoming launches",
+        "Recently announced",
+        "Electric vehicle launches"
+      ],
+      "announcementDate": "2026-12",
+      "revealDate": "2027-01-11",
+      "expectedLaunchDate": "2027",
+      "startingPriceLabel": "Not officially disclosed",
+      "powertrain": "Electric (INGLO platform · expected 70 / 79 kWh)",
+      "keySpecs": [
+        "Flagship 3-row 7-seater EV (>4.7 m length, codename BE.07)",
+        "Teased: frameless windows, soft-close doors, digital camera ORVMs",
+        "Official global reveal set for January 11, 2027"
+      ],
+      "summary": "Announced in December 2026 as Mahindra's upcoming flagship electric 7-seater SUV. NOT yet launched or on sale — scheduled for reveal on January 11, 2027.",
+      "launchStatus": "Upcoming",
+      "sourceLinks": [
+        {
+          "title": "Mahindra — Beacon Reveal Teaser",
+          "url": "https://auto.mahindra.com/",
+          "publishedDate": "2026-12"
+        },
+        {
+          "title": "CarWale — Mahindra Beacon Details",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026-12"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-tesla-model-y-2026-update",
+      "manufacturer": "Tesla",
+      "manufacturerSlug": "tesla",
+      "modelName": "Model Y (2026 Premium RWD & Model Y L)",
+      "vehicleSlug": "model-y",
+      "modelYear": 2026,
+      "category": "New variants",
+      "categories": [
+        "New variants",
+        "Electric vehicle launches",
+        "Price revisions"
+      ],
+      "launchDate": "2026",
+      "startingPriceLabel": "₹50.89 Lakh (RWD) · ₹61.99 Lakh (Model Y L AWD 6-seat)",
+      "powertrain": "Electric (RWD 500 km WLTP / AWD 6-seater)",
+      "keySpecs": [
+        "Tesla entered India officially in July 2025",
+        "16-inch touchscreen, Zen Grey cabin theme on refreshed RWD",
+        "Experience centres in Mumbai, New Delhi, and Gurugram"
+      ],
+      "summary": "Tesla updated its Indian Model Y range in 2026 with the refreshed Premium RWD (₹50.89 lakh) and 6-seat Model Y L Premium AWD (₹61.99 lakh).",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "CarWale — Tesla Model Y India 2026",
+          "url": "https://www.carwale.com/",
+          "publishedDate": "2026"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-vinfast-vf-mpv-7-price-2026",
+      "manufacturer": "VinFast",
+      "manufacturerSlug": "vinfast",
+      "modelName": "VF MPV 7",
+      "vehicleSlug": "vf-mpv-7",
+      "modelYear": 2026,
+      "category": "Price revisions",
+      "categories": [
+        "Price revisions",
+        "Electric vehicle launches"
+      ],
+      "launchDate": "2026",
+      "startingPriceLabel": "₹20.39 Lakh (ex-showroom, revised)",
+      "powertrain": "Electric (60.13 kWh · 201.2 bhp / 280 Nm · FWD)",
+      "keySpecs": [
+        "517 km ARAI-certified range",
+        "2,840 mm wheelbase, 3-row seating",
+        "10–70% DC fast charge in ~30 min (80 kW)"
+      ],
+      "summary": "VinFast's Thoothukudi-built 3-row electric MPV received price adjustments in 2026, positioned around ₹20.39 lakh ex-showroom.",
+      "launchStatus": "Price Revised",
+      "sourceLinks": [
+        {
+          "title": "VinFast India — Official VF MPV 7",
+          "url": "https://vinfastauto.in/",
+          "publishedDate": "2026"
+        },
+        {
+          "title": "CarDekho — VF MPV 7 Price",
+          "url": "https://www.cardekho.com/",
+          "publishedDate": "2026"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-tata-sierra-2025-2026",
+      "manufacturer": "Tata Motors",
+      "manufacturerSlug": "tata",
+      "modelName": "Sierra",
+      "vehicleSlug": "sierra",
+      "modelYear": 2026,
+      "category": "New generations",
+      "categories": [
+        "New generations",
+        "Newly launched"
+      ],
+      "revealDate": "2025-11-25",
+      "bookingStartDate": "2025-12",
+      "launchDate": "2025-11-25",
+      "deliveryStartDate": "2026-01",
+      "startingPriceLabel": "₹11.49 Lakh – ₹21.29 Lakh (ex-showroom)",
+      "powertrain": "1.5L NA Petrol / 1.5L Turbo Petrol / 1.5L Kryojet Diesel",
+      "keySpecs": [
+        "4,340 × 1,841 × 1,715 mm; 2,730 mm WB; 622 L boot",
+        "5-star Bharat NCAP & Global NCAP",
+        "Triple-screen dashboard, 12-speaker JBL Dolby Atmos"
+      ],
+      "summary": "Reborn iconic nameplate positioned between Curvv and Harrier. Announced November 25, 2025 with deliveries commencing January 2026.",
+      "launchStatus": "Launched",
+      "sourceLinks": [
+        {
+          "title": "Autocar India — Tata Sierra Launch",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2025-11-25"
+        },
+        {
+          "title": "RushLane — Tata Sierra Specs & Trims",
+          "url": "https://www.rushlane.com/",
+          "publishedDate": "2026"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-vinfast-vf5-vf3-upcoming",
+      "manufacturer": "VinFast",
+      "manufacturerSlug": "vinfast",
+      "modelName": "VF 5 & VF 3",
+      "vehicleSlug": "vf-5",
+      "modelYear": 2027,
+      "category": "Upcoming launches",
+      "categories": [
+        "Upcoming launches",
+        "Electric vehicle launches"
+      ],
+      "announcementDate": "2025",
+      "expectedLaunchDate": "2027",
+      "startingPriceLabel": "Not officially disclosed",
+      "powertrain": "Battery Electric (compact & micro-SUV)",
+      "keySpecs": [
+        "Previewed for India entry below VF 6",
+        "Compact urban electric hatch/micro-SUV positioning"
+      ],
+      "summary": "VinFast has previewed the affordable VF 5 hatchback and ultra-compact VF 3 to expand below the VF 6 in India during 2027.",
+      "launchStatus": "Upcoming",
+      "sourceLinks": [
+        {
+          "title": "Autocar India — VinFast India Roadmap",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2026"
+        },
+        {
+          "title": "ZigWheels — VinFast VF 3 / VF 5 Preview",
+          "url": "https://www.zigwheels.com/",
+          "publishedDate": "2026"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    },
+    {
+      "id": "lnch-honda-prelude-upcoming",
+      "manufacturer": "Honda",
+      "manufacturerSlug": "honda",
+      "modelName": "Prelude",
+      "modelYear": 2027,
+      "category": "Recently announced",
+      "categories": [
+        "Recently announced",
+        "Upcoming launches"
+      ],
+      "expectedLaunchDate": "2027",
+      "startingPriceLabel": "Not officially disclosed",
+      "powertrain": "2.0L Hybrid Coupe (CBU)",
+      "keySpecs": [
+        "Limited-number CBU performance hybrid coupe planned for India"
+      ],
+      "summary": "Honda is reportedly evaluating/planning the return of the Prelude hybrid coupe in India in limited CBU numbers in 2027.",
+      "launchStatus": "Announced",
+      "sourceLinks": [
+        {
+          "title": "Autocar India — Honda Prelude India Plans",
+          "url": "https://www.autocarindia.com/",
+          "publishedDate": "2026"
+        }
+      ],
+      "lastVerifiedDate": "2026-12-29"
+    }
+  ]
+}

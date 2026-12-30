@@ -1,0 +1,47 @@
+{
+  "name": "indian-auto-archive",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test:autosocial": "node --test scripts/test-autosocial.cjs",
+    "test:autosocial:render": "node scripts/test-autosocial-render.cjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@react-three/drei": "^10.0.4",
+    "@react-three/fiber": "^9.1.0",
+    "cheerio": "^1.2.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.4.7",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.0",
+    "opentype.js": "^2.0.2",
+    "pdf-parse": "^2.4.5",
+    "playwright": "^1.66.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.0.2",
+    "three": "^0.174.0",
+    "zod": "^3.24.2",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/opentype.js": "^1.3.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3"
+  }
+}

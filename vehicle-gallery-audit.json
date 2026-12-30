@@ -1,0 +1,5502 @@
+{
+  "referenceDate": "2026-12-29",
+  "totalVehicles": 204,
+  "withExterior": 179,
+  "withInterior": 57,
+  "withTechnology": 1,
+  "completeExteriorGalleries3Plus": 2,
+  "completeInteriorGalleries3Plus": 3,
+  "missingInteriorCount": 147,
+  "records": [
+    {
+      "vehicleId": "veh-byd-seal",
+      "manufacturer": "BYD",
+      "model": "Seal",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/byd-seal-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Alexis Jazz",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BYD_Seal_in_the_Netherlands,_front.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-thar-roxx",
+      "manufacturer": "Mahindra",
+      "model": "Thar ROXX",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-thar-roxx-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "The Drivers Hub",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_Thar_ROXX_on_dirt.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-scorpio-n",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio-N",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-hyundai-creta",
+      "manufacturer": "Hyundai",
+      "model": "Creta",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-creta-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/cretabrochuree.pdf#page=1"
+        },
+        {
+          "url": "/images/hyundai-creta-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "AIMHO'S REBELLION 8490s",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Hyundai_Creta_1.5_IVT_orange_and_black_interior_view_in_Brunei.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-i20",
+      "manufacturer": "Hyundai",
+      "model": "i20",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-i20-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20Brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/hyundai-i20-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY 3.0",
+          "author": "The Drivers Hub",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_Hyundai_i20_1.5_Asta_(O)_Diesel_(India)_interior.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-swift",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Swift",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-swift-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/document/Swift_SCNG_VerticalBrochure.pdf#page=4"
+        },
+        {
+          "url": "/images/maruti-swift-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC0",
+          "author": "Suzuki-Ham",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_HYBRID_MX_5MT_2023_JAPAN_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "status": "Active",
+      "exteriorCount": 4,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/honda-city-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Honda",
+          "sourceUrl": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "/images/honda-city-exterior-01.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "/images/honda-city-exterior-02.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "/images/honda-city-exterior-03.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.hondacarindia.com/honda-city"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vw-virtus",
+      "manufacturer": "Volkswagen",
+      "model": "Virtus",
+      "status": "Newly Launched",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vw-virtus-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Volkswagen",
+          "sourceUrl": "https://www.volkswagen.co.in/app/site/pages/virtus-images/"
+        },
+        {
+          "url": "/images/vw-virtus-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY 3.0",
+          "author": "DriveSpark",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Volkswagen_Virtus_1.5_GT_(India)_interior.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-altroz",
+      "manufacturer": "Tata Motors",
+      "model": "Altroz",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 3,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-altroz-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/tata-altroz-p6-268.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=6"
+        },
+        {
+          "url": "/images/tata-altroz-p5-27.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=5"
+        },
+        {
+          "url": "/images/tata-altroz-p3-9.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=3"
+        },
+        {
+          "url": "/images/tata-altroz-p2-3.webp",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-curvv-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv.ev",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-curvv-ev-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC0",
+          "author": "VideshiBhaktNRI",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tata_Curvv.EV.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-be6",
+      "manufacturer": "Mahindra",
+      "model": "BE 6",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-be6-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Mahindra",
+          "sourceUrl": "https://www.mahindraelectricsuv.com/"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-xev-9e",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9e",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-xev-9e-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_06.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-xuv-3xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 3XO",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-xuv-3xo-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "LuvsMG481",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Mahindra_XUV_3XO_AX7L_front.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-xuv700",
+      "manufacturer": "Mahindra",
+      "model": "XUV700",
+      "status": "Discontinued",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-maruti-fronx",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Fronx",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 2,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-fronx-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf#page=2"
+        },
+        {
+          "url": "/images/maruti-fronx-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Suzuki-Ham",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASuzuki_Fronx_FFV_Concept_at_Japan_Mobility_Show_2025_JAPAN_Interior.jpg"
+        },
+        {
+          "url": "/images/maruti-fronx-brochure-8.webp",
+          "category": "Exterior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-jimny",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Jimny 5-Door",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-jimny-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_1.5_GLX_5-Door_2024_(1).jpg"
+        },
+        {
+          "url": "/images/maruti-jimny-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_AllGrip_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-seltos-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/Kia_Seltos_Desktop_Brochure.pdf#page=3"
+        },
+        {
+          "url": "/images/kia-seltos-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Areaseven",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_Kia_Seltos_SX_-_Interior_1.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-ev9",
+      "manufacturer": "Kia",
+      "model": "EV9",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-ev9-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/in/"
+        },
+        {
+          "url": "/images/kia-ev9-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY 3.0",
+          "author": "Car and Driver España",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Kia_EV9_interior.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-hycross",
+      "manufacturer": "Toyota",
+      "model": "Innova Hycross",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-hycross-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-fortuner",
+      "manufacturer": "Toyota",
+      "model": "Fortuner",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-fortuner-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/fortuner-mmc/combined-specsheet.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-camry",
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-camry-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-camry-hybrid.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-honda-elevate",
+      "manufacturer": "Honda",
+      "model": "Elevate",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/honda-elevate-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Honda",
+          "sourceUrl": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-nissan-magnite",
+      "manufacturer": "Nissan",
+      "model": "Magnite",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/nissan-magnite-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Nissan",
+          "sourceUrl": "https://www.nissan.in/vehicles/new/magnite.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-skoda-slavia",
+      "manufacturer": "Skoda",
+      "model": "Slavia",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/skoda-slavia-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Saiphani02",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skoda_Slavia_Side_view.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vw-taigun",
+      "manufacturer": "Volkswagen",
+      "model": "Taigun",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vw-taigun-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Volkswagen",
+          "sourceUrl": "https://www.volkswagen.co.in/app/site/pages/taigun-images/"
+        },
+        {
+          "url": "/images/vw-taigun-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY 3.0",
+          "author": "DriveSpark",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Taigun_1.5_TSI_GT_(India)_interior.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-renault-kiger",
+      "manufacturer": "Renault",
+      "model": "Kiger",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/renault-kiger-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_28.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-citroen-basalt",
+      "manufacturer": "Citroën",
+      "model": "Basalt",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/citroen-basalt-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 2.0",
+          "author": "RL GNZLZ",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citroen_Basalt_Turbo_200_Shine_2025.jpg"
+        },
+        {
+          "url": "/images/citroen-basalt-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Celica21gtfour",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACitro%C3%ABn_BasaltCC26PuretechGIIAS25Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-cyberster",
+      "manufacturer": "MG Motor",
+      "model": "Cyberster",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-cyberster-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MG_Cyberster_IAA_2023_1X7A0183.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-jeep-wrangler",
+      "manufacturer": "Jeep",
+      "model": "Wrangler",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/jeep-wrangler-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Jeep",
+          "sourceUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/jeep_wrangler_brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/jeep-wrangler-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "CZmarlin — Christopher Ziemnowicz — photo credit is required if this image is used anywhere other than Wikipedia.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2021_Jeep_Wrangler_JL_two-door_Islander_3of3.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-porsche-911",
+      "manufacturer": "Porsche",
+      "model": "911",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/porsche-911-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "MrWalkr",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_992_GT3_Rear.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-m2",
+      "manufacturer": "BMW",
+      "model": "M2",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-m2-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander Migl",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_M2_(G87)_IMG_5400.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-e-class",
+      "manufacturer": "Mercedes-Benz",
+      "model": "E-Class LWB",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-e-class-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg"
+        },
+        {
+          "url": "/images/mercedes-e-class-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Tokumeigakarinoaoshima",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMercedes-Benz_E_200_AVANTGARDE_(4AA-214050C)_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-audi-rsq8",
+      "manufacturer": "Audi",
+      "model": "RS Q8 Performance",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/audi-rsq8-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander Migl",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_RSQ8_Facelift_IMG_3647.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volvo-ex30",
+      "manufacturer": "Volvo",
+      "model": "EX30",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volvo-ex30-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Aos.1905",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_P5_Long_Range_(front_three-quarter_view)_at_EV_LIFE_KOBE_2026_(2).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lexus-lm",
+      "manufacturer": "Lexus",
+      "model": "LM 350h",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lexus-lm-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Lexus",
+          "sourceUrl": "https://www.lexusindia.co.in/wp-content/uploads/2024/11/lexus-lm350h-brochure-2023.pdf#page=1"
+        },
+        {
+          "url": "/images/lexus-lm-brochure-2.webp",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.lexusindia.co.in/wp-content/uploads/2024/11/lexus-lm350h-brochure-2023.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mini-cooper-se",
+      "manufacturer": "MINI",
+      "model": "Cooper SE",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mini-cooper-se-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Damian B Oh",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MINI_J01_Cooper_SE_Favoured_Blazing_Blue_(3).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-defender-110",
+      "manufacturer": "Land Rover",
+      "model": "Defender 110",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/defender-110-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Damian B Oh",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_L663_black_(2).jpg"
+        },
+        {
+          "url": "/images/defender-110-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Defender_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-punch-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Punch.ev",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-punch-ev-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/01/Punch.ev-Brochure.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-nexon",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 2,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-nexon-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=4"
+        },
+        {
+          "url": "/images/tata-nexon-cabin-1.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=7"
+        },
+        {
+          "url": "/images/tata-nexon-cabin-2.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-baleno",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Baleno",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-baleno-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "Milind Kwatra",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-grand-vitara-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Media_Release_Maruti_Suzuki_equips_2025_Grand_Vitara_S_CNG_with_6_airbags_and_new_premium_features.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-e-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "e Vitara",
+      "status": "Newly Launched",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-e-vitara-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "La Revue Automobile",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_e_Vitara_front_view.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-ioniq5",
+      "manufacturer": "Hyundai",
+      "model": "Ioniq 5",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-ioniq5-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Elise240SX",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_IONIQ_5_Preferred_Long_Range_AWD_in_Cyber_Grey,_front_left,_2024-03-31.jpg"
+        },
+        {
+          "url": "/images/hyundai-ioniq5-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Kalmarle",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-verna",
+      "manufacturer": "Hyundai",
+      "model": "Verna",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-verna-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/verna.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-venue",
+      "manufacturer": "Hyundai",
+      "model": "Venue",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-venue-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alex Neman",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Venue_Turbo_(front),_Pakuwon_Mall,_West_Surabaya.jpg"
+        },
+        {
+          "url": "/images/hyundai-venue-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "AIMHO'S REBELLION 8490s",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Hyundai_Venue_1.6AT_(QX)_yellow_interior_view_in_Brunei.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-sonet",
+      "manufacturer": "Kia",
+      "model": "Sonet",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-sonet-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/brochure/Sonet_Wild_Reborn_Brochure_2026_Desktop.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-carens",
+      "manufacturer": "Kia",
+      "model": "Carens",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-carens-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/in/our-vehicles/carens/showroom.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-ev6",
+      "manufacturer": "Kia",
+      "model": "EV6",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-ev6-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/images/buy/download-brochure/ev6/EV6_Desktop_2025.pdf?msockid=16814a4b17ee6a892a975d4816356be4#page=1"
+        },
+        {
+          "url": "/images/kia-ev6-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Damian B Oh",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKia_EV6_CV_Brown_(2).jpg"
+        },
+        {
+          "url": "/images/kia-ev6-brochure-2.webp",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/images/buy/download-brochure/ev6/EV6_Desktop_2025.pdf?msockid=16814a4b17ee6a892a975d4816356be4#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-vellfire-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf#page=1"
+        },
+        {
+          "url": "/images/toyota-vellfire-brochure-2.webp",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-lc300",
+      "manufacturer": "Toyota",
+      "model": "Land Cruiser 300",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-lc300-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/news/2025/tkm-opens-bookings-for-the-land-cruiser-300-a-pinnacle-of-power-luxury-and-off-road-dominance.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-skoda-kushaq",
+      "manufacturer": "Skoda",
+      "model": "Kushaq",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/skoda-kushaq-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_82.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-skoda-kodiaq",
+      "manufacturer": "Skoda",
+      "model": "Kodiaq",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/skoda-kodiaq-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_II_Auto_Zuerich_2023_1X7A0985.jpg"
+        },
+        {
+          "url": "/images/skoda-kodiaq-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2018_Skoda_Kodiaq_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-renault-triber",
+      "manufacturer": "Renault",
+      "model": "Triber",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/renault-triber-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_26.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-comet-ev",
+      "manufacturer": "MG Motor",
+      "model": "Comet EV",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-comet-ev-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "CC BY-SA 4.0",
+          "author": "Saiphani02",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MG_Comet_EV_side_view.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-zs-ev",
+      "manufacturer": "MG Motor",
+      "model": "ZS EV",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-zs-ev-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "MG Motor",
+          "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/978_1734166394_zsev.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-byd-atto3",
+      "manufacturer": "BYD",
+      "model": "Atto 3",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/byd-atto3-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_BYD_Atto_3_2.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-byd-sealion7",
+      "manufacturer": "BYD",
+      "model": "Sealion 7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/byd-sealion7-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "iMoD Official",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_BYD_Sealion_7_Performance_AWD_(Thailand)_front_view.png"
+        },
+        {
+          "url": "/images/byd-sealion7-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "MRWikiTankenTai",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_07_EV_interior_at_Grand_Idonesia.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-jeep-compass",
+      "manufacturer": "Jeep",
+      "model": "Compass",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/jeep-compass-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Jeep_Compass_Limited_4WD_in_Billet_Silver_Metallic,_front_left.jpg"
+        },
+        {
+          "url": "/images/jeep-compass-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Jeep_Compass_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-jeep-grand-cherokee",
+      "manufacturer": "Jeep",
+      "model": "Grand Cherokee",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/jeep-grand-cherokee-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Jeep",
+          "sourceUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/brochure/new-grand-cherokee-brochure.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-x5-g05-lci-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_BMW_X5_G05_xDrive30d_M_Sport%2C_front_right%2C_06-30-2024.jpg"
+        },
+        {
+          "url": "/images/bmw-x5-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2019_BMW_X5_30d_M_Sport_3.0_Backseats.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-i7",
+      "manufacturer": "BMW",
+      "model": "i7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-i7-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front",
+          "license": "CC BY-SA 4.0",
+          "author": "Wikisympathisant",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-04_BMW_i7_xDrive60_front.jpg"
+        },
+        {
+          "url": "/images/bmw-i7-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_BMW_760i_xDrive_in_Brooklyn_Gray%2C_rear_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-sclass",
+      "manufacturer": "Mercedes-Benz",
+      "model": "S-Class",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-sclass-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Benespit",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Mercedes-Benz_W223_3.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volvo-ex90",
+      "manufacturer": "Volvo",
+      "model": "EX90",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volvo-ex90-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "Autosdeprimera",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Volvo_EX90_(China)_front_view.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-tiago",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-tiago-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Dairokkan9",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Tata_Tiago_XZA%2B_front_20230512.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-tigor",
+      "manufacturer": "Tata Motors",
+      "model": "Tigor",
+      "status": "Discontinued",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-tata-punch",
+      "manufacturer": "Tata Motors",
+      "model": "Punch",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 3,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-punch-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/tata-punch-p5-145.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=5"
+        },
+        {
+          "url": "/images/tata-punch-p6-155.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=6"
+        },
+        {
+          "url": "/images/tata-punch-p7-168.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=7"
+        },
+        {
+          "url": "/images/tata-punch-p20-382.webp",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=20"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 2,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-harrier-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/tata-harrier-cabin-1.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+        },
+        {
+          "url": "/images/tata-harrier-cabin-2.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 3,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-safari-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Tata Motors",
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/tata-safari-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY 3.0",
+          "author": "Lanciatype840",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2016_Tata_Safari_Storme_interior.jpg"
+        },
+        {
+          "url": "/images/tata-safari-cabin-1.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+        },
+        {
+          "url": "/images/tata-safari-cabin-2.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-curvv",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-tata-sierra",
+      "manufacturer": "Tata Motors",
+      "model": "Sierra",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-sierra-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tata_Sierra_(Yellow),_Bengaluru_(2026).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-aeris",
+      "manufacturer": "Tata Motors",
+      "model": "Aeris",
+      "status": "Newly Launched",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-nexon-ev-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "DriveSpark",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_Tata_Nexon_EV_(India)_front_view.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-harrier-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier.ev",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-harrier-ev-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_110.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-alto-k10",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Alto K10",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-alto-k10-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-wagon-r-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=1"
+        },
+        {
+          "url": "/images/maruti-suzuki-wagon-r-cabin-2.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-dzire",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Dzire",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-dzire-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-brezza",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Brezza",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-brezza-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "CC0",
+          "author": "Blthippeswamy",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_maruti_brezza_facelift_introduction_01.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-ertiga",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Ertiga",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-ertiga-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alex Neman",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2015_Suzuki_Ertiga_GX_(front)%2C_Kuta.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-invicto",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Invicto",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-s-presso",
+      "manufacturer": "Maruti Suzuki",
+      "model": "S-Presso",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-s-presso-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Maruti Suzuki",
+          "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/brochures/S-presso-Brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-xl6",
+      "manufacturer": "Maruti Suzuki",
+      "model": "XL6",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-xl6-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Agratsa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_XL6_(front).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maruti-suzuki-victoris",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Victoris",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-suzuki-victoris-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "TTTNIS",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Victoris_CBG.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-exter",
+      "manufacturer": "Hyundai",
+      "model": "Exter",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-exter-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-alcazar-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf#page=1"
+        },
+        {
+          "url": "/images/hyundai-alcazar-brochure-2.webp",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-grand-i10-nios-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/newgrandi10nios.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-aura-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-creta-electric",
+      "manufacturer": "Hyundai",
+      "model": "Creta Electric",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-creta-electric-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-ev.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-tucson",
+      "manufacturer": "Hyundai",
+      "model": "Tucson",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-tucson-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/build-a-car/download-e-broucher/TUCSON_SUV_brochure.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-bayon",
+      "manufacturer": "Hyundai",
+      "model": "Bayon",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-bayon-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander Migl",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Bayon_DSC_8247.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-creta-n-line-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://org2.hyundai.com/in/en/find-a-car/creta-n-line/price"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-venue-n-line-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "AIMHO'S REBELLION 8490s",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Hyundai_Venue_1.6AT_(QX)_yellow_front_view_in_Brunei.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hyundai-i20-n-line-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Hyundai",
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-linenewbrochure.pdf#page=3"
+        },
+        {
+          "url": "/images/hyundai-i20-n-line-brochure-5.webp",
+          "category": "Exterior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-linenewbrochure.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-syros",
+      "manufacturer": "Kia",
+      "model": "Syros",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-syros-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "The Drivers Hub",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_front_view_01.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-carens-clavis",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-carens-clavis-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/buy/Kia-Carens-Clavis-Brochure_2026_Desktop.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-carens-clavis-ev-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/Kia_ClavisEV_Brochure_16PP_Mobile.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-kia-carnival",
+      "manufacturer": "Kia",
+      "model": "Carnival",
+      "status": "Active",
+      "exteriorCount": 2,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/kia-carnival-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Kia",
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/carnival/Carnival-desktop-Brochure.pdf#page=1"
+        },
+        {
+          "url": "/images/kia-carnival-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Kia_Carnival_LX_in_Silky_Silver%2C_front_left.jpg"
+        },
+        {
+          "url": "/images/kia-carnival-brochure-2.webp",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/carnival/Carnival-desktop-Brochure.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-skoda-kylaq",
+      "manufacturer": "Skoda",
+      "model": "Kylaq",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/skoda-kylaq-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "Faisal Khan",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2025_Skoda_Kylaq.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/skoda-octavia-rs-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Skoda",
+          "sourceUrl": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+        },
+        {
+          "url": "/images/skoda-octavia-rs-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Mike-fiesta",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASkoda_Octavia_IV_dashboard_2.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-motor-windsor-ev",
+      "manufacturer": "MG Motor",
+      "model": "Windsor EV",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-motor-windsor-ev-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "MG Motor",
+          "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/4700_1734166343_Windsor.pdf#page=1"
+        },
+        {
+          "url": "/images/mg-motor-windsor-ev-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC0",
+          "author": "MoCars",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Wuling_Cloud_EV_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-motor-hector",
+      "manufacturer": "MG Motor",
+      "model": "Hector",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 2,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-motor-hector-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "MG Motor",
+          "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=6"
+        },
+        {
+          "url": "/images/mg-motor-hector-brochure-5.webp",
+          "category": "Exterior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=5"
+        },
+        {
+          "url": "/images/mg-motor-hector-cabin-4.webp",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mg-motor-astor",
+      "manufacturer": "MG Motor",
+      "model": "Astor",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-motor-astor-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "DriveSpark",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_MG_Astor_Sharp_220_Turbo_(India)_front_view.png"
+        },
+        {
+          "url": "/images/mg-astor-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Andra Febrian",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2021_MG_ZS_EV_(Indonesia)_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-motor-majestor",
+      "manufacturer": "MG Motor",
+      "model": "Majestor",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-motor-majestor-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Just a Man",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expo_Auto_Chino_2026._Maxus_-_(2).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mg-motor-m9",
+      "manufacturer": "MG Motor",
+      "model": "M9",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mg-motor-m9-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maxus_Mifa_9_IAA_2023_1X7A0174.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-byd-emax-7",
+      "manufacturer": "BYD",
+      "model": "eMAX 7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/byd-emax-7-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MIAS_2025_-_BYD_eMAX7_Superior_Captain_01.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-isuzu-v-cross",
+      "manufacturer": "Isuzu",
+      "model": "V-Cross",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/isuzu-v-cross-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Isuzu",
+          "sourceUrl": "https://isuzu.in/assets/brochure/v-cross.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-isuzu-hi-lander",
+      "manufacturer": "Isuzu",
+      "model": "Hi-Lander",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/isuzu-hi-lander-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Isuzu",
+          "sourceUrl": "https://www.isuzu.in/assets/brochure/hi-lander.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-isuzu-mu-x",
+      "manufacturer": "Isuzu",
+      "model": "mu-X",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/isuzu-mu-x-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Isuzu",
+          "sourceUrl": "https://isuzu.in/assets/brochure/mux.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-force-motors-gurkha",
+      "manufacturer": "Force Motors",
+      "model": "Gurkha",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/force-motors-gurkha-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front",
+          "license": "CC BY 3.0",
+          "author": "The IT Guy",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Force_Gurkha_at_service_station.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-force-motors-urbania",
+      "manufacturer": "Force Motors",
+      "model": "Urbania",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/force-urbania-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 3.0",
+          "author": "OnkelFordTaunus",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AForceTravellerfront.JPG"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-thar",
+      "manufacturer": "Mahindra",
+      "model": "Thar",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-thar-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_142.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-bolero-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "RoyKabanlit",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMahindra_Enforcer_SC_Front_View.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mahindra-scorpio-classic-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "LuvsMG481",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_Mahindra_Scorpio_Z8L_front.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-glanza",
+      "manufacturer": "Toyota",
+      "model": "Glanza",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-glanza-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-glanza.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-rumion",
+      "manufacturer": "Toyota",
+      "model": "Rumion",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-rumion-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/showroom/rumion/"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-urban-cruiser-taisor",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-urban-cruiser-taisor-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/urban-cruiser-taisor/e-brochure-uc-taisor.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-urban-cruiser-hyryder",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-urban-cruiser-hyryder-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-urbancruiser-hyryder.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-innova-crysta",
+      "manufacturer": "Toyota",
+      "model": "Innova Crysta",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-innova-crysta-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-innova-crysta.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-hilux",
+      "manufacturer": "Toyota",
+      "model": "Hilux",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-hilux-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-hilux.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-toyota-legender",
+      "manufacturer": "Toyota",
+      "model": "Legender",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/toyota-legender-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Toyota",
+          "sourceUrl": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-introduces-the-2026-legender-limited-edition.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-renault-kwid",
+      "manufacturer": "Renault",
+      "model": "Kwid",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/renault-kwid-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_27.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-renault-duster",
+      "manufacturer": "Renault",
+      "model": "Duster",
+      "status": "Active",
+      "exteriorCount": 4,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/renault-duster-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Renault",
+          "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+        },
+        {
+          "url": "/images/renault-duster-launch-1.webp",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+        },
+        {
+          "url": "/images/renault-duster-launch-2.webp",
+          "category": "Exterior",
+          "viewType": "Interior",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+        },
+        {
+          "url": "/images/renault-duster-launch-4.webp",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+        },
+        {
+          "url": "/images/renault-duster-launch-5.webp",
+          "category": "Exterior",
+          "viewType": "Front",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": null,
+          "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-citroen-c3x",
+      "manufacturer": "Citroën",
+      "model": "C3X",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-citroen-e-c3x",
+      "manufacturer": "Citroën",
+      "model": "ë-C3X",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-citroen-aircrossx",
+      "manufacturer": "Citroën",
+      "model": "AircrossX",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/citroen-aircrossx-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Andra Febrian",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Citro%C3%ABn_C3_Aircross_1.2_CC24_(Indonesia)_front_view.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/citroen-c5-aircross-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Harvey Bold",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_Citroen_C5_Aircross_E-Series_PureTech_-_1199cc_1.2_(136PS)_Petrol_-_Platinum_Grey_-_02-2025%2C_Front.jpg"
+        },
+        {
+          "url": "/images/citroen-c5-aircross-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Acabashi",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_Citro%C3%ABn_C5_Aircross_interior_cockpit_in_Chingford%2C_London.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/nissan-gravite-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Nissan",
+          "sourceUrl": "https://www.nissan.in/vehicles/new/nissan-gravite.html"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-nissan-tekton",
+      "manufacturer": "Nissan",
+      "model": "Tekton",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-honda-amaze",
+      "manufacturer": "Honda",
+      "model": "Amaze",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/honda-amaze-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Honda",
+          "sourceUrl": "https://www.hondacarindia.com/web-data/brochures/pdfs/Honda%20Amaze_1Dec26.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volkswagen-tiguan-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan R-Line",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volkswagen-tiguan-r-line-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Volkswagen",
+          "sourceUrl": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/tiguan-r-line/tiguan-r-line-brochure.pdf#page=4"
+        },
+        {
+          "url": "/images/vw-tiguan-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC0",
+          "author": "Tokumeigakarinoaoshima",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVolkswagen_TIGUAN_eTSI_R-Line_(3AA-CT15)_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vw-tayron-r-line-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Retired electrician",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMoscow%2C_Volkswagen_Tayron_bright-blue%2C_Nov_2026_02.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-x1",
+      "manufacturer": "BMW",
+      "model": "X1",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-x1-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "LuvsMG481",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_BMW_X1_xDrive20i_682RK2_front_-_my_rental_car_for_QLD.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-ix1-lwb",
+      "manufacturer": "BMW",
+      "model": "iX1 LWB",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-ix1-lwb-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "AutobildEs",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_BMW_iX1_U11_front_view.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-i5",
+      "manufacturer": "BMW",
+      "model": "i5",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-i5-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_BMW_i5_2.jpg"
+        },
+        {
+          "url": "/images/bmw-i5-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABMW_520i_G60_Oxide_Grey_Metallic_03.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bmw-ix",
+      "manufacturer": "BMW",
+      "model": "iX",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bmw-ix-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_BMW_iX_xDrive_50_in_Black,_front_left.jpg"
+        },
+        {
+          "url": "/images/bmw-ix-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Mariordo (Mario Roberto Durán Ortiz)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-gla",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLA",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-gla-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Mercedes_GLA45S_4MATIC%2B_Auto.jpg"
+        },
+        {
+          "url": "/images/mercedes-gla-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Tokumeigakarinoaoshima",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMercedes-Benz_GLA_200d_4MATIC_(H247)_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-glc-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Mercedes-Benz",
+          "sourceUrl": "https://www.srmstar.mercedes-benz.co.in/content/dam/retail/india/brochure/mercedes_glc.pdf#page=1"
+        },
+        {
+          "url": "/images/mercedes-glc-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Tokumeigakarinoaoshima",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMercedes-Benz_GLC_220d_4MATIC_(X254)_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-gle",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLE",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-gle-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "BuickRiviera99",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2026_Mercedes-Benz_GLE_350_4MATIC%2C_front_left%2C_08-15-2026.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-gls",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLS",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-gls-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Retired electrician",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMoscow%2C_Mercedes-Benz_GLS_X167_black%2C_Oct_2026_02.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-eqs-suv-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Harvey Bold",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Mercedes-Benz_EQS_450_Business_Class_4Matic_-_108kWh_(360PS)_Electric_-_Diamond_White_-_02-2024%2C_Front.jpg"
+        },
+        {
+          "url": "/images/mercedes-eqs-suv-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Mercedes-Benz_EQS_SUV_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-audi-q5",
+      "manufacturer": "Audi",
+      "model": "Q5",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/audi-q5-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Side",
+          "license": "CC0",
+          "author": "Retired electrician",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Audi_Q5_green_July_2026_01.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/audi-q7-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2020_Audi_Q7_4M_50_TDI_quattro%2C_front_right%2C_04-27-2024.jpg"
+        },
+        {
+          "url": "/images/audi-q7-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2018_Audi_Q7_TDi_V6_Quattro_3.0_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-audi-q8",
+      "manufacturer": "Audi",
+      "model": "Q8",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/audi-q8-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Retired electrician",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Audi_Q8_white,_Feb_2026_02.jpg"
+        },
+        {
+          "url": "/images/audi-q8-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q8_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volvo-xc60-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Silar",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A02024_0992_XC60.jpg"
+        },
+        {
+          "url": "/images/volvo-xc60-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Volvo_XC60_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volvo-xc90",
+      "manufacturer": "Volvo",
+      "model": "XC90",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volvo-xc90-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Benespit",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Volvo_XC90_II_1.jpg"
+        },
+        {
+          "url": "/images/volvo-xc90-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Ee2mba",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2019_Volvo_XC_90_7_seater_sideview.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-volvo-ec40",
+      "manufacturer": "Volvo",
+      "model": "EC40",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/volvo-ec40-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Volvo_C40_P8_Recharge_Twin_AWD_in_Crystal_White,_front_left,_06-21-2024.jpg"
+        },
+        {
+          "url": "/images/volvo-ec40-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Volvo_C40_P8_Recharge_Twin_AWD_dashboard,_06-21-2024.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lexus-lx-500d",
+      "manufacturer": "Lexus",
+      "model": "LX 500d",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lexus-lx-500d-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_Lexus_LX_500d_F_Sport_in_Sonic_Titanium%2C_front_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lexus-nx",
+      "manufacturer": "Lexus",
+      "model": "NX",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lexus-nx-manufacturer.webp",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "Manufacturer copyright; reuse permission not established",
+          "author": "Lexus",
+          "sourceUrl": "https://www.lexusindia.co.in/"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lexus-rx",
+      "manufacturer": "Lexus",
+      "model": "RX",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lexus-rx-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_RX_F_Sport.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-land-rover-range-rover",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/land-rover-range-rover-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_109.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-land-rover-range-rover-velar",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Velar",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/land-rover-range-rover-velar-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Aos.1905",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Velar_Dynamic_SE_(front_three-quarter_view)_at_EV_LIFE_KOBE_2026.jpg"
+        },
+        {
+          "url": "/images/land-rover-range-rover-velar-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "deathpallie325",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Range_Rover_Velar_interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-land-rover-range-rover-evoque",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Evoque",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/land-rover-range-rover-evoque-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC0",
+          "author": "Retired electrician",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Range_Rover_Evoque_white,_Aug_2025_01.jpg"
+        },
+        {
+          "url": "/images/range-rover-evoque-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2019_Land_Rover_Range_Rover_Evoque_D180_SE_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-land-rover-discovery",
+      "manufacturer": "Land Rover",
+      "model": "Discovery",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/land-rover-discovery-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Benespit",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Land_Rover_Discovery_5_1.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-land-rover-discovery-sport",
+      "manufacturer": "Land Rover",
+      "model": "Discovery Sport",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/land-rover-discovery-sport-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Discovery_S_in_Santorini_Black_Metallic,_front_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-honda-alpha",
+      "manufacturer": "Honda",
+      "model": "Alpha",
+      "status": "Newly Launched",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-jsw-combat",
+      "manufacturer": "JSW Motors",
+      "model": "Combat",
+      "status": "Newly Launched",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/jsw-combat-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front",
+          "license": "CC0",
+          "author": "Zotyefan",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jetour_Traveller_011.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-xpres-t-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Xpres-T EV",
+      "status": "Fleet Only",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mahindra-beacon",
+      "manufacturer": "Mahindra",
+      "model": "Beacon",
+      "status": "Upcoming",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-mercedes-benz-glc-electric",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "status": "Newly Launched",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/mercedes-benz-glc-electric-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1967.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tesla-model-y",
+      "manufacturer": "Tesla",
+      "model": "Model Y",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tesla-model-y-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "S5A-0043",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Private_Tesla_Model_Y_No-plate_2025-01-26.jpg"
+        },
+        {
+          "url": "/images/tesla-model-y-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY 4.0",
+          "author": "S5A-0043",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Tesla_Model_Y_No-plate_Interior_2025-02-01.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vinfast-vf-6",
+      "manufacturer": "VinFast",
+      "model": "VF 6",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 1,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vinfast-vf-6-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Gpkp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_176.jpg"
+        },
+        {
+          "url": "/images/vinfast-vf-6-interior-hi.jpg",
+          "category": "Technology",
+          "viewType": "Dashboard",
+          "license": "CC BY-SA 4.0",
+          "author": "Vnsg304",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_Infotainment-Screen.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vinfast-vf-7",
+      "manufacturer": "VinFast",
+      "model": "VF 7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vinfast-vf-7-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_7_in_Vinfast_Blue,_front_right.jpg"
+        },
+        {
+          "url": "/images/vinfast-vf-7-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Dashboard",
+          "license": "CC BY 4.0",
+          "author": "ToyotaCamry7834",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VinFast_VF7_Interior.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vinfast-vf-mpv-7",
+      "manufacturer": "VinFast",
+      "model": "VF MPV 7",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vinfast-vf-mpv-7-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 3.0",
+          "author": "VinhXXX",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_VinFast_Limo_Green_(Vietnam)_front_view.png"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vinfast-limo-green",
+      "manufacturer": "VinFast",
+      "model": "Limo Green",
+      "status": "Fleet Only",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-vinfast-vf-5",
+      "manufacturer": "VinFast",
+      "model": "VF 5",
+      "status": "Upcoming",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vinfast-vf-5-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_5_in_Vinfast_Blue,_front_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-vinfast-vf-3",
+      "manufacturer": "VinFast",
+      "model": "VF 3",
+      "status": "Upcoming",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/vinfast-vf-3-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_3,_front_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-ferrari-purosangue",
+      "manufacturer": "Ferrari",
+      "model": "Purosangue",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/ferrari-purosangue-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_in_Grigio_Titanio,_front_left_(Miller).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-ferrari-296-gtb",
+      "manufacturer": "Ferrari",
+      "model": "296 GTB",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/ferrari-296-gtb-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_(69705).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-ferrari-roma",
+      "manufacturer": "Ferrari",
+      "model": "Roma",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/ferrari-roma-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Xnatedawgx",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021%E2%80%932024_Ferrari_Roma,_white,_Golden_Super_Cruise_2026-09-05.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-ferrari-sf90-stradale",
+      "manufacturer": "Ferrari",
+      "model": "SF90 Stradale",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/ferrari-sf90-stradale-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Stradale,_red_-_front_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-ferrari-12cilindri",
+      "manufacturer": "Ferrari",
+      "model": "12Cilindri",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/ferrari-12cilindri-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_in_Rosso_Imola,_front_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lamborghini-revuelto",
+      "manufacturer": "Lamborghini",
+      "model": "Revuelto",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lamborghini-revuelto-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Revuelto_12.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lamborghini-temerario",
+      "manufacturer": "Lamborghini",
+      "model": "Temerario",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lamborghini-temerario-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC0",
+          "author": "Charles from Port Chester, New York",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_(2026)_(55081181722).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lamborghini-urus-se",
+      "manufacturer": "Lamborghini",
+      "model": "Urus SE",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lamborghini-urus-se-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Harvey Bold",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Lamborghini_Urus_SE_PHEV_-_3996cc_4.0_(789PS)_PHEV_-_Blu_Aegir_-_02-2025,_Front.jpg"
+        },
+        {
+          "url": "/images/lamborghini-urus-se-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2021_Lamborghini_Urus_in_Rosso_Efesto%2C_front_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-aston-martin-vantage",
+      "manufacturer": "Aston Martin",
+      "model": "Vantage",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/aston-martin-vantage-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Aston_Martin_V8_Vantage_S_Auto.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-aston-martin-db12",
+      "manufacturer": "Aston Martin",
+      "model": "DB12",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/aston-martin-db12-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Aston_Martin_DB12_4.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-aston-martin-vanquish",
+      "manufacturer": "Aston Martin",
+      "model": "Vanquish",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/aston-martin-vanquish-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Aston_Martin_Vanquish_Auto.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-aston-martin-dbx707",
+      "manufacturer": "Aston Martin",
+      "model": "DBX707",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/aston-martin-dbx707-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Aston_Martin_DBX_707_Auto.jpg"
+        },
+        {
+          "url": "/images/aston-martin-dbx707-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Aston_Martin_DBX_in_Aston_Martin_Racing_Green%2C_rear_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bentley-continental-gt",
+      "manufacturer": "Bentley",
+      "model": "Continental GT",
+      "status": "Active",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-bentley-flying-spur",
+      "manufacturer": "Bentley",
+      "model": "Flying Spur",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bentley-flying-spur-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "茅野ふたば",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABentley_Flying_Spur_Macau_front_view_(June_9%2C_2025).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-bentley-bentayga-ewb",
+      "manufacturer": "Bentley",
+      "model": "Bentayga EWB",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/bentley-bentayga-ewb-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Alexander-93",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_EWB_Auto_Zuerich_2023_1X7A1234.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-rolls-royce-phantom",
+      "manufacturer": "Rolls-Royce",
+      "model": "Phantom",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/rolls-royce-phantom-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "MrWalkr",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARolls-Royce_Phantom_VII_LC23.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-rolls-royce-ghost",
+      "manufacturer": "Rolls-Royce",
+      "model": "Ghost",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/rolls-royce-ghost-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "DestinationFearFan",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Rolls-Royce_Ghost_front.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-rolls-royce-cullinan",
+      "manufacturer": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/rolls-royce-cullinan-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Rolls-Royce_Cullinan_(70701).jpg"
+        },
+        {
+          "url": "/images/rolls-royce-cullinan-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2019_Rolls-Royce_Cullinan_in_Arctic_White%2C_rear_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-rolls-royce-spectre",
+      "manufacturer": "Rolls-Royce",
+      "model": "Spectre",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/rolls-royce-spectre-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Rolls-Royce_Spectre_in_Arctic_White,_front_right.jpg"
+        },
+        {
+          "url": "/images/rolls-royce-spectre-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lotus-eletre",
+      "manufacturer": "Lotus",
+      "model": "Eletre",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lotus-eletre-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 2.0",
+          "author": "Rutger van der Maar",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lotus_Eletre_front.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lotus-emeya",
+      "manufacturer": "Lotus",
+      "model": "Emeya",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lotus-emeya-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Ethan Llamas",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Emeya_S_in_Akoya_White,_front_right.jpg"
+        },
+        {
+          "url": "/images/lotus-emeya-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY 4.0",
+          "author": "Aos.1905",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALotus_Emeya_900_Sport_(interior)_at_EV_LIFE_KOBE_2026.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-lotus-emira",
+      "manufacturer": "Lotus",
+      "model": "Emira",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/lotus-emira-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Calreyn88",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Emira_5.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maserati-grecale",
+      "manufacturer": "Maserati",
+      "model": "Grecale",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maserati-grecale-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Vauxford",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Maserati_Grecale_Modena_MHEV_S-A_2.0_Front.jpg"
+        },
+        {
+          "url": "/images/maserati-grecale-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Maserati_Grecale_Modena_in_Bianco%2C_front_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maserati-granturismo",
+      "manufacturer": "Maserati",
+      "model": "GranTurismo",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maserati-granturismo-commons-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Hugh Llewelyn",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2011_Maserati_Gran_Turismo_S_Coupe_at_Faversham%2C_Kent%2C_13_June_2026.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-maserati-mc20",
+      "manufacturer": "Maserati",
+      "model": "MC20",
+      "status": "Active",
+      "exteriorCount": 1,
+      "interiorCount": 1,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maserati-mc20-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC0",
+          "author": "Corqe",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Denver_Auto_Show_Maserati_MC20_front_quarter.jpg"
+        },
+        {
+          "url": "/images/maserati-mc20-interior-hi.jpg",
+          "category": "Interior",
+          "viewType": "Interior",
+          "license": "CC BY-SA 3.0",
+          "author": "Mr.choppers",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2023_Maserati_MC20_in_Digital_Mint%2C_front_right.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-mahindra-xuv400-ev",
+      "manufacturer": "Mahindra",
+      "model": "XUV400 EV",
+      "status": "Discontinued",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-nissan-kicks",
+      "manufacturer": "Nissan",
+      "model": "Kicks",
+      "status": "Discontinued",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-maruti-alto-800",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Alto 800",
+      "status": "Discontinued",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-hindustan-ambassador",
+      "manufacturer": "Hindustan Motors",
+      "model": "Ambassador",
+      "status": "Historical",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/hindustan-ambassador-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY-SA 2.0",
+          "author": "Rob Hodgkins",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Hindustan_Ambassador_N574PVL_Old_Warden_17-08-2024_(54320022287).jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-premier-padmini",
+      "manufacturer": "Premier",
+      "model": "Padmini",
+      "status": "Historical",
+      "exteriorCount": 0,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Exterior",
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": []
+    },
+    {
+      "vehicleId": "veh-maruti-800",
+      "manufacturer": "Maruti Suzuki",
+      "model": "800",
+      "status": "Historical",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/maruti-800-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Rear Three-Quarter",
+          "license": "CC BY-SA 4.0",
+          "author": "Simrandeep CHAMAK",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Feb_1987_Facelift_Model_of_Maruti_Suzuki_800_in_India.jpg"
+        }
+      ]
+    },
+    {
+      "vehicleId": "veh-tata-indica",
+      "manufacturer": "Tata Motors",
+      "model": "Indica",
+      "status": "Historical",
+      "exteriorCount": 1,
+      "interiorCount": 0,
+      "technologyCount": 0,
+      "detailsCount": 0,
+      "missingCategories": [
+        "Interior",
+        "Technology",
+        "Details"
+      ],
+      "assets": [
+        {
+          "url": "/images/tata-indica-ext-hi.jpg",
+          "category": "Exterior",
+          "viewType": "Front Three-Quarter",
+          "license": "CC BY 2.0",
+          "author": "Rutger van der Maar",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Tata_Indica_1.4_front.jpg"
+        }
+      ]
+    }
+  ]
+}

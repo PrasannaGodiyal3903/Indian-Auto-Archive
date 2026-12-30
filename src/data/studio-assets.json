@@ -1,0 +1,137 @@
+{
+  "city-hero": {
+    "url": "/images/studio/city-hero.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=1",
+    "label": "Honda City · hero",
+    "width": 1654,
+    "height": 1930,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-motion": {
+    "url": "/images/studio/city-motion.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=10",
+    "label": "Honda City · motion",
+    "width": 1654,
+    "height": 1217,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-overhead": {
+    "url": "/images/studio/city-overhead.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=3",
+    "label": "Honda City · overhead",
+    "width": 1654,
+    "height": 1718,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-rear": {
+    "url": "/images/studio/city-rear.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+    "label": "Honda City · rear",
+    "width": 1264,
+    "height": 843,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-front": {
+    "url": "/images/studio/city-front.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+    "label": "Honda City · front",
+    "width": 1654,
+    "height": 593,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-cabin": {
+    "url": "/images/studio/city-cabin.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=6",
+    "label": "Honda City · cabin",
+    "width": 1654,
+    "height": 856,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-dash": {
+    "url": "/images/studio/city-dash.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=7",
+    "label": "Honda City · dash",
+    "width": 1654,
+    "height": 706,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-screen": {
+    "url": "/images/studio/city-screen.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=8",
+    "label": "Honda City · screen",
+    "width": 2388,
+    "height": 1086,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "city-seats": {
+    "url": "/images/studio/city-seats.webp",
+    "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=7",
+    "label": "Honda City · seats",
+    "width": 1655,
+    "height": 680,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Honda Cars India"
+  },
+  "virtus-hero": {
+    "url": "/images/studio/virtus-hero.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=2",
+    "label": "Volkswagen Virtus · motion",
+    "width": 2020,
+    "height": 780,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  },
+  "virtus-red": {
+    "url": "/images/studio/virtus-red.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=3",
+    "label": "Volkswagen Virtus · detail",
+    "width": 1000,
+    "height": 472,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  },
+  "virtus-motion": {
+    "url": "/images/studio/virtus-motion.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=10",
+    "label": "Volkswagen Virtus · side",
+    "width": 1840,
+    "height": 820,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  },
+  "virtus-cabin": {
+    "url": "/images/studio/virtus-cabin.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=4",
+    "label": "Volkswagen Virtus · cabin",
+    "width": 2380,
+    "height": 1120,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  },
+  "virtus-rear": {
+    "url": "/images/studio/virtus-rear.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=3",
+    "label": "Volkswagen Virtus · rear",
+    "width": 1000,
+    "height": 472,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  },
+  "virtus-road": {
+    "url": "/images/studio/virtus-road.webp",
+    "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=1",
+    "label": "Volkswagen Virtus · hero",
+    "width": 2260,
+    "height": 1320,
+    "media": "Manufacturer promotional imagery; may include CGI",
+    "credit": "Volkswagen India"
+  }
+}

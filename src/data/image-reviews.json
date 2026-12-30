@@ -1,0 +1,2085 @@
+{
+  "mahindra-thar-roxx.jpg": {
+    "status": "Exact Match",
+    "generation": "Thar ROXX five-door, launched 2024",
+    "identifiers": "Five doors, upright vertical grille, round projector lamps with C-shaped DRLs, fixed hard roof.",
+    "evidence": "Local photograph shows the five-door body and circular front lighting. Compared with the Mahindra launch release and brochure.",
+    "reference": "https://auto.mahindra.com/press-release/mahindra-launches-the-suv-thar-roxx.html"
+  },
+  "hyundai-creta.png": {
+    "status": "Exact Match",
+    "generation": "Second generation facelift, 2024 India",
+    "identifiers": "Broad parametric grille, squared front lamp units, horizontal LED positioning light, squared wheel arches.",
+    "evidence": "Local front three-quarter view shows the facelift grille and squared lamp arrangement described in the Hyundai India exterior reference.",
+    "reference": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+  },
+  "tata-altroz-front-show.jpg": {
+    "status": "Pre-Facelift Reference",
+    "generation": "First generation pre-2025 facelift",
+    "identifiers": "Pre-facelift grille and lamp arrangement; current facelift has revised lighting and front bumper.",
+    "evidence": "Local show photograph shows the earlier front design."
+  },
+  "tata-altroz-side.jpg": {
+    "status": "Pre-Facelift Reference",
+    "generation": "First generation pre-2025 facelift",
+    "identifiers": "Earlier rear lamp and bumper styling.",
+    "evidence": "Local rear three-quarter photograph shows earlier rear styling."
+  },
+  "tata-nexon.jpg": {
+    "status": "Pre-Facelift Reference",
+    "generation": "First generation before 2023 facelift",
+    "identifiers": "Earlier front fascia compared with the split-light 2023 facelift.",
+    "evidence": "Local image shows the earlier headlamp and grille arrangement."
+  },
+  "skoda-kushaq.jpg": {
+    "status": "Pre-Facelift Reference",
+    "generation": "First generation pre-2026 refresh",
+    "identifiers": "Earlier grille and bumper; compare with the refreshed front and rear design.",
+    "evidence": "Local show image shows the earlier front fascia.",
+    "reference": "https://www.skoda-auto.co.in/news/news-detail/skoda-auto-india-redefines-value-performance-and-safety-with-launch-of-the-easy-to-love-new-kushaq"
+  },
+  "skoda-kodiaq.jpg": {
+    "status": "Unverified",
+    "generation": "Undetermined from dark photograph",
+    "identifiers": "Second-generation India model has revised lighting and grille.",
+    "evidence": "Local image is too dark to establish the generation.",
+    "reference": "https://www.skoda-auto.co.in/news/news-detail/skoda-india-defines-luxury-as-it-should-be-with-kodiaq"
+  },
+  "skoda-kylaq.jpg": {
+    "status": "Exact Match",
+    "generation": "First generation India, 2024 launch",
+    "identifiers": "Vertical slat grille, slim upper running lights, lower main lamps, compact SUV body.",
+    "evidence": "Visually inspected local auto-show photograph against the India Kylaq exterior and official design description.",
+    "reference": "https://www.skoda-auto.co.in/models/kylaq/kylaq/"
+  },
+  "tata-nexon-facelift-rear.jpg": {
+    "status": "Exact Match",
+    "generation": "First generation 2023 facelift",
+    "identifiers": "Connected rear light strip, angular corner lamps, sculpted tailgate and split bumper.",
+    "evidence": "Visually inspected local rear photograph showing the 2023 connected light strip and facelift tailgate.",
+    "reference": "https://cars.tatamotors.com/suv/nexon"
+  },
+  "mahindra-xuv-3xo-reviewed.webp": {
+    "author": "LuvsMG481",
+    "license": "CC BY-SA 4.0",
+    "generation": "XUV 3XO, launched 2024",
+    "identifiers": "Angular headlamps, vertical grille accents, black lower bumper, compact SUV body.",
+    "reference": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html",
+    "evidence": "Front three-quarter photograph shows the XUV 3XO grille, lamps and body matching the India brochure.",
+    "status": "Exact Match"
+  },
+  "mahindra-be6-reviewed.webp": {
+    "author": "Cppfront",
+    "license": "CC0",
+    "generation": "BE 6, launched 2024",
+    "identifiers": "Angular C-shaped front lighting, coupe roofline, sharply sculpted front bumper.",
+    "reference": "https://auto.mahindra.com/press-release/mahindra-unveils-be-6-formula-edition.html",
+    "evidence": "Front three-quarter photograph shows the BE 6 angular lighting and coupe body.",
+    "status": "Exact Match"
+  },
+  "kia-syros-reviewed.webp": {
+    "author": "The Drivers Hub",
+    "license": "CC BY 3.0",
+    "generation": "Syros, launched 2025",
+    "identifiers": "Upright body, vertical front lamps, dark lower grille, pronounced wheel arches.",
+    "reference": "https://www.kia.com/in/our-vehicles/syros/showroom.html",
+    "evidence": "Front three-quarter photograph shows the upright Syros body and vertical front lamps matching Kia India exterior references.",
+    "status": "Exact Match"
+  },
+  "mahindra-thar-roxx-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+  },
+  "mahindra-scorpio-n-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+  },
+  "mahindra-be6-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model page",
+    "identifiers": "Front three-quarter exterior on the model's India page.",
+    "evidence": "Visually reviewed the manufacturer model-page image.",
+    "reference": "https://www.mahindraelectricsuv.com/"
+  },
+  "mahindra-xev-9e-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.mahindraelectricsuv.com/"
+  },
+  "mahindra-xuv-3xo-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+  },
+  "mahindra-thar-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/thar/THRN.html"
+  },
+  "mahindra-xuv-7xo-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/xuv-7xo.html"
+  },
+  "mahindra-scorpio-classic-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+  },
+  "hyundai-creta-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/cretabrochuree.pdf#page=1"
+  },
+  "hyundai-ioniq5-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+  },
+  "hyundai-verna-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/verna.pdf#page=1"
+  },
+  "hyundai-venue-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+  },
+  "hyundai-exter-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 3.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf#page=3"
+  },
+  "hyundai-alcazar-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf#page=1"
+  },
+  "hyundai-venue-n-line-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+  },
+  "kia-seltos-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 3.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/Kia_Seltos_Desktop_Brochure.pdf#page=3"
+  },
+  "kia-ev9-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.kia.com/in/"
+  },
+  "nissan-magnite-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.nissan.in/vehicles/new/magnite.html"
+  },
+  "nissan-gravite-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.nissan.in/vehicles/new/nissan-gravite.html"
+  },
+  "renault-kiger-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.renault.co.in/cars/renault-kiger.html"
+  },
+  "renault-kwid-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.renault.co.in/cars/renault-kwid.html"
+  },
+  "toyota-rumion-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.toyotabharat.com/showroom/rumion/"
+  },
+  "lexus-nx-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.lexusindia.co.in/"
+  },
+  "lexus-rx-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer model imagery.",
+    "evidence": "Full vehicle inspected on contact sheet; source is the manufacturer model page.",
+    "reference": "https://www.lexusindia.co.in/models/rx-500h/"
+  },
+  "honda-amaze-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://www.hondacarindia.com/web-data/brochures/pdfs/Honda%20Amaze_1Dec26.pdf#page=2"
+  },
+  "honda-city-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Honda India 2026 City model page",
+    "reference": "https://www.hondacarindia.com/honda-city"
+  },
+  "honda-elevate-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 4.",
+    "reference": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=4"
+  },
+  "hyundai-grand-i10-nios-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/newgrandi10nios.pdf#page=1"
+  },
+  "hyundai-i20-n-line-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 3.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-linenewbrochure.pdf#page=3"
+  },
+  "isuzu-hi-lander-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.isuzu.in/assets/brochure/hi-lander.pdf#page=1"
+  },
+  "isuzu-mu-x-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://isuzu.in/assets/brochure/mux.pdf#page=1"
+  },
+  "isuzu-v-cross-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://isuzu.in/assets/brochure/v-cross.pdf#page=1"
+  },
+  "jeep-grand-cherokee-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/brochure/new-grand-cherokee-brochure.pdf#page=1"
+  },
+  "kia-carens-clavis-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/buy/Kia-Carens-Clavis-Brochure_2026_Desktop.pdf#page=1"
+  },
+  "kia-carnival-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/carnival/Carnival-desktop-Brochure.pdf#page=1"
+  },
+  "kia-ev6-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/images/buy/download-brochure/ev6/EV6_Desktop_2025.pdf?msockid=16814a4b17ee6a892a975d4816356be4#page=1"
+  },
+  "lexus-lm-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.lexusindia.co.in/wp-content/uploads/2024/11/lexus-lm350h-brochure-2023.pdf#page=1"
+  },
+  "maruti-suzuki-dzire-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=1"
+  },
+  "maruti-suzuki-s-presso-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/brochures/S-presso-Brochure.pdf#page=2"
+  },
+  "mg-zs-ev-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://dealers.mgmotor.co.in/files/banner_images/349472/978_1734166394_zsev.pdf#page=2"
+  },
+  "tata-altroz-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2025 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=1"
+  },
+  "tata-punch-ev-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 3.",
+    "reference": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/01/Punch.ev-Brochure.pdf#page=3"
+  },
+  "toyota-hilux-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-hilux.pdf#page=2"
+  },
+  "toyota-innova-crysta-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 3.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-innova-crysta.pdf#page=3"
+  },
+  "toyota-urban-cruiser-hyryder-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 2.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-urbancruiser-hyryder.pdf#page=2"
+  },
+  "volkswagen-tiguan-r-line-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 4.",
+    "reference": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/tiguan-r-line/tiguan-r-line-brochure.pdf#page=4"
+  },
+  "hyundai-creta-n-line-manufacturer.webp": {
+    "status": "Exact Match",
+    "evidence": "Visually reviewed manufacturer model page",
+    "reference": "https://org2.hyundai.com/in/en/find-a-car/creta-n-line/price"
+  },
+  "toyota-lc300-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed from manufacturer model page.",
+    "reference": "https://www.toyotabharat.com/news/2025/tkm-opens-bookings-for-the-land-cruiser-300-a-pinnacle-of-power-luxury-and-off-road-dominance.html"
+  },
+  "toyota-legender-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed from manufacturer model page.",
+    "reference": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-introduces-the-2026-legender-limited-edition.html"
+  },
+  "renault-duster-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India Duster",
+    "identifiers": "Front three-quarter exterior",
+    "evidence": "Visually reviewed Renault India launch-event imagery.",
+    "reference": "https://www.renault.co.in/events/duster-mega-reveal.html"
+  },
+  "toyota-fortuner-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/fortuner-mmc/combined-specsheet.pdf#page=1"
+  },
+  "kia-sonet-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/brochure/Sonet_Wild_Reborn_Brochure_2026_Desktop.pdf#page=1"
+  },
+  "jeep-wrangler-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/jeep_wrangler_brochure.pdf#page=1"
+  },
+  "toyota-vellfire-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf#page=1"
+  },
+  "maruti-fronx-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf#page=2"
+  },
+  "maruti-suzuki-alto-k10-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 2.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=2"
+  },
+  "toyota-urban-cruiser-taisor-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/urban-cruiser-taisor/e-brochure-uc-taisor.pdf#page=1"
+  },
+  "kia-carens-clavis-ev-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 3.",
+    "reference": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/Kia_ClavisEV_Brochure_16PP_Mobile.pdf#page=3"
+  },
+  "maruti-swift-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 4.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/document/Swift_SCNG_VerticalBrochure.pdf#page=4"
+  },
+  "hyundai-tucson-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/build-a-car/download-e-broucher/TUCSON_SUV_brochure.pdf#page=1"
+  },
+  "maruti-grand-vitara-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed in manufacturer brochure, page 1.",
+    "reference": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Media_Release_Maruti_Suzuki_equips_2025_Grand_Vitara_S_CNG_with_6_airbags_and_new_premium_features.pdf#page=1"
+  },
+  "maruti-suzuki-wagon-r-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Full exterior on brochure cover",
+    "evidence": "Visually reviewed crop of manufacturer brochure cover.",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=1"
+  },
+  "mg-motor-windsor-ev-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Full exterior on brochure cover",
+    "evidence": "Visually reviewed crop of manufacturer brochure cover.",
+    "reference": "https://dealers.mgmotor.co.in/files/banner_images/349472/4700_1734166343_Windsor.pdf#page=1"
+  },
+  "vw-virtus-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model page",
+    "identifiers": "Front three-quarter exterior on the model's India page.",
+    "evidence": "Visually reviewed the manufacturer model-page image.",
+    "reference": "https://www.volkswagen.co.in/app/site/pages/virtus-images/"
+  },
+  "hyundai-i20-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20Brochure.pdf#page=1"
+  },
+  "hyundai-aura-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed from manufacturer model page.",
+    "reference": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+  },
+  "kia-carens-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model imagery",
+    "identifiers": "Full exterior shown in manufacturer imagery.",
+    "evidence": "Full vehicle visually reviewed from manufacturer model page.",
+    "reference": "https://www.kia.com/in/our-vehicles/carens/showroom.html"
+  },
+  "toyota-hycross-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf#page=1"
+  },
+  "toyota-glanza-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-glanza.pdf#page=1"
+  },
+  "hyundai-creta-electric-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-ev.pdf#page=1"
+  },
+  "toyota-camry-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 3.",
+    "reference": "https://www.toyotabharat.com/documents/brochures/e-brochure-camry-hybrid.pdf#page=3"
+  },
+  "mercedes-benz-glc-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 1.",
+    "reference": "https://www.srmstar.mercedes-benz.co.in/content/dam/retail/india/brochure/mercedes_glc.pdf#page=1"
+  },
+  "mg-motor-hector-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India brochure",
+    "identifiers": "Vehicle exterior and model identity visually checked in the brochure image.",
+    "evidence": "Embedded brochure image reviewed on page 6.",
+    "reference": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=6"
+  },
+  "renault-triber-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model page",
+    "identifiers": "Front three-quarter exterior on the model's India page.",
+    "evidence": "Visually reviewed the manufacturer model-page image.",
+    "reference": "https://www.renault.co.in/cars/renault-triber.html?trk=public_post_comment-text"
+  },
+  "vw-taigun-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "Manufacturer India model page",
+    "identifiers": "Front three-quarter exterior on the model's India page.",
+    "evidence": "Visually reviewed the manufacturer model-page image.",
+    "reference": "https://www.volkswagen.co.in/app/site/pages/taigun-images/"
+  },
+  "audi-q5-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Audi Q5 (Verified Global Twin)",
+    "identifiers": "Clean green FY facelift Q5 matching India 2024–2026 model",
+    "evidence": "Clean green FY facelift Q5 matching India 2024–2026 model Source: Wikimedia Commons (File:Moscow, Audi Q5 green July 2026 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Moscow,_Audi_Q5_green_July_2026_01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0"
+  },
+  "audi-q8-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Audi Q8 (Verified Global Twin)",
+    "identifiers": "White Q8 facelift front three-quarter",
+    "evidence": "White Q8 facelift front three-quarter Source: Wikimedia Commons (File:Moscow, Audi Q8 white, Feb 2026 02.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Moscow,_Audi_Q8_white,_Feb_2026_02.jpg",
+    "author": "Retired electrician",
+    "license": "CC0"
+  },
+  "audi-rsq8-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Audi RS Q8 Performance (Verified Global Twin)",
+    "identifiers": "RS Q8 Performance facelift front three-quarter",
+    "evidence": "RS Q8 Performance facelift front three-quarter Source: Wikimedia Commons (File:Audi RSQ8 Facelift IMG 3647.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Audi_RSQ8_Facelift_IMG_3647.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0"
+  },
+  "bmw-i7-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW i7 (Verified Global Twin)",
+    "identifiers": "Current G70 BMW i7 xDrive60 front exterior",
+    "evidence": "Current G70 BMW i7 xDrive60 front exterior Source: Wikimedia Commons (File:2023-04 BMW i7 xDrive60 front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023-04_BMW_i7_xDrive60_front.jpg",
+    "author": "Wikisympathisant",
+    "license": "CC BY-SA 4.0"
+  },
+  "bmw-ix-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW iX (Verified Global Twin)",
+    "identifiers": "Current BMW iX xDrive50 black front three-quarter",
+    "evidence": "Current BMW iX xDrive50 black front three-quarter Source: Wikimedia Commons (File:2022 BMW iX xDrive 50 in Black, front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_BMW_iX_xDrive_50_in_Black,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0"
+  },
+  "bmw-m2-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW M2 (Verified Global Twin)",
+    "identifiers": "Current G87 BMW M2 Java Green front three-quarter",
+    "evidence": "Current G87 BMW M2 Java Green front three-quarter Source: Wikimedia Commons (File:BMW M2 (G87) IMG 5400.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:BMW_M2_(G87)_IMG_5400.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0"
+  },
+  "byd-atto3-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BYD Atto 3 (Verified Global Twin)",
+    "identifiers": "Current BYD Atto 3 exterior rear three-quarter",
+    "evidence": "Current BYD Atto 3 exterior rear three-quarter Source: Wikimedia Commons (File:2023 BYD Atto 3 2.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_BYD_Atto_3_2.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "byd-emax-7-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "BYD eMAX 7 (Verified Exact Match)",
+    "identifiers": "Auto show BYD eMAX 7 exterior front three-quarter",
+    "evidence": "Auto show BYD eMAX 7 exterior front three-quarter Source: Wikimedia Commons (File:MIAS 2025 - BYD eMAX7 Superior Captain 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:MIAS_2025_-_BYD_eMAX7_Superior_Captain_01.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "byd-seal-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BYD Seal (Verified Global Twin)",
+    "identifiers": "Black BYD Seal front three-quarter",
+    "evidence": "Black BYD Seal front three-quarter Source: Wikimedia Commons (File:BYD Seal in the Netherlands, front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:BYD_Seal_in_the_Netherlands,_front.jpg",
+    "author": "Alexis Jazz",
+    "license": "CC BY 4.0"
+  },
+  "byd-sealion7-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BYD Sealion 7 (Verified Global Twin)",
+    "identifiers": "White BYD Sealion 7 Performance AWD studio front three-quarter",
+    "evidence": "White BYD Sealion 7 Performance AWD studio front three-quarter Source: Wikimedia Commons (File:2024 BYD Sealion 7 Performance AWD (Thailand) front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_BYD_Sealion_7_Performance_AWD_(Thailand)_front_view.png",
+    "author": "iMoD Official",
+    "license": "CC BY 3.0"
+  },
+  "citroen-basalt-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Citroën Basalt (Verified Global Twin)",
+    "identifiers": "White Citroen Basalt coupe-SUV front three-quarter",
+    "evidence": "White Citroen Basalt coupe-SUV front three-quarter Source: Wikimedia Commons (File:Citroen Basalt Turbo 200 Shine 2025.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Citroen_Basalt_Turbo_200_Shine_2025.jpg",
+    "author": "RL GNZLZ",
+    "license": "CC BY-SA 2.0"
+  },
+  "force-motors-gurkha-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Force Motors Gurkha (Verified Exact Match)",
+    "identifiers": "Current Force Gurkha front view in India (dark station backdrop)",
+    "evidence": "Current Force Gurkha front view in India (dark station backdrop) Source: Wikimedia Commons (File:Force Gurkha at service station.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Force_Gurkha_at_service_station.jpg",
+    "author": "The IT Guy",
+    "license": "CC BY 3.0"
+  },
+  "hyundai-ioniq5-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai Ioniq 5 (Verified Global Twin)",
+    "identifiers": "Current 2024 Hyundai Ioniq 5 front three-quarter",
+    "evidence": "Current 2024 Hyundai Ioniq 5 front three-quarter Source: Wikimedia Commons (File:2024 Hyundai IONIQ 5 Preferred Long Range AWD in Cyber Grey, front left, 2024-03-31.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_IONIQ_5_Preferred_Long_Range_AWD_in_Cyber_Grey,_front_left,_2024-03-31.jpg",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0"
+  },
+  "hyundai-venue-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai Venue (Verified Global Twin)",
+    "identifiers": "Facelifted Venue front three-quarter auto-show shot",
+    "evidence": "Facelifted Venue front three-quarter auto-show shot Source: Wikimedia Commons (File:2025 Hyundai Venue Turbo (front), Pakuwon Mall, West Surabaya.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Venue_Turbo_(front),_Pakuwon_Mall,_West_Surabaya.jpg",
+    "author": "Alex Neman",
+    "license": "CC BY-SA 4.0"
+  },
+  "jeep-compass-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Jeep Compass (Verified Global Twin)",
+    "identifiers": "Facelifted Jeep Compass front three-quarter",
+    "evidence": "Facelifted Jeep Compass front three-quarter Source: Wikimedia Commons (File:2021 Jeep Compass Limited 4WD in Billet Silver Metallic, front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021_Jeep_Compass_Limited_4WD_in_Billet_Silver_Metallic,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0"
+  },
+  "kia-ev9-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Kia EV9 (Verified Global Twin)",
+    "identifiers": "2025 Kia EV9 Flare Red front three-quarter",
+    "evidence": "2025 Kia EV9 Flare Red front three-quarter Source: Wikimedia Commons (File:2025 Kia EV9 Land AWD Plus Pkg in Flare Red, front left, 2025-04-18.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Kia_EV9_Land_AWD_Plus_Pkg_in_Flare_Red,_front_left,_2025-04-18.jpg",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0"
+  },
+  "defender-110-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Defender 110 (Verified Global Twin)",
+    "identifiers": "Current L663 Defender 110 rear three-quarter",
+    "evidence": "Current L663 Defender 110 rear three-quarter Source: Wikimedia Commons (File:Land Rover Defender 110 L663 black (2).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_L663_black_(2).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0"
+  },
+  "land-rover-range-rover-evoque-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Range Rover Evoque (Verified Global Twin)",
+    "identifiers": "Current L551 Range Rover Evoque rear three-quarter",
+    "evidence": "Current L551 Range Rover Evoque rear three-quarter Source: Wikimedia Commons (File:Moscow, Range Rover Evoque white, Aug 2025 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Moscow,_Range_Rover_Evoque_white,_Aug_2025_01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0"
+  },
+  "land-rover-range-rover-velar-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Range Rover Velar (Verified Global Twin)",
+    "identifiers": "White Range Rover Velar facelift front three-quarter",
+    "evidence": "White Range Rover Velar facelift front three-quarter Source: Wikimedia Commons (File:Land Rover Range Rover Velar Dynamic SE (front three-quarter view) at EV LIFE KOBE 2026.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Velar_Dynamic_SE_(front_three-quarter_view)_at_EV_LIFE_KOBE_2026.jpg",
+    "author": "Aos.1905",
+    "license": "CC BY 4.0"
+  },
+  "lexus-rx-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lexus RX (Verified Global Twin)",
+    "identifiers": "Current 5th-gen Lexus RX F Sport front three-quarter",
+    "evidence": "Current 5th-gen Lexus RX F Sport front three-quarter Source: Wikimedia Commons (File:Lexus RX F Sport.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Lexus_RX_F_Sport.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahindra-thar-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Mahindra Thar (Verified Exact Match)",
+    "identifiers": "Current 3-door Mahindra Thar at Bangalore Auto Show 2025",
+    "evidence": "Current 3-door Mahindra Thar at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 142.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_142.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahindra-thar-roxx-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Mahindra Thar ROXX (Verified Exact Match)",
+    "identifiers": "White 5-door Mahindra Thar ROXX exterior",
+    "evidence": "White 5-door Mahindra Thar ROXX exterior Source: Wikimedia Commons (File:Mahindra Thar ROXX on dirt.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Mahindra_Thar_ROXX_on_dirt.jpg",
+    "author": "The Drivers Hub",
+    "license": "CC BY 4.0"
+  },
+  "mahindra-xev-9e-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Mahindra XEV 9e (Verified Exact Match)",
+    "identifiers": "Mahindra XEV 9e at Green Vehicle Expo 2025 Bangalore",
+    "evidence": "Mahindra XEV 9e at Green Vehicle Expo 2025 Bangalore Source: Wikimedia Commons (File:Green Vehicle Expo 2025 (Bangalore International Exhibition Centre) 06.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_06.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahindra-xuv-3xo-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Mahindra XUV 3XO (Verified Exact Match)",
+    "identifiers": "2025 Mahindra XUV 3XO AX7L white front three-quarter",
+    "evidence": "2025 Mahindra XUV 3XO AX7L white front three-quarter Source: Wikimedia Commons (File:2025 Mahindra XUV 3XO AX7L front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Mahindra_XUV_3XO_AX7L_front.jpg",
+    "author": "LuvsMG481",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-baleno-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Baleno (Verified Exact Match)",
+    "identifiers": "2022+ India Maruti Suzuki Baleno Alpha front three-quarter",
+    "evidence": "2022+ India Maruti Suzuki Baleno Alpha front three-quarter Source: Wikimedia Commons (File:2022 Maruti Suzuki Baleno Alpha (India) front view.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg",
+    "author": "Milind Kwatra",
+    "license": "CC BY 3.0"
+  },
+  "maruti-suzuki-dzire-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Dzire (Verified Exact Match)",
+    "identifiers": "4th-gen (2024/2025) Suzuki Dzire front three-quarter",
+    "evidence": "4th-gen (2024/2025) Suzuki Dzire front three-quarter Source: Wikimedia Commons (File:MIAS 2025 - All-new Suzuki Dzire Hybrid 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:MIAS_2025_-_All-new_Suzuki_Dzire_Hybrid_01.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-e-vitara-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki e Vitara (Verified Exact Match)",
+    "identifiers": "2025 Suzuki e Vitara front three-quarter",
+    "evidence": "2025 Suzuki e Vitara front three-quarter Source: Wikimedia Commons (File:2025 Suzuki e Vitara front view.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_e_Vitara_front_view.jpg",
+    "author": "La Revue Automobile",
+    "license": "CC BY 3.0"
+  },
+  "maruti-fronx-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Fronx (Verified Exact Match)",
+    "identifiers": "2023+ India Suzuki Fronx Delta+ front three-quarter",
+    "evidence": "2023+ India Suzuki Fronx Delta+ front three-quarter Source: Wikimedia Commons (File:2023 Suzuki Fronx 1.2 Delta+ (India) front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Suzuki_Fronx_1.2_Delta%2B_(India)_front_view.png",
+    "author": "HARSHIT 0008",
+    "license": "CC BY 3.0"
+  },
+  "maruti-jimny-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Jimny 5-Door (Verified Exact Match)",
+    "identifiers": "Suzuki Jimny 5-Door GLX 2024 front three-quarter",
+    "evidence": "Suzuki Jimny 5-Door GLX 2024 front three-quarter Source: Wikimedia Commons (File:Suzuki Jimny 1.5 GLX 5-Door 2024 (1).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_1.5_GLX_5-Door_2024_(1).jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-swift-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Maruti Suzuki Swift (Verified Global Twin)",
+    "identifiers": "4th-gen 2024/2025 Suzuki Swift front three-quarter",
+    "evidence": "4th-gen 2024/2025 Suzuki Swift front three-quarter Source: Wikimedia Commons (File:Suzuki Swift 1.2 GLX 2025 (54315444201).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_1.2_GLX_2025_(54315444201).jpg",
+    "author": "RL GNZLZ from Chile",
+    "license": "CC BY-SA 2.0"
+  },
+  "maruti-suzuki-victoris-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Victoris (Verified Exact Match)",
+    "identifiers": "2025 Maruti Suzuki Victoris CNG auto-show front three-quarter",
+    "evidence": "2025 Maruti Suzuki Victoris CNG auto-show front three-quarter Source: Wikimedia Commons (File:Suzuki Victoris CBG.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Suzuki_Victoris_CBG.jpg",
+    "author": "TTTNIS",
+    "license": "CC0"
+  },
+  "maruti-suzuki-xl6-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki XL6 (Verified Exact Match)",
+    "identifiers": "White Maruti Suzuki XL6 front three-quarter",
+    "evidence": "White Maruti Suzuki XL6 front three-quarter Source: Wikimedia Commons (File:Maruti Suzuki XL6 (front).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_XL6_(front).jpg",
+    "author": "Agratsa",
+    "license": "CC BY-SA 4.0"
+  },
+  "mercedes-e-class-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Mercedes-Benz E-Class LWB (Verified Global Twin)",
+    "identifiers": "Current W214 E-Class front three-quarter (SWB global twin of India V214 LWB)",
+    "evidence": "Current W214 E-Class front three-quarter (SWB global twin of India V214 LWB) Source: Wikimedia Commons (File:Mercedes-Benz W214 1X7A1841.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "mercedes-sclass-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Mercedes-Benz S-Class (Verified Global Twin)",
+    "identifiers": "Current W223 Mercedes-Benz S-Class front three-quarter",
+    "evidence": "Current W223 Mercedes-Benz S-Class front three-quarter Source: Wikimedia Commons (File:0 Mercedes-Benz W223 3.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:0_Mercedes-Benz_W223_3.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0"
+  },
+  "mg-motor-astor-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "MG Motor Astor (Verified Exact Match)",
+    "identifiers": "India MG Astor Sharp 220 Turbo front three-quarter",
+    "evidence": "India MG Astor Sharp 220 Turbo front three-quarter Source: Wikimedia Commons (File:2021 MG Astor Sharp 220 Turbo (India) front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021_MG_Astor_Sharp_220_Turbo_(India)_front_view.png",
+    "author": "DriveSpark",
+    "license": "CC BY 3.0"
+  },
+  "mg-comet-ev-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "MG Motor Comet EV (Verified Exact Match)",
+    "identifiers": "White MG Comet EV side profile",
+    "evidence": "White MG Comet EV side profile Source: Wikimedia Commons (File:MG Comet EV side view.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:MG_Comet_EV_side_view.jpg",
+    "author": "Saiphani02",
+    "license": "CC BY-SA 4.0"
+  },
+  "mg-cyberster-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MG Motor Cyberster (Verified Global Twin)",
+    "identifiers": "Red MG Cyberster IAA 2023 front three-quarter",
+    "evidence": "Red MG Cyberster IAA 2023 front three-quarter Source: Wikimedia Commons (File:MG Cyberster IAA 2023 1X7A0183.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:MG_Cyberster_IAA_2023_1X7A0183.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "mini-cooper-se-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MINI Cooper SE (Verified Global Twin)",
+    "identifiers": "Blazing Blue J01 MINI Cooper SE front three-quarter",
+    "evidence": "Blazing Blue J01 MINI Cooper SE front three-quarter Source: Wikimedia Commons (File:MINI J01 Cooper SE Favoured Blazing Blue (3).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:MINI_J01_Cooper_SE_Favoured_Blazing_Blue_(3).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0"
+  },
+  "nissan-magnite-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Nissan Magnite (Verified Exact Match)",
+    "identifiers": "2024/2025 facelift Nissan Magnite at Bangalore Auto Show 2025",
+    "evidence": "2024/2025 facelift Nissan Magnite at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 67.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_67.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "porsche-911-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Porsche 911 (Verified Global Twin)",
+    "identifiers": "Porsche 992 GT3 rear three-quarter",
+    "evidence": "Porsche 992 GT3 rear three-quarter Source: Wikimedia Commons (File:Porsche 911 992 GT3 Rear.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Porsche_911_992_GT3_Rear.jpg",
+    "author": "MrWalkr",
+    "license": "CC BY-SA 4.0"
+  },
+  "renault-kiger-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Renault Kiger (Verified Exact Match)",
+    "identifiers": "2025 Renault Kiger facelift at Bangalore Auto Show 2025",
+    "evidence": "2025 Renault Kiger facelift at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 28.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_28.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "renault-kwid-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Renault Kwid (Verified Exact Match)",
+    "identifiers": "Renault Kwid at Bangalore Auto Show 2025",
+    "evidence": "Renault Kwid at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 27.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_27.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "renault-triber-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Renault Triber (Verified Exact Match)",
+    "identifiers": "2025 Renault Triber facelift at Bangalore Auto Show 2025",
+    "evidence": "2025 Renault Triber facelift at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 26.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_26.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "skoda-kodiaq-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Skoda Kodiaq (Verified Global Twin)",
+    "identifiers": "2nd-gen Skoda Kodiaq II studio photo (Auto Zuerich 2023)",
+    "evidence": "2nd-gen Skoda Kodiaq II studio photo (Auto Zuerich 2023) Source: Wikimedia Commons (File:Škoda Kodiaq II Auto Zuerich 2023 1X7A0985.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_II_Auto_Zuerich_2023_1X7A0985.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "skoda-slavia-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Skoda Slavia (Verified Exact Match)",
+    "identifiers": "India Skoda Slavia rear three-quarter",
+    "evidence": "India Skoda Slavia rear three-quarter Source: Wikimedia Commons (File:Skoda Slavia Side view.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Skoda_Slavia_Side_view.jpg",
+    "author": "Saiphani02",
+    "license": "CC BY-SA 4.0"
+  },
+  "tata-curvv-ev-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Curvv.ev (Verified Exact Match)",
+    "identifiers": "India Tata Curvv.ev rear three-quarter",
+    "evidence": "India Tata Curvv.ev rear three-quarter Source: Wikimedia Commons (File:Tata Curvv.EV.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Tata_Curvv.EV.jpg",
+    "author": "VideshiBhaktNRI",
+    "license": "CC0"
+  },
+  "vw-taigun-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Volkswagen Taigun (Verified Exact Match)",
+    "identifiers": "India Volkswagen Taigun front three-quarter",
+    "evidence": "India Volkswagen Taigun front three-quarter Source: Wikimedia Commons (File:Volkswagen Taigun front 20230528.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Volkswagen_Taigun_front_20230528.jpg",
+    "author": "Dairokkan9",
+    "license": "CC BY-SA 4.0"
+  },
+  "volkswagen-tiguan-r-line-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volkswagen Tiguan R-Line (Verified Global Twin)",
+    "identifiers": "2025 Volkswagen Tiguan R-Line white side/3-4 (small windshield card)",
+    "evidence": "2025 Volkswagen Tiguan R-Line white side/3-4 (small windshield card) Source: Wikimedia Commons (File:2025 Volkswagen Tiguan Highline R-Line 4MOTION in Oryx White Pearl, front left, 2025-05-18.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Tiguan_Highline_R-Line_4MOTION_in_Oryx_White_Pearl,_front_left,_2025-05-18.jpg",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0"
+  },
+  "volvo-ex30-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volvo EX30 (Verified Global Twin)",
+    "identifiers": "White Volvo EX30 Ultra front three-quarter",
+    "evidence": "White Volvo EX30 Ultra front three-quarter Source: Wikimedia Commons (File:Volvo EX30 Ultra P5 Long Range (front three-quarter view) at EV LIFE KOBE 2026 (2).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_P5_Long_Range_(front_three-quarter_view)_at_EV_LIFE_KOBE_2026_(2).jpg",
+    "author": "Aos.1905",
+    "license": "CC BY 4.0"
+  },
+  "volvo-ex90-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volvo EX90 (Verified Global Twin)",
+    "identifiers": "White Volvo EX90 front three-quarter",
+    "evidence": "White Volvo EX90 front three-quarter Source: Wikimedia Commons (File:2023 Volvo EX90 (China) front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Volvo_EX90_(China)_front_view.png",
+    "author": "Autosdeprimera",
+    "license": "CC BY 3.0"
+  },
+  "bmw-i5-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW i5 (Verified Global Twin)",
+    "identifiers": "Current G60 BMW i5 front three-quarter",
+    "evidence": "Current G60 BMW i5 front three-quarter Source: Wikimedia Commons (File:2023 BMW i5 2.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_BMW_i5_2.jpg",
+    "author": "Calreyn88",
+    "license": "CC0"
+  },
+  "bmw-ix1-lwb-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW iX1 LWB (Verified Global Twin)",
+    "identifiers": "Current U11 BMW iX1 front three-quarter (SWB global twin of India LWB)",
+    "evidence": "Current U11 BMW iX1 front three-quarter (SWB global twin of India LWB) Source: Wikimedia Commons (File:2023 BMW iX1 U11 front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_BMW_iX1_U11_front_view.png",
+    "author": "AutobildEs",
+    "license": "CC BY 3.0"
+  },
+  "bmw-x1-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW X1 (Verified Global Twin)",
+    "identifiers": "2026 U11 BMW X1 xDrive20i front three-quarter",
+    "evidence": "2026 U11 BMW X1 xDrive20i front three-quarter Source: Wikimedia Commons (File:2026 BMW X1 xDrive20i 682RK2 front - my rental car for QLD.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2026_BMW_X1_xDrive20i_682RK2_front_-_my_rental_car_for_QLD.jpg",
+    "author": "LuvsMG481",
+    "license": "CC BY-SA 4.0"
+  },
+  "hyundai-i20-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai i20 (Verified Global Twin)",
+    "identifiers": "2023+ Hyundai i20 BC3 facelift Auto Zuerich front three-quarter",
+    "evidence": "2023+ Hyundai i20 BC3 facelift Auto Zuerich front three-quarter Source: Wikimedia Commons (File:Hyundai i20 (BC3) Facelift Auto Zuerich 2023 1X7A0968.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Hyundai_i20_(BC3)_Facelift_Auto_Zuerich_2023_1X7A0968.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "jeep-wrangler-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Jeep Wrangler (Verified Global Twin)",
+    "identifiers": "2025 Jeep Wrangler JL facelift orange front three-quarter (2-door global twin)",
+    "evidence": "2025 Jeep Wrangler JL facelift orange front three-quarter (2-door global twin) Source: Wikimedia Commons (File:2025 Jeep Wrangler 2-Door Sport in Joose, front right, 2025-08-24.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Jeep_Wrangler_2-Door_Sport_in_Joose,_front_right,_2025-08-24.jpg",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0"
+  },
+  "land-rover-discovery-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Discovery (Verified Global Twin)",
+    "identifiers": "Current L462 Land Rover Discovery 5 white front three-quarter",
+    "evidence": "Current L462 Land Rover Discovery 5 white front three-quarter Source: Wikimedia Commons (File:0 Land Rover Discovery 5 1.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:0_Land_Rover_Discovery_5_1.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0"
+  },
+  "land-rover-discovery-sport-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Discovery Sport (Verified Global Twin)",
+    "identifiers": "2023+ facelift Land Rover Discovery Sport black front three-quarter",
+    "evidence": "2023+ facelift Land Rover Discovery Sport black front three-quarter Source: Wikimedia Commons (File:2023 Land Rover Discovery S in Santorini Black Metallic, front right.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Discovery_S_in_Santorini_Black_Metallic,_front_right.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "lexus-nx-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lexus NX (Verified Global Twin)",
+    "identifiers": "Current AZ20 Lexus NX Overtrail front three-quarter",
+    "evidence": "Current AZ20 Lexus NX Overtrail front three-quarter Source: Wikimedia Commons (File:Lexus NX (AZ20) Overtrail Auto Zuerich 2024 DSC 6482.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Lexus_NX_(AZ20)_Overtrail_Auto_Zuerich_2024_DSC_6482.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "skoda-kushaq-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Skoda Kushaq (Verified Exact Match)",
+    "identifiers": "India Skoda Kushaq at Bangalore Auto Show 2025",
+    "evidence": "India Skoda Kushaq at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 82.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_82.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "tata-harrier-ev-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Harrier.ev (Verified Exact Match)",
+    "identifiers": "Tata Harrier.ev at Bangalore Auto Show 2025",
+    "evidence": "Tata Harrier.ev at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 110.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_110.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "tata-punch-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Punch (Verified Exact Match)",
+    "identifiers": "India Tata Punch Creative front three-quarter",
+    "evidence": "India Tata Punch Creative front three-quarter Source: Wikimedia Commons (File:2021 Tata Punch Creative (India) front view 01.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021_Tata_Punch_Creative_(India)_front_view_01.png",
+    "author": "Athira Murali",
+    "license": "CC BY 3.0"
+  },
+  "tata-punch-ev-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Punch.ev (Verified Exact Match)",
+    "identifiers": "Tata Punch.ev at Bangalore Auto Show 2025",
+    "evidence": "Tata Punch.ev at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 107.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_107.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "tata-tiago-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Tiago (Verified Exact Match)",
+    "identifiers": "India Tata Tiago XZA+ front three-quarter",
+    "evidence": "India Tata Tiago XZA+ front three-quarter Source: Wikimedia Commons (File:2022 Tata Tiago XZA+ front 20230512.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+    "author": "Dairokkan9",
+    "license": "CC BY-SA 4.0"
+  },
+  "citroen-aircrossx-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Citroën AircrossX (Verified Global Twin)",
+    "identifiers": "Citroen C3 Aircross CC24 front three-quarter",
+    "evidence": "Citroen C3 Aircross CC24 front three-quarter Source: Wikimedia Commons (File:2023 Citroën C3 Aircross 1.2 CC24 (Indonesia) front view.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Citro%C3%ABn_C3_Aircross_1.2_CC24_(Indonesia)_front_view.jpg",
+    "author": "Andra Febrian",
+    "license": "CC BY-SA 4.0"
+  },
+  "hyundai-bayon-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai Bayon (Verified Global Twin)",
+    "identifiers": "2024 Hyundai Bayon rear three-quarter",
+    "evidence": "2024 Hyundai Bayon rear three-quarter Source: Wikimedia Commons (File:2024 Hyundai Bayon DSC 8247.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Bayon_DSC_8247.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0"
+  },
+  "hyundai-tucson-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai Tucson (Verified Global Twin)",
+    "identifiers": "Current NX4 Hyundai Tucson facelift rear three-quarter",
+    "evidence": "Current NX4 Hyundai Tucson facelift rear three-quarter Source: Wikimedia Commons (File:Hyundai TUCSON (NX4) N-Line 1.5T white FIFTH GEN FACELIFT Changting, Fujian 2026-09-21 (2).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Hyundai_TUCSON_(NX4)_N-Line_1.5T_white_FIFTH_GEN_FACELIFT_Changting,_Fujian_2026-09-21_(2).jpg",
+    "author": "Avante2025",
+    "license": "CC BY 4.0"
+  },
+  "kia-carens-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Kia Carens (Verified Global Twin)",
+    "identifiers": "All-new 2025/2026 Kia Carens GIIAS front view",
+    "evidence": "All-new 2025/2026 Kia Carens GIIAS front view Source: Wikimedia Commons (File:Front look of Kia All-new Carens during GIIAS 2026 in Bandung 20260913 193540.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Front_look_of_Kia_All-new_Carens_during_GIIAS_2026_in_Bandung_20260913_193540.jpg",
+    "author": "M Raisfath",
+    "license": "CC BY 4.0"
+  },
+  "land-rover-range-rover-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Land Rover Range Rover (Verified Exact Match)",
+    "identifiers": "Current L460 Range Rover at Bangalore Auto Show 2025",
+    "evidence": "Current L460 Range Rover at Bangalore Auto Show 2025 Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 109.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_109.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-suzuki-brezza-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki Brezza (Verified Exact Match)",
+    "identifiers": "2026 Maruti Suzuki Brezza facelift exterior",
+    "evidence": "2026 Maruti Suzuki Brezza facelift exterior Source: Wikimedia Commons (File:2026 maruti brezza facelift introduction 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2026_maruti_brezza_facelift_introduction_01.jpg",
+    "author": "Blthippeswamy",
+    "license": "CC0"
+  },
+  "mercedes-benz-gla-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Mercedes-Benz GLA (Verified Global Twin)",
+    "identifiers": "2023 H247 Mercedes-AMG GLA45S front three-quarter",
+    "evidence": "2023 H247 Mercedes-AMG GLA45S front three-quarter Source: Wikimedia Commons (File:2023 Mercedes GLA45S 4MATIC+ Auto.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Mercedes_GLA45S_4MATIC%2B_Auto.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "mg-motor-m9-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MG Motor M9 (Verified Global Twin)",
+    "identifiers": "Maxus/MG Mifa 9 (M9) IAA 2023 front three-quarter",
+    "evidence": "Maxus/MG Mifa 9 (M9) IAA 2023 front three-quarter Source: Wikimedia Commons (File:Maxus Mifa 9 IAA 2023 1X7A0174.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Maxus_Mifa_9_IAA_2023_1X7A0174.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "mg-motor-majestor-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MG Motor Majestor (Verified Global Twin)",
+    "identifiers": "2026 Maxus/MG Majestor (D90) auto-show front three-quarter",
+    "evidence": "2026 Maxus/MG Majestor (D90) auto-show front three-quarter Source: Wikimedia Commons (File:Expo Auto Chino 2026. Maxus - (2).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Expo_Auto_Chino_2026._Maxus_-_(2).jpg",
+    "author": "Just a Man",
+    "license": "CC BY 4.0"
+  },
+  "mg-motor-windsor-ev-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MG Motor Windsor EV (Verified Global Twin)",
+    "identifiers": "2024 Wuling Cloud EV (global twin of MG Windsor EV)",
+    "evidence": "2024 Wuling Cloud EV (global twin of MG Windsor EV) Source: Wikimedia Commons (File:2024 Wuling Cloud EV in Pristine White taken in Bandung, West Java 40173 01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Wuling_Cloud_EV_in_Pristine_White_taken_in_Bandung,_West_Java_40173_01.jpg",
+    "author": "MoCars",
+    "license": "CC0"
+  },
+  "tata-sierra-commons-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Sierra (Verified Exact Match)",
+    "identifiers": "Yellow 2026 Tata Sierra photographed in Bengaluru, India",
+    "evidence": "Yellow 2026 Tata Sierra photographed in Bengaluru, India Source: Wikimedia Commons (File:Tata Sierra (Yellow), Bengaluru (2026).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Tata_Sierra_(Yellow),_Bengaluru_(2026).jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "volvo-ec40-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volvo EC40 (Verified Global Twin)",
+    "identifiers": "2024 Volvo C40/EC40 Recharge Twin AWD front three-quarter",
+    "evidence": "2024 Volvo C40/EC40 Recharge Twin AWD front three-quarter Source: Wikimedia Commons (File:2024 Volvo C40 P8 Recharge Twin AWD in Crystal White, front left, 06-21-2024.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Volvo_C40_P8_Recharge_Twin_AWD_in_Crystal_White,_front_left,_06-21-2024.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "volvo-xc90-commons-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volvo XC90 (Verified Global Twin)",
+    "identifiers": "2nd-gen Volvo XC90 II white front three-quarter",
+    "evidence": "2nd-gen Volvo XC90 II white front three-quarter Source: Wikimedia Commons (File:0 Volvo XC90 II 1.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:0_Volvo_XC90_II_1.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0"
+  },
+  "aston-martin-db12-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Aston Martin DB12 (Verified Global Twin)",
+    "identifiers": "2024 Aston Martin DB12 purple front three-quarter",
+    "evidence": "2024 Aston Martin DB12 purple front three-quarter. Source: Wikimedia Commons (File:2024 Aston Martin DB12 4.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Aston_Martin_DB12_4.jpg",
+    "author": "Calreyn88",
+    "license": "CC0"
+  },
+  "aston-martin-dbx707-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Aston Martin DBX707 (Verified Global Twin)",
+    "identifiers": "2023 Aston Martin DBX707 green front three-quarter",
+    "evidence": "2023 Aston Martin DBX707 green front three-quarter. Source: Wikimedia Commons (File:2023 Aston Martin DBX 707 Auto.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Aston_Martin_DBX_707_Auto.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY 4.0"
+  },
+  "aston-martin-vanquish-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Aston Martin Vanquish (Verified Global Twin)",
+    "identifiers": "2025 Aston Martin Vanquish V12 black front three-quarter",
+    "evidence": "2025 Aston Martin Vanquish V12 black front three-quarter. Source: Wikimedia Commons (File:2025 Aston Martin Vanquish Auto.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Aston_Martin_Vanquish_Auto.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "aston-martin-vantage-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Aston Martin Vantage (Verified Global Twin)",
+    "identifiers": "2025 Aston Martin Vantage yellow front three-quarter",
+    "evidence": "2025 Aston Martin Vantage yellow front three-quarter. Source: Wikimedia Commons (File:2025 Aston Martin V8 Vantage S Auto.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Aston_Martin_V8_Vantage_S_Auto.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "bentley-bentayga-ewb-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Bentley Bentayga EWB (Verified Global Twin)",
+    "identifiers": "Bentley Bentayga EWB Auto Zuerich front three-quarter",
+    "evidence": "Bentley Bentayga EWB Auto Zuerich front three-quarter. Source: Wikimedia Commons (File:Bentley Bentayga EWB Auto Zuerich 2023 1X7A1234.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_EWB_Auto_Zuerich_2023_1X7A1234.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "ferrari-12cilindri-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Ferrari 12Cilindri (Verified Global Twin)",
+    "identifiers": "2025 Ferrari 12Cilindri Rosso Imola front three-quarter",
+    "evidence": "2025 Ferrari 12Cilindri Rosso Imola front three-quarter. Source: Wikimedia Commons (File:2025 Ferrari 12Cilindri in Rosso Imola, front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_in_Rosso_Imola,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 4.0"
+  },
+  "ferrari-296-gtb-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Ferrari 296 GTB (Verified Global Twin)",
+    "identifiers": "Ferrari 296 GTB front three-quarter",
+    "evidence": "Ferrari 296 GTB front three-quarter. Source: Wikimedia Commons (File:2022 Ferrari 296 GTB (69705).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_(69705).jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "ferrari-purosangue-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Ferrari Purosangue (Verified Global Twin)",
+    "identifiers": "2024 Ferrari Purosangue Grigio Titanio front three-quarter",
+    "evidence": "2024 Ferrari Purosangue Grigio Titanio front three-quarter. Source: Wikimedia Commons (File:2024 Ferrari Purosangue in Grigio Titanio, front left (Miller).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_in_Grigio_Titanio,_front_left_(Miller).jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0"
+  },
+  "ferrari-roma-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Ferrari Roma (Verified Global Twin)",
+    "identifiers": "Ferrari Roma white rear three-quarter",
+    "evidence": "Ferrari Roma white rear three-quarter. Source: Wikimedia Commons (File:2021–2024 Ferrari Roma, white, Golden Super Cruise 2026-09-05.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021%E2%80%932024_Ferrari_Roma,_white,_Golden_Super_Cruise_2026-09-05.jpg",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 4.0"
+  },
+  "ferrari-sf90-stradale-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Ferrari SF90 Stradale (Verified Global Twin)",
+    "identifiers": "Ferrari SF90 Stradale red front three-quarter",
+    "evidence": "Ferrari SF90 Stradale red front three-quarter. Source: Wikimedia Commons (File:2022 Ferrari SF90 Stradale, red - front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Stradale,_red_-_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0"
+  },
+  "hindustan-ambassador-ext-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Hindustan Motors Ambassador (Verified Exact Match)",
+    "identifiers": "1996 Hindustan Ambassador exterior",
+    "evidence": "1996 Hindustan Ambassador exterior. Source: Wikimedia Commons (File:1996 Hindustan Ambassador N574PVL Old Warden 17-08-2024 (54320022287).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:1996_Hindustan_Ambassador_N574PVL_Old_Warden_17-08-2024_(54320022287).jpg",
+    "author": "Rob Hodgkins",
+    "license": "CC BY-SA 2.0"
+  },
+  "jsw-combat-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "JSW Motors Combat (Verified Global Twin)",
+    "identifiers": "Chery Jetour T2 / Traveller (global twin of JSW Combat PHEV)",
+    "evidence": "Chery Jetour T2 / Traveller (global twin of JSW Combat PHEV). Source: Wikimedia Commons (File:Jetour Traveller 011.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Jetour_Traveller_011.jpg",
+    "author": "Zotyefan",
+    "license": "CC0"
+  },
+  "lamborghini-revuelto-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lamborghini Revuelto (Verified Global Twin)",
+    "identifiers": "2024 Lamborghini Revuelto front three-quarter",
+    "evidence": "2024 Lamborghini Revuelto front three-quarter. Source: Wikimedia Commons (File:2024 Lamborghini Revuelto 12.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Revuelto_12.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "lamborghini-temerario-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lamborghini Temerario (Verified Global Twin)",
+    "identifiers": "2026 Lamborghini Temerario rear three-quarter",
+    "evidence": "2026 Lamborghini Temerario rear three-quarter. Source: Wikimedia Commons (File:Lamborghini Temerario (2026) (55081181722).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_(2026)_(55081181722).jpg",
+    "author": "Charles from Port Chester, New York",
+    "license": "CC0"
+  },
+  "lamborghini-urus-se-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lamborghini Urus SE (Verified Global Twin)",
+    "identifiers": "2025 Lamborghini Urus SE PHEV front three-quarter",
+    "evidence": "2025 Lamborghini Urus SE PHEV front three-quarter. Source: Wikimedia Commons (File:2025 Lamborghini Urus SE PHEV - 3996cc 4.0 (789PS) PHEV - Blu Aegir - 02-2025, Front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_Lamborghini_Urus_SE_PHEV_-_3996cc_4.0_(789PS)_PHEV_-_Blu_Aegir_-_02-2025,_Front.jpg",
+    "author": "Harvey Bold",
+    "license": "CC0"
+  },
+  "lotus-eletre-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lotus Eletre (Verified Global Twin)",
+    "identifiers": "2023 Lotus Eletre front three-quarter",
+    "evidence": "2023 Lotus Eletre front three-quarter. Source: Wikimedia Commons (File:2023 Lotus Eletre front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Lotus_Eletre_front.jpg",
+    "author": "Rutger van der Maar",
+    "license": "CC BY 2.0"
+  },
+  "lotus-emeya-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lotus Emeya (Verified Global Twin)",
+    "identifiers": "2024 Lotus Emeya S Akoya White front three-quarter",
+    "evidence": "2024 Lotus Emeya S Akoya White front three-quarter. Source: Wikimedia Commons (File:2024 Lotus Emeya S in Akoya White, front right.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Emeya_S_in_Akoya_White,_front_right.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "lotus-emira-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Lotus Emira (Verified Global Twin)",
+    "identifiers": "2024 Lotus Emira black front three-quarter",
+    "evidence": "2024 Lotus Emira black front three-quarter. Source: Wikimedia Commons (File:2024 Lotus Emira 5.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Emira_5.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-800-ext-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Maruti Suzuki 800 (Verified Exact Match)",
+    "identifiers": "1987 Maruti Suzuki 800 exterior",
+    "evidence": "1987 Maruti Suzuki 800 exterior. Source: Wikimedia Commons (File:A Feb 1987 Facelift Model of Maruti Suzuki 800 in India.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:A_Feb_1987_Facelift_Model_of_Maruti_Suzuki_800_in_India.jpg",
+    "author": "Simrandeep CHAMAK",
+    "license": "CC BY-SA 4.0"
+  },
+  "maserati-grecale-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Maserati Grecale (Verified Global Twin)",
+    "identifiers": "2023 Maserati Grecale Modena front three-quarter",
+    "evidence": "2023 Maserati Grecale Modena front three-quarter. Source: Wikimedia Commons (File:2023 Maserati Grecale Modena MHEV S-A 2.0 Front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Maserati_Grecale_Modena_MHEV_S-A_2.0_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0"
+  },
+  "maserati-mc20-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Maserati MC20 (Verified Global Twin)",
+    "identifiers": "2023 Maserati MC20 white front three-quarter",
+    "evidence": "2023 Maserati MC20 white front three-quarter. Source: Wikimedia Commons (File:2023 Denver Auto Show Maserati MC20 front quarter.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Denver_Auto_Show_Maserati_MC20_front_quarter.jpg",
+    "author": "Corqe",
+    "license": "CC0"
+  },
+  "rolls-royce-cullinan-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Rolls-Royce Cullinan Series II (Verified Global Twin)",
+    "identifiers": "Rolls-Royce Cullinan Series II front three-quarter",
+    "evidence": "Rolls-Royce Cullinan Series II front three-quarter. Source: Wikimedia Commons (File:2024 Rolls-Royce Cullinan (70701).jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Rolls-Royce_Cullinan_(70701).jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0"
+  },
+  "rolls-royce-spectre-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Rolls-Royce Spectre (Verified Global Twin)",
+    "identifiers": "2024 Rolls-Royce Spectre Arctic White front three-quarter",
+    "evidence": "2024 Rolls-Royce Spectre Arctic White front three-quarter. Source: Wikimedia Commons (File:2024 Rolls-Royce Spectre in Arctic White, front right.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Rolls-Royce_Spectre_in_Arctic_White,_front_right.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 4.0"
+  },
+  "tata-indica-ext-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "Tata Motors Indica (Verified Exact Match)",
+    "identifiers": "2009 Tata Indica 1.4 front three-quarter",
+    "evidence": "2009 Tata Indica 1.4 front three-quarter. Source: Wikimedia Commons (File:2009 Tata Indica 1.4 front.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2009_Tata_Indica_1.4_front.jpg",
+    "author": "Rutger van der Maar",
+    "license": "CC BY 2.0"
+  },
+  "tesla-model-y-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Tesla Model Y (Verified Global Twin)",
+    "identifiers": "Tesla Model Y blue front three-quarter",
+    "evidence": "Tesla Model Y blue front three-quarter. Source: Wikimedia Commons (File:(SGP-Singapore) Private Tesla Model Y No-plate 2025-01-26.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Private_Tesla_Model_Y_No-plate_2025-01-26.jpg",
+    "author": "S5A-0043",
+    "license": "CC BY 4.0"
+  },
+  "vinfast-vf-3-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF 3 (Verified Global Twin)",
+    "identifiers": "2025 VinFast VF 3 front three-quarter",
+    "evidence": "2025 VinFast VF 3 front three-quarter. Source: Wikimedia Commons (File:2025 VinFast VF 3, front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_3,_front_left.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-5-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF 5 (Verified Global Twin)",
+    "identifiers": "2025 VinFast VF 5 blue front three-quarter",
+    "evidence": "2025 VinFast VF 5 blue front three-quarter. Source: Wikimedia Commons (File:2025 VinFast VF 5 in Vinfast Blue, front left.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_5_in_Vinfast_Blue,_front_left.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-6-ext-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "VinFast VF 6 (Verified Exact Match)",
+    "identifiers": "VinFast VF 6 at Bangalore Auto Show 2025",
+    "evidence": "VinFast VF 6 at Bangalore Auto Show 2025. Source: Wikimedia Commons (File:4th International Auto Show, Bangalore (2025) 176.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_176.jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-7-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF 7 (Verified Global Twin)",
+    "identifiers": "2025 VinFast VF 7 blue front three-quarter",
+    "evidence": "2025 VinFast VF 7 blue front three-quarter. Source: Wikimedia Commons (File:2025 VinFast VF 7 in Vinfast Blue, front right.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_7_in_Vinfast_Blue,_front_right.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-mpv-7-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF MPV 7 (Verified Global Twin)",
+    "identifiers": "2025 VinFast Limo Green / VF MPV 7 global twin",
+    "evidence": "2025 VinFast Limo Green / VF MPV 7 global twin. Source: Wikimedia Commons (File:2025 VinFast Limo Green (Vietnam) front view.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2025_VinFast_Limo_Green_(Vietnam)_front_view.png",
+    "author": "VinhXXX",
+    "license": "CC BY 3.0"
+  },
+  "mercedes-benz-glc-electric-ext-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Mercedes-Benz GLC Electric (IAA 2025)",
+    "identifiers": "EQ Technology GLC rear/3-4",
+    "evidence": "Matches November 2026 India-launched GLC 400 4MATIC Electric.",
+    "reference": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1967.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0"
+  },
+  "audi-q8-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Audi Q8 (Interior)",
+    "identifiers": "Audi Q8 dual-screen cockpit interior",
+    "evidence": "Audi Q8 dual-screen cockpit interior. Source: Wikimedia Commons (File:2021 Audi Q8 interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q8_interior.jpg",
+    "author": "deathpallie325",
+    "license": "CC BY-SA 4.0"
+  },
+  "bmw-ix-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BMW iX (Interior)",
+    "identifiers": "BMW iX curved-display dashboard interior",
+    "evidence": "BMW iX curved-display dashboard interior. Source: Wikimedia Commons (File:BMW iX Dashboard CRI 04 2022 5612.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0"
+  },
+  "byd-sealion7-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "BYD Sealion 7 (Interior)",
+    "identifiers": "BYD Sealion 7 RHD rotating-screen interior",
+    "evidence": "BYD Sealion 7 RHD rotating-screen interior. Source: Wikimedia Commons (File:BYD Sealion 07 EV interior at Grand Idonesia.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_07_EV_interior_at_Grand_Idonesia.jpg",
+    "author": "MRWikiTankenTai",
+    "license": "CC BY-SA 4.0"
+  },
+  "kia-ev9-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Kia EV9 (Interior)",
+    "identifiers": "Kia EV9 dual-screen dashboard interior",
+    "evidence": "Kia EV9 dual-screen dashboard interior. Source: Wikimedia Commons (File:2023 Kia EV9 interior.png).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Kia_EV9_interior.png",
+    "author": "Car and Driver España",
+    "license": "CC BY 3.0"
+  },
+  "defender-110-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Defender 110 (Interior)",
+    "identifiers": "Land Rover Defender L663 tan/charcoal dashboard interior",
+    "evidence": "Land Rover Defender L663 tan/charcoal dashboard interior. Source: Wikimedia Commons (File:2023 Land Rover Defender interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Defender_interior.jpg",
+    "author": "deathpallie325",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-jimny-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Maruti Suzuki Jimny 5-Door (Interior)",
+    "identifiers": "Suzuki Jimny JB74 RHD cockpit interior",
+    "evidence": "Suzuki Jimny JB74 RHD cockpit interior. Source: Wikimedia Commons (File:2019 Suzuki Jimny AllGrip Interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_AllGrip_Interior.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0"
+  },
+  "maruti-swift-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Maruti Suzuki Swift (Interior)",
+    "identifiers": "4th-gen 2024/2025 Suzuki Swift RHD interior",
+    "evidence": "4th-gen 2024/2025 Suzuki Swift RHD interior. Source: Wikimedia Commons (File:Suzuki Swift HYBRID MX 5MT 2023 JAPAN Interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_HYBRID_MX_5MT_2023_JAPAN_Interior.jpg",
+    "author": "Suzuki-Ham",
+    "license": "CC0"
+  },
+  "mg-motor-windsor-ev-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "MG Motor Windsor EV (Interior)",
+    "identifiers": "Wuling Cloud EV / MG Windsor EV RHD interior",
+    "evidence": "Wuling Cloud EV / MG Windsor EV RHD interior. Source: Wikimedia Commons (File:2024 Wuling Cloud EV Interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Wuling_Cloud_EV_Interior.jpg",
+    "author": "MoCars",
+    "license": "CC0"
+  },
+  "tesla-model-y-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Tesla Model Y (Interior)",
+    "identifiers": "Tesla Model Y RHD minimalist touchscreen interior",
+    "evidence": "Tesla Model Y RHD minimalist touchscreen interior. Source: Wikimedia Commons (File:(SGP-Singapore) Showcar Tesla Model Y No-plate Interior 2025-02-01.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Tesla_Model_Y_No-plate_Interior_2025-02-01.jpg",
+    "author": "S5A-0043",
+    "license": "CC BY 4.0"
+  },
+  "hyundai-ioniq5-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Hyundai Ioniq 5 (Interior)",
+    "identifiers": "Hyundai Ioniq 5 RHD dual-screen dashboard interior",
+    "evidence": "Hyundai Ioniq 5 RHD dual-screen dashboard interior. Source: Wikimedia Commons (File:2022 Hyundai Ioniq 5 Voyage AWD Japan Interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg",
+    "author": "Kalmarle",
+    "license": "CC BY-SA 4.0"
+  },
+  "volvo-ec40-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Volvo EC40 (Interior)",
+    "identifiers": "Volvo C40 / EC40 Recharge interior cockpit",
+    "evidence": "Volvo C40 / EC40 Recharge interior cockpit. Source: Wikimedia Commons (File:2024 Volvo C40 P8 Recharge Twin AWD dashboard, 06-21-2024.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2024_Volvo_C40_P8_Recharge_Twin_AWD_dashboard,_06-21-2024.jpg",
+    "author": "Ethan Llamas",
+    "license": "CC BY-SA 4.0"
+  },
+  "land-rover-range-rover-velar-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "Land Rover Range Rover Velar (Interior)",
+    "identifiers": "Range Rover Velar dashboard interior",
+    "evidence": "Range Rover Velar dashboard interior. Source: Wikimedia Commons (File:2023 Land Rover Range Rover Velar interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Range_Rover_Velar_interior.jpg",
+    "author": "deathpallie325",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-6-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF 6 (Technology)",
+    "identifiers": "VinFast VF 6 touchscreen infotainment interface",
+    "evidence": "VinFast VF 6 touchscreen infotainment interface. Source: Wikimedia Commons (File:VinFast VF 6 Infotainment-Screen.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_Infotainment-Screen.jpg",
+    "author": "Vnsg304",
+    "license": "CC BY-SA 4.0"
+  },
+  "vinfast-vf-7-interior-hi.jpg": {
+    "status": "Global Twin",
+    "generation": "VinFast VF 7 (Interior)",
+    "identifiers": "VinFast VF 7 steering wheel and touchscreen cockpit",
+    "evidence": "VinFast VF 7 steering wheel and touchscreen cockpit. Source: Wikimedia Commons (File:VinFast VF7 Interior.jpg).",
+    "reference": "https://commons.wikimedia.org/wiki/File:VinFast_VF7_Interior.jpg",
+    "author": "ToyotaCamry7834",
+    "license": "CC BY 4.0"
+  },
+  "vw-taigun-interior-hi.jpg": {
+    "status": "Exact Match",
+    "generation": "India-spec VW Taigun 1.5 TSI GT interior",
+    "identifiers": "RHD India Taigun dashboard",
+    "evidence": "Visually inspected India-spec VW Taigun interior.",
+    "reference": "https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Taigun_1.5_TSI_GT_(India)_interior.png",
+    "author": "DriveSpark",
+    "license": "CC BY 3.0"
+  },
+  "tata-punch-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=1"
+  },
+  "tata-punch-p5-145.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=5"
+  },
+  "tata-punch-p6-155.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=6"
+  },
+  "tata-punch-p7-168.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=7"
+  },
+  "tata-punch-p20-382.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=20"
+  },
+  "tata-altroz-p6-268.webp": {
+    "status": "Exact Match",
+    "generation": "2025 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=6"
+  },
+  "tata-altroz-p5-27.webp": {
+    "status": "Exact Match",
+    "generation": "2025 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=5"
+  },
+  "tata-altroz-p3-9.webp": {
+    "status": "Exact Match",
+    "generation": "2025 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=3"
+  },
+  "tata-altroz-p2-3.webp": {
+    "status": "Exact Match",
+    "generation": "2025 facelift",
+    "evidence": "Visually reviewed Tata India brochure",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=2"
+  },
+  "honda-city-exterior-01.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Honda India 2026 City model page",
+    "reference": "https://www.hondacarindia.com/honda-city"
+  },
+  "honda-city-exterior-02.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Honda India 2026 City model page",
+    "reference": "https://www.hondacarindia.com/honda-city"
+  },
+  "honda-city-exterior-03.webp": {
+    "status": "Exact Match",
+    "generation": "2026 facelift",
+    "evidence": "Honda India 2026 City model page",
+    "reference": "https://www.hondacarindia.com/honda-city"
+  },
+  "maruti-suzuki-wagon-r-cabin-2.webp": {
+    "status": "Exact Match",
+    "evidence": "Visually reviewed manufacturer brochure cabin",
+    "reference": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=2"
+  },
+  "mg-motor-hector-cabin-4.webp": {
+    "status": "Exact Match",
+    "evidence": "Visually reviewed manufacturer brochure cabin",
+    "reference": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=4"
+  },
+  "tata-nexon-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 4",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=4"
+  },
+  "tata-nexon-cabin-1.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 7",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=7"
+  },
+  "tata-nexon-cabin-2.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 8",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=8"
+  },
+  "tata-harrier-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 1",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=1"
+  },
+  "tata-harrier-cabin-1.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 2",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+  },
+  "tata-harrier-cabin-2.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 2",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+  },
+  "tata-safari-manufacturer.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 1",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=1"
+  },
+  "tata-safari-cabin-1.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 2",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+  },
+  "tata-safari-cabin-2.webp": {
+    "status": "Exact Match",
+    "generation": "2026 India brochure",
+    "evidence": "Visually reviewed Tata brochure page 2",
+    "reference": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+  },
+  "skoda-octavia-rs-manufacturer.webp": {
+    "status": "Exact Match",
+    "evidence": "Visually reviewed manufacturer model page",
+    "reference": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+  },
+  "bmw-x5-g05-lci-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-bmw-x5) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "tata-nexon-ev-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-tata-nexon-ev) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "tata-curvv-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-tata-curvv) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maruti-ertiga-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-maruti-suzuki-ertiga) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "hyundai-venue-n-line-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-hyundai-venue-n-line) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "kia-syros-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-kia-syros) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "skoda-kylaq-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-skoda-kylaq) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mg-hector-plus-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mg-motor-hector-plus) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mahindra-bolero-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mahindra-bolero) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mahindra-scorpio-classic-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mahindra-scorpio-classic) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "citroen-c5-aircross-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-citroen-c5-aircross) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-benz-gle-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mercedes-benz-gle) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-benz-gls-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mercedes-benz-gls) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-benz-eqs-suv-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-mercedes-benz-eqs-suv) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "audi-q7-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-audi-q7) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "volvo-xc60-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-volvo-xc60) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "lexus-lx-500d-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-lexus-lx-500d) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "rolls-royce-phantom-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-rolls-royce-phantom) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "rolls-royce-ghost-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-rolls-royce-ghost) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "force-urbania-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-force-motors-urbania) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "bentley-flying-spur-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-bentley-flying-spur) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maserati-granturismo-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-maserati-granturismo) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "vw-tayron-r-line-commons-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Exterior (veh-volkswagen-tayron-r-line) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "tata-safari-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-tata-safari) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maruti-fronx-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-maruti-fronx) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maruti-baleno-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-maruti-suzuki-baleno) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "hyundai-creta-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-hyundai-creta) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "hyundai-i20-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-hyundai-i20) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "kia-carnival-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-kia-carnival) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "vw-virtus-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-vw-virtus) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "citroen-basalt-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-citroen-basalt) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "kia-ev6-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-kia-ev6) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "kia-seltos-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-kia-seltos) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "hyundai-venue-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-hyundai-venue) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "vw-tiguan-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-volkswagen-tiguan-r-line) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "skoda-kodiaq-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-skoda-kodiaq) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "skoda-octavia-rs-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-skoda-octavia-rs) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "citroen-c5-aircross-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-citroen-c5-aircross) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mg-astor-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-mg-motor-astor) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "jeep-wrangler-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-jeep-wrangler) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "jeep-compass-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-jeep-compass) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "bmw-i5-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-bmw-i5) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "bmw-i7-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-bmw-i7) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "bmw-x5-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-bmw-x5) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-e-class-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-mercedes-e-class) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-gla-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-mercedes-benz-gla) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-glc-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-mercedes-benz-glc) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "mercedes-eqs-suv-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-mercedes-benz-eqs-suv) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "audi-q7-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-audi-q7) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "volvo-xc60-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-volvo-xc60) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "volvo-xc90-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-volvo-xc90) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "range-rover-evoque-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-land-rover-range-rover-evoque) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "lamborghini-urus-se-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-lamborghini-urus-se) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "aston-martin-dbx707-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-aston-martin-dbx707) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "rolls-royce-cullinan-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-rolls-royce-cullinan) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "rolls-royce-spectre-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-rolls-royce-spectre) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "lotus-emeya-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-lotus-emeya) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maserati-grecale-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-maserati-grecale) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  },
+  "maserati-mc20-interior-hi.jpg": {
+    "status": "Global Twin",
+    "note": "Interior (veh-maserati-mc20) harvested via Wikimedia Commons Category API (2026-12-30). Verified license & dimensions."
+  }
+}

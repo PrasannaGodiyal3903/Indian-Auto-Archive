@@ -1,0 +1,1912 @@
+{
+  "summary": {
+    "auditDate": "2026-12-29",
+    "activeRetailVehicles": 190,
+    "vehiclesWithExterior": 176,
+    "meetsStrict1600x900": 155,
+    "missingExterior": 14,
+    "totalImageFilesInQualityAudit": 361
+  },
+  "records": [
+    {
+      "id": "veh-byd-seal",
+      "manufacturer": "BYD",
+      "model": "Seal",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "byd-seal-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-thar-roxx",
+      "manufacturer": "Mahindra",
+      "model": "Thar ROXX",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-thar-roxx-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-scorpio-n",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio-N",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-hyundai-creta",
+      "manufacturer": "Hyundai",
+      "model": "Creta",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "hyundai-creta-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-i20",
+      "manufacturer": "Hyundai",
+      "model": "i20",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-i20-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-swift",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Swift",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-swift-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "honda-city-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-vw-virtus",
+      "manufacturer": "Volkswagen",
+      "model": "Virtus",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "vw-virtus-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-altroz",
+      "manufacturer": "Tata Motors",
+      "model": "Altroz",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "tata-altroz-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-curvv-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv.ev",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-curvv-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-be6",
+      "manufacturer": "Mahindra",
+      "model": "BE 6",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "mahindra-be6-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-xev-9e",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9e",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-xev-9e-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-xuv-3xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 3XO",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-xuv-3xo-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-fronx",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Fronx",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-fronx-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-jimny",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Jimny 5-Door",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-jimny-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "kia-seltos-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-kia-ev9",
+      "manufacturer": "Kia",
+      "model": "EV9",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "kia-ev9-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-hycross",
+      "manufacturer": "Toyota",
+      "model": "Innova Hycross",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-hycross-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-toyota-fortuner",
+      "manufacturer": "Toyota",
+      "model": "Fortuner",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "toyota-fortuner-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-camry",
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-camry-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-honda-elevate",
+      "manufacturer": "Honda",
+      "model": "Elevate",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "honda-elevate-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-nissan-magnite",
+      "manufacturer": "Nissan",
+      "model": "Magnite",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "nissan-magnite-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-skoda-slavia",
+      "manufacturer": "Skoda",
+      "model": "Slavia",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "skoda-slavia-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-vw-taigun",
+      "manufacturer": "Volkswagen",
+      "model": "Taigun",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "vw-taigun-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-renault-kiger",
+      "manufacturer": "Renault",
+      "model": "Kiger",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "renault-kiger-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-citroen-basalt",
+      "manufacturer": "Citroën",
+      "model": "Basalt",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "citroen-basalt-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-cyberster",
+      "manufacturer": "MG Motor",
+      "model": "Cyberster",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-cyberster-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-jeep-wrangler",
+      "manufacturer": "Jeep",
+      "model": "Wrangler",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "jeep-wrangler-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-porsche-911",
+      "manufacturer": "Porsche",
+      "model": "911",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "porsche-911-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-m2",
+      "manufacturer": "BMW",
+      "model": "M2",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-m2-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-e-class",
+      "manufacturer": "Mercedes-Benz",
+      "model": "E-Class LWB",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-e-class-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-audi-rsq8",
+      "manufacturer": "Audi",
+      "model": "RS Q8 Performance",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "audi-rsq8-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volvo-ex30",
+      "manufacturer": "Volvo",
+      "model": "EX30",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volvo-ex30-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lexus-lm",
+      "manufacturer": "Lexus",
+      "model": "LM 350h",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "lexus-lm-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-mini-cooper-se",
+      "manufacturer": "MINI",
+      "model": "Cooper SE",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mini-cooper-se-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-defender-110",
+      "manufacturer": "Land Rover",
+      "model": "Defender 110",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "defender-110-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-punch-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Punch.ev",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-punch-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-nexon",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "tata-nexon-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-baleno",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Baleno",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-baleno-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "maruti-grand-vitara-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-maruti-e-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "e Vitara",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-e-vitara-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-ioniq5",
+      "manufacturer": "Hyundai",
+      "model": "Ioniq 5",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-ioniq5-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-verna",
+      "manufacturer": "Hyundai",
+      "model": "Verna",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "hyundai-verna-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-venue",
+      "manufacturer": "Hyundai",
+      "model": "Venue",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-venue-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-sonet",
+      "manufacturer": "Kia",
+      "model": "Sonet",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "kia-sonet-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-carens",
+      "manufacturer": "Kia",
+      "model": "Carens",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "kia-carens-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-ev6",
+      "manufacturer": "Kia",
+      "model": "EV6",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "kia-ev6-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-vellfire-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-toyota-lc300",
+      "manufacturer": "Toyota",
+      "model": "Land Cruiser 300",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-lc300-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-skoda-kushaq",
+      "manufacturer": "Skoda",
+      "model": "Kushaq",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "skoda-kushaq-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-skoda-kodiaq",
+      "manufacturer": "Skoda",
+      "model": "Kodiaq",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "skoda-kodiaq-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-renault-triber",
+      "manufacturer": "Renault",
+      "model": "Triber",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "renault-triber-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-comet-ev",
+      "manufacturer": "MG Motor",
+      "model": "Comet EV",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-comet-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-zs-ev",
+      "manufacturer": "MG Motor",
+      "model": "ZS EV",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "mg-zs-ev-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-byd-atto3",
+      "manufacturer": "BYD",
+      "model": "Atto 3",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "byd-atto3-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-byd-sealion7",
+      "manufacturer": "BYD",
+      "model": "Sealion 7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "byd-sealion7-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-jeep-compass",
+      "manufacturer": "Jeep",
+      "model": "Compass",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "jeep-compass-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-jeep-grand-cherokee",
+      "manufacturer": "Jeep",
+      "model": "Grand Cherokee",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "jeep-grand-cherokee-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-x5-g05-lci-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-i7",
+      "manufacturer": "BMW",
+      "model": "i7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-i7-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-sclass",
+      "manufacturer": "Mercedes-Benz",
+      "model": "S-Class",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-sclass-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volvo-ex90",
+      "manufacturer": "Volvo",
+      "model": "EX90",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volvo-ex90-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-tiago",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-tiago-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-punch",
+      "manufacturer": "Tata Motors",
+      "model": "Punch",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-punch-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "tata-harrier-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "tata-safari-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-curvv",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Wikimedia Commons",
+      "file": "tata-curvv-commons-hi.jpg",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-tata-sierra",
+      "manufacturer": "Tata Motors",
+      "model": "Sierra",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-sierra-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-aeris",
+      "manufacturer": "Tata Motors",
+      "model": "Aeris",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-nexon-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tata-harrier-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier.ev",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tata-harrier-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-alto-k10",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Alto K10",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "maruti-suzuki-alto-k10-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "maruti-suzuki-wagon-r-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-dzire",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Dzire",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-suzuki-dzire-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-brezza",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Brezza",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-suzuki-brezza-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-ertiga",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Ertiga",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-ertiga-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-invicto",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Invicto",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-maruti-suzuki-s-presso",
+      "manufacturer": "Maruti Suzuki",
+      "model": "S-Presso",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "maruti-suzuki-s-presso-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-maruti-suzuki-xl6",
+      "manufacturer": "Maruti Suzuki",
+      "model": "XL6",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-suzuki-xl6-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maruti-suzuki-victoris",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Victoris",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maruti-suzuki-victoris-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-exter",
+      "manufacturer": "Hyundai",
+      "model": "Exter",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "hyundai-exter-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "hyundai-alcazar-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "hyundai-grand-i10-nios-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "hyundai-aura-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-hyundai-creta-electric",
+      "manufacturer": "Hyundai",
+      "model": "Creta Electric",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "hyundai-creta-electric-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-tucson",
+      "manufacturer": "Hyundai",
+      "model": "Tucson",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-tucson-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-bayon",
+      "manufacturer": "Hyundai",
+      "model": "Bayon",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-bayon-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "hyundai-creta-n-line-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "hyundai-venue-n-line-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "hyundai-i20-n-line-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-kia-syros",
+      "manufacturer": "Kia",
+      "model": "Syros",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "kia-syros-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-carens-clavis",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "kia-carens-clavis-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "kia-carens-clavis-ev-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-kia-carnival",
+      "manufacturer": "Kia",
+      "model": "Carnival",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "kia-carnival-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-skoda-kylaq",
+      "manufacturer": "Skoda",
+      "model": "Kylaq",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "skoda-kylaq-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "skoda-octavia-rs-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-mg-motor-windsor-ev",
+      "manufacturer": "MG Motor",
+      "model": "Windsor EV",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-motor-windsor-ev-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-motor-hector",
+      "manufacturer": "MG Motor",
+      "model": "Hector",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "mg-motor-hector-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Wikimedia Commons",
+      "file": "mg-hector-plus-commons-hi.jpg",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-mg-motor-astor",
+      "manufacturer": "MG Motor",
+      "model": "Astor",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-motor-astor-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-motor-majestor",
+      "manufacturer": "MG Motor",
+      "model": "Majestor",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-motor-majestor-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mg-motor-m9",
+      "manufacturer": "MG Motor",
+      "model": "M9",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mg-motor-m9-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-byd-emax-7",
+      "manufacturer": "BYD",
+      "model": "eMAX 7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "byd-emax-7-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-isuzu-v-cross",
+      "manufacturer": "Isuzu",
+      "model": "V-Cross",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "isuzu-v-cross-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-isuzu-hi-lander",
+      "manufacturer": "Isuzu",
+      "model": "Hi-Lander",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "isuzu-hi-lander-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-isuzu-mu-x",
+      "manufacturer": "Isuzu",
+      "model": "mu-X",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "isuzu-mu-x-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-force-motors-gurkha",
+      "manufacturer": "Force Motors",
+      "model": "Gurkha",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "force-motors-gurkha-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-force-motors-urbania",
+      "manufacturer": "Force Motors",
+      "model": "Urbania",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "force-urbania-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-thar",
+      "manufacturer": "Mahindra",
+      "model": "Thar",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-thar-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-bolero-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mahindra-scorpio-classic-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-glanza",
+      "manufacturer": "Toyota",
+      "model": "Glanza",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "toyota-glanza-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-rumion",
+      "manufacturer": "Toyota",
+      "model": "Rumion",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-rumion-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-taisor",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "toyota-urban-cruiser-taisor-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-hyryder",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "toyota-urban-cruiser-hyryder-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-innova-crysta",
+      "manufacturer": "Toyota",
+      "model": "Innova Crysta",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-innova-crysta-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-toyota-hilux",
+      "manufacturer": "Toyota",
+      "model": "Hilux",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "toyota-hilux-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-toyota-legender",
+      "manufacturer": "Toyota",
+      "model": "Legender",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "toyota-legender-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-renault-kwid",
+      "manufacturer": "Renault",
+      "model": "Kwid",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "renault-kwid-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-renault-duster",
+      "manufacturer": "Renault",
+      "model": "Duster",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "renault-duster-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-citroen-c3x",
+      "manufacturer": "Citroën",
+      "model": "C3X",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-citroen-e-c3x",
+      "manufacturer": "Citroën",
+      "model": "ë-C3X",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-citroen-aircrossx",
+      "manufacturer": "Citroën",
+      "model": "AircrossX",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "citroen-aircrossx-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "citroen-c5-aircross-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "nissan-gravite-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-nissan-tekton",
+      "manufacturer": "Nissan",
+      "model": "Tekton",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-honda-amaze",
+      "manufacturer": "Honda",
+      "model": "Amaze",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Verified archive",
+      "file": "honda-amaze-manufacturer.webp",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volkswagen-tiguan-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan R-Line",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volkswagen-tiguan-r-line-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "vw-tayron-r-line-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-x1",
+      "manufacturer": "BMW",
+      "model": "X1",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-x1-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-ix1-lwb",
+      "manufacturer": "BMW",
+      "model": "iX1 LWB",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-ix1-lwb-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-i5",
+      "manufacturer": "BMW",
+      "model": "i5",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-i5-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bmw-ix",
+      "manufacturer": "BMW",
+      "model": "iX",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bmw-ix-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-benz-gla",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLA",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-benz-gla-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "hasExterior": true,
+      "meetsStrict1600x900": false,
+      "source": "Verified archive",
+      "file": "mercedes-benz-glc-manufacturer.webp",
+      "status": "Verified Display (<1600px)"
+    },
+    {
+      "id": "veh-mercedes-benz-gle",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLE",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-benz-gle-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-benz-gls",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLS",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-benz-gls-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-benz-eqs-suv-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-audi-q5",
+      "manufacturer": "Audi",
+      "model": "Q5",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "audi-q5-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "audi-q7-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-audi-q8",
+      "manufacturer": "Audi",
+      "model": "Q8",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "audi-q8-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volvo-xc60-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volvo-xc90",
+      "manufacturer": "Volvo",
+      "model": "XC90",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volvo-xc90-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-volvo-ec40",
+      "manufacturer": "Volvo",
+      "model": "EC40",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "volvo-ec40-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lexus-lx-500d",
+      "manufacturer": "Lexus",
+      "model": "LX 500d",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lexus-lx-500d-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lexus-nx",
+      "manufacturer": "Lexus",
+      "model": "NX",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lexus-nx-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lexus-rx",
+      "manufacturer": "Lexus",
+      "model": "RX",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lexus-rx-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-land-rover-range-rover",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "land-rover-range-rover-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-land-rover-range-rover-velar",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Velar",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "land-rover-range-rover-velar-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-land-rover-range-rover-evoque",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Evoque",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "land-rover-range-rover-evoque-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-land-rover-discovery",
+      "manufacturer": "Land Rover",
+      "model": "Discovery",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "land-rover-discovery-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-land-rover-discovery-sport",
+      "manufacturer": "Land Rover",
+      "model": "Discovery Sport",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "land-rover-discovery-sport-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-honda-alpha",
+      "manufacturer": "Honda",
+      "model": "Alpha",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-jsw-combat",
+      "manufacturer": "JSW Motors",
+      "model": "Combat",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "jsw-combat-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-mercedes-benz-glc-electric",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "mercedes-benz-glc-electric-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-tesla-model-y",
+      "manufacturer": "Tesla",
+      "model": "Model Y",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "tesla-model-y-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-vinfast-vf-6",
+      "manufacturer": "VinFast",
+      "model": "VF 6",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "vinfast-vf-6-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-vinfast-vf-7",
+      "manufacturer": "VinFast",
+      "model": "VF 7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "vinfast-vf-7-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-vinfast-vf-mpv-7",
+      "manufacturer": "VinFast",
+      "model": "VF MPV 7",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "vinfast-vf-mpv-7-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-ferrari-purosangue",
+      "manufacturer": "Ferrari",
+      "model": "Purosangue",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "ferrari-purosangue-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-ferrari-296-gtb",
+      "manufacturer": "Ferrari",
+      "model": "296 GTB",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "ferrari-296-gtb-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-ferrari-roma",
+      "manufacturer": "Ferrari",
+      "model": "Roma",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "ferrari-roma-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-ferrari-sf90-stradale",
+      "manufacturer": "Ferrari",
+      "model": "SF90 Stradale",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "ferrari-sf90-stradale-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-ferrari-12cilindri",
+      "manufacturer": "Ferrari",
+      "model": "12Cilindri",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "ferrari-12cilindri-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lamborghini-revuelto",
+      "manufacturer": "Lamborghini",
+      "model": "Revuelto",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lamborghini-revuelto-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lamborghini-temerario",
+      "manufacturer": "Lamborghini",
+      "model": "Temerario",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lamborghini-temerario-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lamborghini-urus-se",
+      "manufacturer": "Lamborghini",
+      "model": "Urus SE",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lamborghini-urus-se-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-aston-martin-vantage",
+      "manufacturer": "Aston Martin",
+      "model": "Vantage",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "aston-martin-vantage-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-aston-martin-db12",
+      "manufacturer": "Aston Martin",
+      "model": "DB12",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "aston-martin-db12-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-aston-martin-vanquish",
+      "manufacturer": "Aston Martin",
+      "model": "Vanquish",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "aston-martin-vanquish-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-aston-martin-dbx707",
+      "manufacturer": "Aston Martin",
+      "model": "DBX707",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "aston-martin-dbx707-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bentley-continental-gt",
+      "manufacturer": "Bentley",
+      "model": "Continental GT",
+      "hasExterior": false,
+      "meetsStrict1600x900": false,
+      "source": "Missing",
+      "file": null,
+      "status": "Missing Image"
+    },
+    {
+      "id": "veh-bentley-flying-spur",
+      "manufacturer": "Bentley",
+      "model": "Flying Spur",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bentley-flying-spur-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-bentley-bentayga-ewb",
+      "manufacturer": "Bentley",
+      "model": "Bentayga EWB",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "bentley-bentayga-ewb-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-rolls-royce-phantom",
+      "manufacturer": "Rolls-Royce",
+      "model": "Phantom",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "rolls-royce-phantom-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-rolls-royce-ghost",
+      "manufacturer": "Rolls-Royce",
+      "model": "Ghost",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "rolls-royce-ghost-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-rolls-royce-cullinan",
+      "manufacturer": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "rolls-royce-cullinan-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-rolls-royce-spectre",
+      "manufacturer": "Rolls-Royce",
+      "model": "Spectre",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "rolls-royce-spectre-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lotus-eletre",
+      "manufacturer": "Lotus",
+      "model": "Eletre",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lotus-eletre-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lotus-emeya",
+      "manufacturer": "Lotus",
+      "model": "Emeya",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lotus-emeya-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-lotus-emira",
+      "manufacturer": "Lotus",
+      "model": "Emira",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "lotus-emira-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maserati-grecale",
+      "manufacturer": "Maserati",
+      "model": "Grecale",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maserati-grecale-ext-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maserati-granturismo",
+      "manufacturer": "Maserati",
+      "model": "GranTurismo",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maserati-granturismo-commons-hi.jpg",
+      "status": "Verified High-Res"
+    },
+    {
+      "id": "veh-maserati-mc20",
+      "manufacturer": "Maserati",
+      "model": "MC20",
+      "hasExterior": true,
+      "meetsStrict1600x900": true,
+      "source": "Wikimedia Commons",
+      "file": "maserati-mc20-ext-hi.jpg",
+      "status": "Verified High-Res"
+    }
+  ]
+}

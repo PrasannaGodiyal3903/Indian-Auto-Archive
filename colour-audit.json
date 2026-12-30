@@ -1,0 +1,2860 @@
+{
+  "summary": {
+    "referenceDate": "2026-12-29",
+    "activeRetailVehicles": 190,
+    "vehiclesWithVerifiedColours": 101,
+    "vehiclesWithDualTone": 37,
+    "vehiclesWithMatte": 16,
+    "missingColourPalettes": 89,
+    "totalSwatchesRecorded": 656
+  },
+  "records": [
+    {
+      "id": "veh-byd-seal",
+      "manufacturer": "BYD",
+      "model": "Seal",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Atlantis Gray",
+        "Aurora White",
+        "Cosmos Black",
+        "Arctic Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-thar-roxx",
+      "manufacturer": "Mahindra",
+      "model": "Thar ROXX",
+      "colourCount": 8,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Everest White",
+        "Stealth Black",
+        "Tango Red",
+        "Deep Forest",
+        "Nebula Blue",
+        "Battleship Grey",
+        "Burnt Sienna",
+        "Citrine Yellow"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-scorpio-n",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio-N",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Everest White",
+        "Deep Forest",
+        "Stealth Black",
+        "Galaxy Grey",
+        "Oceanic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-hyundai-creta",
+      "manufacturer": "Hyundai",
+      "model": "Creta",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Robust Emerald Pearl",
+        "Fiery Red",
+        "Ranger Khaki",
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Starry Night",
+        "Titan Grey Matte",
+        "Atlas White with Abyss Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-hyundai-i20",
+      "manufacturer": "Hyundai",
+      "model": "i20",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Atlas White",
+        "Fiery Red",
+        "Typhoon Silver",
+        "Starry Night",
+        "Titan Grey",
+        "Amazon Grey",
+        "Atlas White with Abyss Black Roof",
+        "Fiery Red with Abyss Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-swift",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Swift",
+      "colourCount": 10,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Sizzling Red",
+        "Luster Blue",
+        "Novel Orange",
+        "Splendid Silver",
+        "Magma Grey",
+        "Bluish Black",
+        "Sizzling Red with Bluish Black Roof",
+        "Luster Blue with Bluish Black Roof",
+        "Pearl Arctic White with Bluish Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Platinum White Pearl",
+        "Radiant Red Metallic",
+        "Obsidian Blue Pearl",
+        "Meteoroid Grey Metallic",
+        "Lunar Silver Metallic",
+        "Crystal Black Pearl"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-vw-virtus",
+      "manufacturer": "Volkswagen",
+      "model": "Virtus",
+      "colourCount": 9,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Candy White",
+        "Reflex Silver Metallic",
+        "Deep Black Pearl",
+        "Wild Cherry Red",
+        "Lava Blue",
+        "Carbon Steel Grey",
+        "Carbon Steel Grey Matte",
+        "Sapphire Blue",
+        "Avocado Pearl"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-altroz",
+      "manufacturer": "Tata Motors",
+      "model": "Altroz",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Pure Grey",
+        "Royal Blue",
+        "Ember Glow",
+        "Dune Glow",
+        "Royal Blue with Black Roof",
+        "Ember Glow with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-curvv-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv.ev",
+      "colourCount": 5,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Virtual Sunrise",
+        "Empowered Oxide",
+        "Pristine White",
+        "Flame Red",
+        "Pure Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-be6",
+      "manufacturer": "Mahindra",
+      "model": "BE 6",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Desert Myst",
+        "Everest White",
+        "Tango Red",
+        "Stealth Black",
+        "Deep Forest",
+        "Firestorm Orange"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-xev-9e",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9e",
+      "colourCount": 8,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Desert Myst",
+        "Everest White",
+        "Ruby Velvet",
+        "Tango Red",
+        "Deep Forest",
+        "Stealth Black",
+        "Blu Velluto (Satin)",
+        "Graphite Storm (Satin)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-xuv-3xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 3XO",
+      "colourCount": 10,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Everest White",
+        "Tango Red",
+        "Nebula Blue",
+        "Stealth Black",
+        "Galaxy Grey",
+        "Dune Beige",
+        "Citrine Yellow",
+        "Deep Forest",
+        "Tango Red with Black Roof",
+        "Citrine Yellow with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-fronx",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Fronx",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Nexa Blue (Celestial)",
+        "Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Earthen Brown",
+        "Opulent Red",
+        "Bluish Black",
+        "Earthen Brown with Bluish Black Roof",
+        "Opulent Red with Bluish Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-jimny",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Jimny 5-Door",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Granite Grey",
+        "Sizzling Red",
+        "Nexa Blue",
+        "Bluish Black",
+        "Kinetic Yellow with Bluish Black Roof",
+        "Sizzling Red with Bluish Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White Pearl",
+        "Sparkling Silver",
+        "Gravity Grey",
+        "Aurora Black Pearl",
+        "Imperial Blue",
+        "Pewter Olive",
+        "Intense Red",
+        "Matte Graphite (X-Line)",
+        "Glacier White Pearl with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-ev9",
+      "manufacturer": "Kia",
+      "model": "EV9",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Snow White Pearl",
+        "Aurora Black Pearl",
+        "Panthera Metal",
+        "Pebble Grey",
+        "Ocean Blue Matte"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-hycross",
+      "manufacturer": "Toyota",
+      "model": "Innova Hycross",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Super White",
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black Mica",
+        "Blackish Ageha Glass Flake"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-fortuner",
+      "manufacturer": "Toyota",
+      "model": "Fortuner",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Super White",
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Avant-Garde Bronze",
+        "Attitude Black",
+        "Sparkling Black Crystal Shine"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-camry",
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-honda-elevate",
+      "manufacturer": "Honda",
+      "model": "Elevate",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Platinum White Pearl",
+        "Radiant Red Metallic",
+        "Obsidian Blue Pearl",
+        "Meteoroid Grey Metallic",
+        "Lunar Silver Metallic",
+        "Crystal Black Pearl",
+        "Nordic Forest Pearl",
+        "Radiant Red with Black Roof",
+        "Platinum White with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-nissan-magnite",
+      "manufacturer": "Nissan",
+      "model": "Magnite",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Storm White",
+        "Blade Silver",
+        "Onyx Black",
+        "Flare Garnet Red",
+        "Sunrise Copper Orange",
+        "Vivid Blue",
+        "Sunrise Copper with Onyx Black Roof",
+        "Flare Garnet Red with Onyx Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-skoda-slavia",
+      "manufacturer": "Skoda",
+      "model": "Slavia",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Candy White",
+        "Brilliant Silver",
+        "Carbon Steel",
+        "Lava Blue",
+        "Deep Black",
+        "Cherry Red",
+        "Shimla Green",
+        "Cappuccino Beige",
+        "Cherry Red with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-vw-taigun",
+      "manufacturer": "Volkswagen",
+      "model": "Taigun",
+      "colourCount": 8,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Candy White",
+        "Wild Cherry Red",
+        "Deep Black Pearl",
+        "Lava Blue",
+        "Carbon Steel Grey",
+        "Carbon Steel Matte",
+        "Reflex Silver Metallic",
+        "Avocado Pearl"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-renault-kiger",
+      "manufacturer": "Renault",
+      "model": "Kiger",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Ice Cool White",
+        "Moonlight Silver",
+        "Shadow Grey",
+        "Stealth Black",
+        "Oasis Yellow",
+        "Caspian Blue",
+        "Radiant Red with Mystery Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-citroen-basalt",
+      "manufacturer": "Citroën",
+      "model": "Basalt",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Cosmo Blue",
+        "Garnet Red",
+        "Perla Nera Black",
+        "Steel Grey",
+        "Garnet Red with Perla Nera Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-cyberster",
+      "manufacturer": "MG Motor",
+      "model": "Cyberster",
+      "colourCount": 4,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Irises Cyan",
+        "Flare Red with Black Roof",
+        "Nuclear Yellow with Black Roof",
+        "Andes Grey with Flare Red Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-jeep-wrangler",
+      "manufacturer": "Jeep",
+      "model": "Wrangler",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Bright White",
+        "Black",
+        "Anvil Clear Coat",
+        "Sarge Green",
+        "Firecracker Red",
+        "Mojito Green"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-porsche-911",
+      "manufacturer": "Porsche",
+      "model": "911",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "GT Silver Metallic",
+        "Guards Red",
+        "Jet Black Metallic",
+        "Gentian Blue Metallic",
+        "Vanadium Grey Metallic",
+        "Ice Grey Metallic",
+        "Lugano Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-bmw-m2",
+      "manufacturer": "BMW",
+      "model": "M2",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mercedes-e-class",
+      "manufacturer": "Mercedes-Benz",
+      "model": "E-Class LWB",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Obsidian Black",
+        "High-Tech Silver",
+        "Graphite Grey",
+        "Nautic Blue",
+        "Verde Silver"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-audi-rsq8",
+      "manufacturer": "Audi",
+      "model": "RS Q8 Performance",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-volvo-ex30",
+      "manufacturer": "Volvo",
+      "model": "EX30",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Crystal White",
+        "Onyx Black",
+        "Cloud Blue",
+        "Vapour Grey",
+        "Sand Dune"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-lexus-lm",
+      "manufacturer": "Lexus",
+      "model": "LM 350h",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Sonic Quartz",
+        "Sonic Titanium",
+        "Graphite Black Glass Flake",
+        "Sonic Agate"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mini-cooper-se",
+      "manufacturer": "MINI",
+      "model": "Cooper SE",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-defender-110",
+      "manufacturer": "Land Rover",
+      "model": "Defender 110",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Fuji White",
+        "Santorini Black",
+        "Gondwana Stone",
+        "Tasman Blue",
+        "Carpathian Grey",
+        "Eiger Grey",
+        "Woolstone Green"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-punch-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Punch.ev",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Fearless Yellow with Black Roof",
+        "Supernova Copper with Black Roof",
+        "Bengal Rouge with Black Roof",
+        "Caramel with Black Roof",
+        "Empowered Oxide with Black Roof",
+        "Pure Grey with Black Roof",
+        "Pristine White with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-nexon",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon",
+      "colourCount": 12,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Daytona Grey",
+        "Pure Grey",
+        "Royal Blue",
+        "Grassland Beige",
+        "Ocean Blue",
+        "Coorg Clouds",
+        "Munnar Mist",
+        "Carbon Black (Dark Edition)",
+        "Daytona Grey with Black Roof",
+        "Royal Blue with Black Roof",
+        "Grassland Beige with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-baleno",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Baleno",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maruti-e-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "e Vitara",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-ioniq5",
+      "manufacturer": "Hyundai",
+      "model": "Ioniq 5",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-verna",
+      "manufacturer": "Hyundai",
+      "model": "Verna",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Abyss Black",
+        "Atlas White",
+        "Fiery Red",
+        "Titan Grey",
+        "Starry Night",
+        "Tellurian Brown"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-hyundai-venue",
+      "manufacturer": "Hyundai",
+      "model": "Venue",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Dragon Red",
+        "Atlas White",
+        "Titan Grey",
+        "Abyss Black",
+        "Hazel Blue",
+        "Mystic Sapphire",
+        "Hazel Blue Matte",
+        "Atlas White with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-sonet",
+      "manufacturer": "Kia",
+      "model": "Sonet",
+      "colourCount": 8,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White Pearl",
+        "Sparkling Silver",
+        "Gravity Grey",
+        "Aurora Black Pearl",
+        "Imperial Blue",
+        "Pewter Olive",
+        "Intense Red",
+        "Matte Graphite (X-Line)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-carens",
+      "manufacturer": "Kia",
+      "model": "Carens",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Clear White",
+        "Sparkling Silver",
+        "Gravity Grey",
+        "Aurora Black Pearl",
+        "Imperial Blue",
+        "Pewter Olive"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-ev6",
+      "manufacturer": "Kia",
+      "model": "EV6",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Snow White Pearl",
+        "Aurora Black Pearl",
+        "Wolf Grey",
+        "Runway Red",
+        "Yacht Blue Matte"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-toyota-lc300",
+      "manufacturer": "Toyota",
+      "model": "Land Cruiser 300",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-skoda-kushaq",
+      "manufacturer": "Skoda",
+      "model": "Kushaq",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-skoda-kodiaq",
+      "manufacturer": "Skoda",
+      "model": "Kodiaq",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Moon White Metallic",
+        "Magic Black Metallic",
+        "Graphite Grey Metallic",
+        "Velvet Red Metallic",
+        "Race Blue Metallic",
+        "Bronx Gold Metallic (L&K)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-renault-triber",
+      "manufacturer": "Renault",
+      "model": "Triber",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Ice Cool White",
+        "Moonlight Silver",
+        "Cedar Brown",
+        "Metal Mustard",
+        "Stealth Black",
+        "Metal Mustard with Mystery Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-comet-ev",
+      "manufacturer": "MG Motor",
+      "model": "Comet EV",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mg-zs-ev",
+      "manufacturer": "MG Motor",
+      "model": "ZS EV",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-byd-atto3",
+      "manufacturer": "BYD",
+      "model": "Atto 3",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-byd-sealion7",
+      "manufacturer": "BYD",
+      "model": "Sealion 7",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Cosmos Black",
+        "Aurora White",
+        "Atlantis Gray",
+        "Shark Gray"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-jeep-compass",
+      "manufacturer": "Jeep",
+      "model": "Compass",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Techno Metallic Green",
+        "Brilliant Black",
+        "Exotica Red",
+        "Grigio Magnesio Grey",
+        "Pearl White",
+        "Silvery Moon",
+        "Galaxy Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-jeep-grand-cherokee",
+      "manufacturer": "Jeep",
+      "model": "Grand Cherokee",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Mineral White Metallic",
+        "Black Sapphire Metallic",
+        "Carbon Black Metallic",
+        "M Brooklyn Grey Metallic",
+        "Skyscraper Grey Metallic",
+        "Tanzanite Blue Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-bmw-i7",
+      "manufacturer": "BMW",
+      "model": "i7",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Mineral White Metallic",
+        "Oxide Grey Metallic",
+        "M Brooklyn Grey Metallic",
+        "Black Sapphire Metallic",
+        "Frozen Deep Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mercedes-sclass",
+      "manufacturer": "Mercedes-Benz",
+      "model": "S-Class",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-volvo-ex90",
+      "manufacturer": "Volvo",
+      "model": "EX90",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-tata-tiago",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Daytona Grey",
+        "Pure Grey",
+        "Sobo Surge",
+        "Pangong Pulse",
+        "Varanasi Vibrance",
+        "Pristine White with Black Roof",
+        "Varanasi Vibrance with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-punch",
+      "manufacturer": "Tata Motors",
+      "model": "Punch",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Daytona Grey",
+        "Coorg Clouds",
+        "Cyantafic Blue",
+        "Bengal Rouge",
+        "Caramel",
+        "Daytona Grey with Black Roof",
+        "Cyantafic Blue with White Roof",
+        "Bengal Rouge with White Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Pure Grey",
+        "Daytona Grey",
+        "Sunlit Yellow with Black Roof",
+        "Fearless Red with Black Roof",
+        "Nitro Crimson with Black Roof",
+        "Seaweed Green with Black Roof",
+        "Oberon Black (Stealth Matte)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Cosmic Gold",
+        "Supernova Copper",
+        "Frost White",
+        "Royal Blue",
+        "Pure Grey",
+        "Daytona Grey",
+        "Cosmic Gold with Black Roof",
+        "Stealth Matte Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-curvv",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Gold Essence",
+        "Flame Red",
+        "Opera Blue",
+        "Pristine White",
+        "Daytona Grey",
+        "Pure Grey",
+        "Nitro Crimson",
+        "Carbon Black (Dark Edition)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-sierra",
+      "manufacturer": "Tata Motors",
+      "model": "Sierra",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-tata-aeris",
+      "manufacturer": "Tata Motors",
+      "model": "Aeris",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pristine White",
+        "Daytona Grey",
+        "Pure Grey with Black Roof",
+        "Ocean Blue with Black Roof",
+        "Empowered Oxide with Black Roof",
+        "Fearless Purple with Black Roof",
+        "Carbon Black (Dark Edition)"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-tata-harrier-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier.ev",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-alto-k10",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Alto K10",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Solid White",
+        "Silky Silver",
+        "Sizzling Red",
+        "Speedy Blue",
+        "Granite Grey",
+        "Bluish Black",
+        "Earth Gold"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Solid White",
+        "Silky Silver",
+        "Magma Grey",
+        "Bluish Black",
+        "Poolside Blue",
+        "Gallant Red",
+        "Nutmeg Brown",
+        "Magma Grey with Black Roof",
+        "Gallant Red with Bluish Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-dzire",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Dzire",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Magma Grey",
+        "Bluish Black",
+        "Gallant Red",
+        "Alluring Blue",
+        "Nutmeg Brown"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-brezza",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Brezza",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Sizzling Red",
+        "Lustrous Beige",
+        "Vivacious Orange",
+        "Splendid Silver",
+        "Magma Grey",
+        "Bluish Black",
+        "Sizzling Red with Bluish Black Roof",
+        "Lustrous Beige with Bluish Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-ertiga",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Ertiga",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Magma Grey",
+        "Pearl Metallic Auburn Red",
+        "Prime Oxford Blue",
+        "Pearl Metallic Dignity Brown",
+        "Bluish Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-invicto",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Invicto",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Mystic White",
+        "Majestic Silver",
+        "Stellar Bronze",
+        "Nexa Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-s-presso",
+      "manufacturer": "Maruti Suzuki",
+      "model": "S-Presso",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl Arctic White",
+        "Glistening Grey",
+        "Silky Silver",
+        "Speedy Blue",
+        "Solid Fire Red",
+        "Caffeine Brown",
+        "Bluish Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-xl6",
+      "manufacturer": "Maruti Suzuki",
+      "model": "XL6",
+      "colourCount": 9,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Brave Khaki",
+        "Opulent Red",
+        "Nexa Blue",
+        "Bluish Black",
+        "Opulent Red with Midnight Black Roof",
+        "Brave Khaki with Midnight Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-maruti-suzuki-victoris",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Victoris",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-exter",
+      "manufacturer": "Hyundai",
+      "model": "Exter",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Atlas White",
+        "Titan Grey",
+        "Starry Night",
+        "Golden Bronze",
+        "Ranger Khaki",
+        "Ecotronic Grey Matte",
+        "Ranger Khaki with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Atlas White",
+        "Starry Night",
+        "Titan Grey",
+        "Robust Emerald Pearl",
+        "Robust Emerald Matte",
+        "Atlas White with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-creta-electric",
+      "manufacturer": "Hyundai",
+      "model": "Creta Electric",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-tucson",
+      "manufacturer": "Hyundai",
+      "model": "Tucson",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-bayon",
+      "manufacturer": "Hyundai",
+      "model": "Bayon",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-kia-syros",
+      "manufacturer": "Kia",
+      "model": "Syros",
+      "colourCount": 8,
+      "hasDualTone": false,
+      "hasMatte": true,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Frost Blue",
+        "Glacier White Pearl",
+        "Sparkling Silver",
+        "Gravity Grey",
+        "Aurora Black Pearl",
+        "Imperial Blue",
+        "Intense Red",
+        "Ivory Silver Matte"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-carens-clavis",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White Pearl",
+        "Sparkling Silver",
+        "Gravity Grey",
+        "Aurora Black Pearl",
+        "Imperial Blue",
+        "Pewter Olive"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Frost Blue",
+        "Glacier White Pearl",
+        "Aurora Black Pearl",
+        "Gravity Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-kia-carnival",
+      "manufacturer": "Kia",
+      "model": "Carnival",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-skoda-kylaq",
+      "manufacturer": "Skoda",
+      "model": "Kylaq",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Candy White",
+        "Brilliant Silver",
+        "Lava Blue",
+        "Carbon Steel",
+        "Deep Black",
+        "Cherry Red",
+        "Cappuccino Beige"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mg-motor-windsor-ev",
+      "manufacturer": "MG Motor",
+      "model": "Windsor EV",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Clay Beige",
+        "Pearl White",
+        "Starry Black",
+        "Turquoise Green",
+        "Glaze Red",
+        "Celadon Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-motor-hector",
+      "manufacturer": "MG Motor",
+      "model": "Hector",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Celadon Blue",
+        "Pearl White",
+        "Aurora Silver",
+        "Glaze Red",
+        "Starry Black",
+        "Pearl White with Starry Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl White",
+        "Starry Black",
+        "Glaze Red",
+        "Aurora Silver",
+        "Celadon Blue",
+        "Pearl White with Starry Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-motor-astor",
+      "manufacturer": "MG Motor",
+      "model": "Astor",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Candy White",
+        "Starry Black",
+        "Glaze Red",
+        "Aurora Silver",
+        "Havana Grey",
+        "Candy White with Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-motor-majestor",
+      "manufacturer": "MG Motor",
+      "model": "Majestor",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Metal Black",
+        "Pearl White",
+        "Concrete Grey",
+        "Metal Ash"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mg-motor-m9",
+      "manufacturer": "MG Motor",
+      "model": "M9",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-byd-emax-7",
+      "manufacturer": "BYD",
+      "model": "eMAX 7",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-isuzu-v-cross",
+      "manufacturer": "Isuzu",
+      "model": "V-Cross",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Silky White Pearl",
+        "Black Mica",
+        "Red Spinel Mica",
+        "Nautilus Blue",
+        "Galena Grey",
+        "Silver Metallic",
+        "Splash White"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-isuzu-hi-lander",
+      "manufacturer": "Isuzu",
+      "model": "Hi-Lander",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Silky White Pearl",
+        "Black Mica",
+        "Red Spinel Mica",
+        "Nautilus Blue",
+        "Galena Grey",
+        "Silver Metallic",
+        "Splash White"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-isuzu-mu-x",
+      "manufacturer": "Isuzu",
+      "model": "mu-X",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Silky White Pearl",
+        "Black Mica",
+        "Red Spinel Mica",
+        "Nautilus Blue",
+        "Galena Grey",
+        "Silver Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-force-motors-gurkha",
+      "manufacturer": "Force Motors",
+      "model": "Gurkha",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Force Green",
+        "Red",
+        "White",
+        "Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-force-motors-urbania",
+      "manufacturer": "Force Motors",
+      "model": "Urbania",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mahindra-thar",
+      "manufacturer": "Mahindra",
+      "model": "Thar",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Diamond White",
+        "Dsat Silver",
+        "Rocky Beige",
+        "Stealth Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "colourCount": 4,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Diamond White",
+        "Everest White",
+        "Galaxy Grey",
+        "Stealth Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-glanza",
+      "manufacturer": "Toyota",
+      "model": "Glanza",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Cafe White",
+        "Insta Blue",
+        "Enticing Silver",
+        "Gaming Grey",
+        "Sportin Red",
+        "Bluish Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-rumion",
+      "manufacturer": "Toyota",
+      "model": "Rumion",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-taisor",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-hyryder",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "colourCount": 8,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Cafe White",
+        "Enticing Silver",
+        "Gaming Grey",
+        "Sportin Red",
+        "Speedy Blue",
+        "Midnight Black",
+        "Sportin Red with Midnight Black Roof",
+        "Speedy Blue with Midnight Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-toyota-innova-crysta",
+      "manufacturer": "Toyota",
+      "model": "Innova Crysta",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-toyota-hilux",
+      "manufacturer": "Toyota",
+      "model": "Hilux",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-toyota-legender",
+      "manufacturer": "Toyota",
+      "model": "Legender",
+      "colourCount": 2,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Platinum White Pearl with Black Roof",
+        "Attitude Black"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-renault-kwid",
+      "manufacturer": "Renault",
+      "model": "Kwid",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Ice Cool White",
+        "Moonlight Silver",
+        "Fiery Red",
+        "Outback Bronze",
+        "Zanskar Blue"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-renault-duster",
+      "manufacturer": "Renault",
+      "model": "Duster",
+      "colourCount": 7,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Pearl White",
+        "Sunset Red",
+        "Moonlight Silver",
+        "Mountain Jade Green",
+        "River Blue",
+        "Stealth Black",
+        "Mountain Jade with Stealth Black Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-citroen-c3x",
+      "manufacturer": "Citroën",
+      "model": "C3X",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-citroen-e-c3x",
+      "manufacturer": "Citroën",
+      "model": "ë-C3X",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-citroen-aircrossx",
+      "manufacturer": "Citroën",
+      "model": "AircrossX",
+      "colourCount": 6,
+      "hasDualTone": true,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Steel Grey",
+        "Platino Grey",
+        "Cosmo Blue",
+        "Polar White with Black Roof",
+        "Cosmo Blue with White Roof"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-nissan-tekton",
+      "manufacturer": "Nissan",
+      "model": "Tekton",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-honda-amaze",
+      "manufacturer": "Honda",
+      "model": "Amaze",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Platinum White Pearl",
+        "Radiant Red Metallic",
+        "Obsidian Blue Pearl",
+        "Meteoroid Grey Metallic",
+        "Lunar Silver Metallic",
+        "Golden Brown Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-volkswagen-tiguan-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan R-Line",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bmw-x1",
+      "manufacturer": "BMW",
+      "model": "X1",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Alpine White",
+        "Black Sapphire Metallic",
+        "M Portimao Blue Metallic",
+        "Space Silver Metallic",
+        "Cape York Green Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-bmw-ix1-lwb",
+      "manufacturer": "BMW",
+      "model": "iX1 LWB",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bmw-i5",
+      "manufacturer": "BMW",
+      "model": "i5",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Mineral White Metallic",
+        "Sophisto Grey Brilliant Effect",
+        "Phytonic Blue Metallic",
+        "Fire Red Metallic",
+        "M Brooklyn Grey Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-bmw-ix",
+      "manufacturer": "BMW",
+      "model": "iX",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-gla",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLA",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Obsidian Black",
+        "High-Tech Silver",
+        "Graphite Grey",
+        "Spectral Blue",
+        "Mojave Silver"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-gle",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLE",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Obsidian Black",
+        "Selenite Grey Metallic",
+        "High-Tech Silver Metallic",
+        "Sodalite Blue Metallic",
+        "Alpine Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-gls",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLS",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Polar White",
+        "Obsidian Black",
+        "Selenite Grey",
+        "Sodalite Blue",
+        "Alpine Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-audi-q5",
+      "manufacturer": "Audi",
+      "model": "Q5",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White",
+        "Mythos Black Metallic",
+        "Manhattan Gray Metallic",
+        "Navarra Blue Metallic",
+        "District Green Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White Metallic",
+        "Mythos Black Metallic",
+        "Sakhir Gold Metallic",
+        "Samurai Gray Metallic",
+        "Waitomo Blue Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-audi-q8",
+      "manufacturer": "Audi",
+      "model": "Q8",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Glacier White Metallic",
+        "Mythos Black Metallic",
+        "Sakhir Gold Metallic",
+        "Samurai Gray Metallic",
+        "Satellite Silver Metallic",
+        "Tamarind Brown Metallic"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Crystal White",
+        "Onyx Black",
+        "Denim Blue",
+        "Bright Dusk",
+        "Vapour Grey",
+        "Forest Lake"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-volvo-xc90",
+      "manufacturer": "Volvo",
+      "model": "XC90",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Crystal White",
+        "Onyx Black",
+        "Denim Blue",
+        "Bright Dusk",
+        "Mulberry Red",
+        "Vapour Grey"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-volvo-ec40",
+      "manufacturer": "Volvo",
+      "model": "EC40",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lexus-lx-500d",
+      "manufacturer": "Lexus",
+      "model": "LX 500d",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lexus-nx",
+      "manufacturer": "Lexus",
+      "model": "NX",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Sonic Titanium",
+        "Sonic Chrome",
+        "Graphite Black Glass Flake",
+        "Radiant Red",
+        "Moon Desert",
+        "Heat Blue Contrast Layering"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-lexus-rx",
+      "manufacturer": "Lexus",
+      "model": "RX",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Sonic Chrome",
+        "Sonic Iridium",
+        "Graphite Black",
+        "Sonic Copper",
+        "White Nova Glass Flake"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-land-rover-range-rover",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Fuji White",
+        "Santorini Black",
+        "Eiger Grey",
+        "Firenze Red",
+        "Varesine Blue",
+        "Carpathian Grey",
+        "Giola Green"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-land-rover-range-rover-velar",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Velar",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Fuji White",
+        "Santorini Black Metallic",
+        "Varesine Blue Metallic",
+        "Zadar Grey Metallic",
+        "Batumi Gold"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-land-rover-range-rover-evoque",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Evoque",
+      "colourCount": 5,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Fuji White",
+        "Santorini Black",
+        "Carpathian Grey",
+        "Tribeca Blue",
+        "Corinthian Bronze"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-land-rover-discovery",
+      "manufacturer": "Land Rover",
+      "model": "Discovery",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-land-rover-discovery-sport",
+      "manufacturer": "Land Rover",
+      "model": "Discovery Sport",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-honda-alpha",
+      "manufacturer": "Honda",
+      "model": "Alpha",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-jsw-combat",
+      "manufacturer": "JSW Motors",
+      "model": "Combat",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-mercedes-benz-glc-electric",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-tesla-model-y",
+      "manufacturer": "Tesla",
+      "model": "Model Y",
+      "colourCount": 6,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Stealth Grey",
+        "Pearl White Multi-Coat",
+        "Diamond Black",
+        "Glacier Blue",
+        "Quicksilver",
+        "Ultra Red"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-vinfast-vf-6",
+      "manufacturer": "VinFast",
+      "model": "VF 6",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Infinity Blanc",
+        "Jet Black",
+        "Desat Silver",
+        "Zenith Grey",
+        "Solar Ruby",
+        "Ivy Green",
+        "Moonlight Ocean"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-vinfast-vf-7",
+      "manufacturer": "VinFast",
+      "model": "VF 7",
+      "colourCount": 7,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": true,
+      "colours": [
+        "Infinity Blanc",
+        "Jet Black",
+        "Desat Silver",
+        "Zenith Grey",
+        "Solar Ruby",
+        "Ivy Green",
+        "Moonlight Ocean"
+      ],
+      "status": "verified-palette"
+    },
+    {
+      "id": "veh-vinfast-vf-mpv-7",
+      "manufacturer": "VinFast",
+      "model": "VF MPV 7",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-ferrari-purosangue",
+      "manufacturer": "Ferrari",
+      "model": "Purosangue",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-ferrari-296-gtb",
+      "manufacturer": "Ferrari",
+      "model": "296 GTB",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-ferrari-roma",
+      "manufacturer": "Ferrari",
+      "model": "Roma",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-ferrari-sf90-stradale",
+      "manufacturer": "Ferrari",
+      "model": "SF90 Stradale",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-ferrari-12cilindri",
+      "manufacturer": "Ferrari",
+      "model": "12Cilindri",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lamborghini-revuelto",
+      "manufacturer": "Lamborghini",
+      "model": "Revuelto",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lamborghini-temerario",
+      "manufacturer": "Lamborghini",
+      "model": "Temerario",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lamborghini-urus-se",
+      "manufacturer": "Lamborghini",
+      "model": "Urus SE",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-aston-martin-vantage",
+      "manufacturer": "Aston Martin",
+      "model": "Vantage",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-aston-martin-db12",
+      "manufacturer": "Aston Martin",
+      "model": "DB12",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-aston-martin-vanquish",
+      "manufacturer": "Aston Martin",
+      "model": "Vanquish",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-aston-martin-dbx707",
+      "manufacturer": "Aston Martin",
+      "model": "DBX707",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bentley-continental-gt",
+      "manufacturer": "Bentley",
+      "model": "Continental GT",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bentley-flying-spur",
+      "manufacturer": "Bentley",
+      "model": "Flying Spur",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-bentley-bentayga-ewb",
+      "manufacturer": "Bentley",
+      "model": "Bentayga EWB",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-rolls-royce-phantom",
+      "manufacturer": "Rolls-Royce",
+      "model": "Phantom",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-rolls-royce-ghost",
+      "manufacturer": "Rolls-Royce",
+      "model": "Ghost",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-rolls-royce-cullinan",
+      "manufacturer": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-rolls-royce-spectre",
+      "manufacturer": "Rolls-Royce",
+      "model": "Spectre",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lotus-eletre",
+      "manufacturer": "Lotus",
+      "model": "Eletre",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lotus-emeya",
+      "manufacturer": "Lotus",
+      "model": "Emeya",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-lotus-emira",
+      "manufacturer": "Lotus",
+      "model": "Emira",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maserati-grecale",
+      "manufacturer": "Maserati",
+      "model": "Grecale",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maserati-granturismo",
+      "manufacturer": "Maserati",
+      "model": "GranTurismo",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    },
+    {
+      "id": "veh-maserati-mc20",
+      "manufacturer": "Maserati",
+      "model": "MC20",
+      "colourCount": 0,
+      "hasDualTone": false,
+      "hasMatte": false,
+      "allApproximateSwatches": false,
+      "colours": [],
+      "status": "pending-palette"
+    }
+  ]
+}

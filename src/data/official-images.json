@@ -1,0 +1,327 @@
+{
+  "veh-mahindra-thar-roxx": {
+    "file": "mahindra-thar-roxx-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+  },
+  "veh-mahindra-scorpio-n": {
+    "file": "mahindra-scorpio-n-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+  },
+  "veh-mahindra-be6": {
+    "file": "mahindra-be6-manufacturer.webp",
+    "sourcePage": "https://www.mahindraelectricsuv.com/",
+    "mediaKind": "CGI render"
+  },
+  "veh-mahindra-xev-9e": {
+    "file": "mahindra-xev-9e-manufacturer.webp",
+    "sourcePage": "https://www.mahindraelectricsuv.com/"
+  },
+  "veh-mahindra-xuv-3xo": {
+    "file": "mahindra-xuv-3xo-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+  },
+  "veh-mahindra-thar": {
+    "file": "mahindra-thar-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+  },
+  "veh-mahindra-xuv-7xo": {
+    "file": "mahindra-xuv-7xo-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+  },
+  "veh-mahindra-scorpio-classic": {
+    "file": "mahindra-scorpio-classic-manufacturer.webp",
+    "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+  },
+  "veh-hyundai-creta": {
+    "file": "hyundai-creta-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/cretabrochuree.pdf#page=1"
+  },
+  "veh-hyundai-ioniq5": {
+    "file": "hyundai-ioniq5-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+  },
+  "veh-hyundai-verna": {
+    "file": "hyundai-verna-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/verna.pdf#page=1"
+  },
+  "veh-hyundai-venue": {
+    "file": "hyundai-venue-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+  },
+  "veh-hyundai-exter": {
+    "file": "hyundai-exter-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf#page=3"
+  },
+  "veh-hyundai-alcazar": {
+    "file": "hyundai-alcazar-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf#page=1"
+  },
+  "veh-hyundai-venue-n-line": {
+    "file": "hyundai-venue-n-line-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+  },
+  "veh-kia-seltos": {
+    "file": "kia-seltos-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/Kia_Seltos_Desktop_Brochure.pdf#page=3"
+  },
+  "veh-kia-ev9": {
+    "file": "kia-ev9-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/in/"
+  },
+  "veh-nissan-magnite": {
+    "file": "nissan-magnite-manufacturer.webp",
+    "sourcePage": "https://www.nissan.in/vehicles/new/magnite.html"
+  },
+  "veh-nissan-gravite": {
+    "file": "nissan-gravite-manufacturer.webp",
+    "sourcePage": "https://www.nissan.in/vehicles/new/nissan-gravite.html"
+  },
+  "veh-renault-kiger": {
+    "file": "renault-kiger-manufacturer.webp",
+    "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+  },
+  "veh-renault-kwid": {
+    "file": "renault-kwid-manufacturer.webp",
+    "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+  },
+  "veh-toyota-rumion": {
+    "file": "toyota-rumion-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+  },
+  "veh-lexus-nx": {
+    "file": "lexus-nx-manufacturer.webp",
+    "sourcePage": "https://www.lexusindia.co.in/"
+  },
+  "veh-lexus-rx": {
+    "file": "lexus-rx-manufacturer.webp",
+    "sourcePage": "https://www.lexusindia.co.in/models/rx-500h/"
+  },
+  "veh-honda-amaze": {
+    "file": "honda-amaze-manufacturer.webp",
+    "sourcePage": "https://www.hondacarindia.com/web-data/brochures/pdfs/Honda%20Amaze_1Dec26.pdf#page=2"
+  },
+  "veh-honda-city": {
+    "file": "honda-city-manufacturer.webp",
+    "sourcePage": "https://www.hondacarindia.com/honda-city",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-honda-elevate": {
+    "file": "honda-elevate-manufacturer.webp",
+    "sourcePage": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=4"
+  },
+  "veh-hyundai-grand-i10-nios": {
+    "file": "hyundai-grand-i10-nios-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/newgrandi10nios.pdf#page=1"
+  },
+  "veh-hyundai-i20-n-line": {
+    "file": "hyundai-i20-n-line-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-linenewbrochure.pdf#page=3"
+  },
+  "veh-isuzu-hi-lander": {
+    "file": "isuzu-hi-lander-manufacturer.webp",
+    "sourcePage": "https://www.isuzu.in/assets/brochure/hi-lander.pdf#page=1"
+  },
+  "veh-isuzu-mu-x": {
+    "file": "isuzu-mu-x-manufacturer.webp",
+    "sourcePage": "https://isuzu.in/assets/brochure/mux.pdf#page=1"
+  },
+  "veh-isuzu-v-cross": {
+    "file": "isuzu-v-cross-manufacturer.webp",
+    "sourcePage": "https://isuzu.in/assets/brochure/v-cross.pdf#page=1"
+  },
+  "veh-jeep-grand-cherokee": {
+    "file": "jeep-grand-cherokee-manufacturer.webp",
+    "sourcePage": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/brochure/new-grand-cherokee-brochure.pdf#page=1"
+  },
+  "veh-kia-carens-clavis": {
+    "file": "kia-carens-clavis-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/buy/Kia-Carens-Clavis-Brochure_2026_Desktop.pdf#page=1"
+  },
+  "veh-kia-carnival": {
+    "file": "kia-carnival-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/carnival/Carnival-desktop-Brochure.pdf#page=1"
+  },
+  "veh-kia-ev6": {
+    "file": "kia-ev6-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/images/buy/download-brochure/ev6/EV6_Desktop_2025.pdf?msockid=16814a4b17ee6a892a975d4816356be4#page=1"
+  },
+  "veh-lexus-lm": {
+    "file": "lexus-lm-manufacturer.webp",
+    "sourcePage": "https://www.lexusindia.co.in/wp-content/uploads/2024/11/lexus-lm350h-brochure-2023.pdf#page=1"
+  },
+  "veh-maruti-suzuki-dzire": {
+    "file": "maruti-suzuki-dzire-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=1"
+  },
+  "veh-maruti-suzuki-s-presso": {
+    "file": "maruti-suzuki-s-presso-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/brochures/S-presso-Brochure.pdf#page=2"
+  },
+  "veh-mg-zs-ev": {
+    "file": "mg-zs-ev-manufacturer.webp",
+    "sourcePage": "https://dealers.mgmotor.co.in/files/banner_images/349472/978_1734166394_zsev.pdf#page=2"
+  },
+  "veh-tata-altroz": {
+    "file": "tata-altroz-manufacturer.webp",
+    "sourcePage": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=1",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-tata-punch-ev": {
+    "file": "tata-punch-ev-manufacturer.webp",
+    "sourcePage": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/01/Punch.ev-Brochure.pdf#page=3"
+  },
+  "veh-toyota-hilux": {
+    "file": "toyota-hilux-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-hilux.pdf#page=2"
+  },
+  "veh-toyota-innova-crysta": {
+    "file": "toyota-innova-crysta-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-innova-crysta.pdf#page=3"
+  },
+  "veh-toyota-urban-cruiser-hyryder": {
+    "file": "toyota-urban-cruiser-hyryder-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-urbancruiser-hyryder.pdf#page=2"
+  },
+  "veh-volkswagen-tiguan-r-line": {
+    "file": "volkswagen-tiguan-r-line-manufacturer.webp",
+    "sourcePage": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/tiguan-r-line/tiguan-r-line-brochure.pdf#page=4"
+  },
+  "veh-hyundai-creta-n-line": {
+    "file": "hyundai-creta-n-line-manufacturer.webp",
+    "sourcePage": "https://org2.hyundai.com/in/en/find-a-car/creta-n-line/price",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-toyota-lc300": {
+    "file": "toyota-lc300-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/news/2025/tkm-opens-bookings-for-the-land-cruiser-300-a-pinnacle-of-power-luxury-and-off-road-dominance.html"
+  },
+  "veh-toyota-legender": {
+    "file": "toyota-legender-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-introduces-the-2026-legender-limited-edition.html"
+  },
+  "veh-renault-duster": {
+    "file": "renault-duster-manufacturer.webp",
+    "sourcePage": "https://www.renault.co.in/events/duster-mega-reveal.html"
+  },
+  "veh-toyota-fortuner": {
+    "file": "toyota-fortuner-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/fortuner-mmc/combined-specsheet.pdf#page=1"
+  },
+  "veh-kia-sonet": {
+    "file": "kia-sonet-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/brochure/Sonet_Wild_Reborn_Brochure_2026_Desktop.pdf#page=1"
+  },
+  "veh-jeep-wrangler": {
+    "file": "jeep-wrangler-manufacturer.webp",
+    "sourcePage": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/jeep_wrangler_brochure.pdf#page=1"
+  },
+  "veh-toyota-vellfire": {
+    "file": "toyota-vellfire-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf#page=1"
+  },
+  "veh-maruti-fronx": {
+    "file": "maruti-fronx-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf#page=2"
+  },
+  "veh-maruti-suzuki-alto-k10": {
+    "file": "maruti-suzuki-alto-k10-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/Arena-Alto-K10-Brochure.pdf#page=2"
+  },
+  "veh-toyota-urban-cruiser-taisor": {
+    "file": "toyota-urban-cruiser-taisor-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/urban-cruiser-taisor/e-brochure-uc-taisor.pdf#page=1"
+  },
+  "veh-kia-carens-clavis-ev": {
+    "file": "kia-carens-clavis-ev-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/Kia_ClavisEV_Brochure_16PP_Mobile.pdf#page=3"
+  },
+  "veh-maruti-swift": {
+    "file": "maruti-swift-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/document/Swift_SCNG_VerticalBrochure.pdf#page=4"
+  },
+  "veh-hyundai-tucson": {
+    "file": "hyundai-tucson-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/build-a-car/download-e-broucher/TUCSON_SUV_brochure.pdf#page=1"
+  },
+  "veh-maruti-grand-vitara": {
+    "file": "maruti-grand-vitara-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/press-release/assets/documents/2025/june/Media_Release_Maruti_Suzuki_equips_2025_Grand_Vitara_S_CNG_with_6_airbags_and_new_premium_features.pdf#page=1"
+  },
+  "veh-maruti-suzuki-wagon-r": {
+    "file": "maruti-suzuki-wagon-r-manufacturer.webp",
+    "sourcePage": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=1"
+  },
+  "veh-mg-motor-windsor-ev": {
+    "file": "mg-motor-windsor-ev-manufacturer.webp",
+    "sourcePage": "https://dealers.mgmotor.co.in/files/banner_images/349472/4700_1734166343_Windsor.pdf#page=1"
+  },
+  "veh-vw-virtus": {
+    "file": "vw-virtus-manufacturer.webp",
+    "sourcePage": "https://www.volkswagen.co.in/app/site/pages/virtus-images/"
+  },
+  "veh-hyundai-i20": {
+    "file": "hyundai-i20-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20Brochure.pdf#page=1"
+  },
+  "veh-hyundai-aura": {
+    "file": "hyundai-aura-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+  },
+  "veh-kia-carens": {
+    "file": "kia-carens-manufacturer.webp",
+    "sourcePage": "https://www.kia.com/in/our-vehicles/carens/showroom.html"
+  },
+  "veh-toyota-hycross": {
+    "file": "toyota-hycross-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf#page=1"
+  },
+  "veh-toyota-glanza": {
+    "file": "toyota-glanza-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-glanza.pdf#page=1"
+  },
+  "veh-hyundai-creta-electric": {
+    "file": "hyundai-creta-electric-manufacturer.webp",
+    "sourcePage": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-ev.pdf#page=1"
+  },
+  "veh-toyota-camry": {
+    "file": "toyota-camry-manufacturer.webp",
+    "sourcePage": "https://www.toyotabharat.com/documents/brochures/e-brochure-camry-hybrid.pdf#page=3"
+  },
+  "veh-mercedes-benz-glc": {
+    "file": "mercedes-benz-glc-manufacturer.webp",
+    "sourcePage": "https://www.srmstar.mercedes-benz.co.in/content/dam/retail/india/brochure/mercedes_glc.pdf#page=1"
+  },
+  "veh-mg-motor-hector": {
+    "file": "mg-motor-hector-manufacturer.webp",
+    "sourcePage": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=6"
+  },
+  "veh-vw-taigun": {
+    "file": "vw-taigun-manufacturer.webp",
+    "sourcePage": "https://www.volkswagen.co.in/app/site/pages/taigun-images/"
+  },
+  "veh-tata-punch": {
+    "file": "tata-punch-manufacturer.webp",
+    "sourcePage": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=1",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-tata-nexon": {
+    "file": "tata-nexon-manufacturer.webp",
+    "sourcePage": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=4",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-tata-harrier": {
+    "file": "tata-harrier-manufacturer.webp",
+    "sourcePage": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=1",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-tata-safari": {
+    "file": "tata-safari-manufacturer.webp",
+    "sourcePage": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=1",
+    "mediaKind": "Manufacturer promotional image"
+  },
+  "veh-skoda-octavia-rs": {
+    "file": "skoda-octavia-rs-manufacturer.webp",
+    "sourcePage": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs",
+    "mediaKind": "Manufacturer promotional image"
+  }
+}

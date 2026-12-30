@@ -1,0 +1,421 @@
+{
+  "veh-kia-ev6": [
+    {
+      "id": "veh-kia-ev6-brochure-2",
+      "type": "image",
+      "url": "/images/kia-ev6-brochure-2.webp",
+      "viewType": "Rear Three-Quarter",
+      "caption": "Manufacturer brochure · Rear Three-Quarter",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/images/buy/download-brochure/ev6/EV6_Desktop_2025.pdf?msockid=16814a4b17ee6a892a975d4816356be4#page=2"
+    }
+  ],
+  "veh-kia-carnival": [
+    {
+      "id": "veh-kia-carnival-brochure-2",
+      "type": "image",
+      "url": "/images/kia-carnival-brochure-2.webp",
+      "viewType": "Side",
+      "caption": "Manufacturer brochure · Side",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/carnival/Carnival-desktop-Brochure.pdf#page=2"
+    }
+  ],
+  "veh-hyundai-alcazar": [
+    {
+      "id": "veh-hyundai-alcazar-brochure-2",
+      "type": "image",
+      "url": "/images/hyundai-alcazar-brochure-2.webp",
+      "viewType": "Rear Three-Quarter",
+      "caption": "Manufacturer brochure · Rear Three-Quarter",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf#page=2"
+    }
+  ],
+  "veh-toyota-vellfire": [
+    {
+      "id": "veh-toyota-vellfire-brochure-2",
+      "type": "image",
+      "url": "/images/toyota-vellfire-brochure-2.webp",
+      "viewType": "Side",
+      "caption": "Manufacturer brochure · Side",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf#page=2"
+    }
+  ],
+  "veh-lexus-lm": [
+    {
+      "id": "veh-lexus-lm-brochure-2",
+      "type": "image",
+      "url": "/images/lexus-lm-brochure-2.webp",
+      "viewType": "Rear Three-Quarter",
+      "caption": "Manufacturer brochure · Rear Three-Quarter",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.lexusindia.co.in/wp-content/uploads/2024/11/lexus-lm350h-brochure-2023.pdf#page=2"
+    }
+  ],
+  "veh-hyundai-i20-n-line": [
+    {
+      "id": "veh-hyundai-i20-n-line-brochure-5",
+      "type": "image",
+      "url": "/images/hyundai-i20-n-line-brochure-5.webp",
+      "viewType": "Interior",
+      "caption": "Manufacturer brochure · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-linenewbrochure.pdf#page=5"
+    }
+  ],
+  "veh-mg-motor-hector": [
+    {
+      "id": "veh-mg-motor-hector-brochure-5",
+      "type": "image",
+      "url": "/images/mg-motor-hector-brochure-5.webp",
+      "viewType": "Interior",
+      "caption": "Manufacturer brochure · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=5"
+    },
+    {
+      "id": "mg-motor-hector-cabin-4.webp",
+      "type": "image",
+      "url": "/images/mg-motor-hector-cabin-4.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Manufacturer brochure · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://dealers.mgmotor.co.in/files/banner_images/349472/973_1734166394_hector.pdf#page=4"
+    }
+  ],
+  "veh-maruti-fronx": [
+    {
+      "id": "veh-maruti-fronx-brochure-8",
+      "type": "image",
+      "url": "/images/maruti-fronx-brochure-8.webp",
+      "viewType": "Interior",
+      "caption": "Manufacturer brochure · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf#page=8"
+    }
+  ],
+  "veh-renault-duster": [
+    {
+      "id": "duster-launch-1",
+      "type": "image",
+      "url": "/images/renault-duster-launch-1.webp",
+      "viewType": "Rear Three-Quarter",
+      "caption": "Renault launch imagery · Rear Three-Quarter",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+    },
+    {
+      "id": "duster-launch-2",
+      "type": "image",
+      "url": "/images/renault-duster-launch-2.webp",
+      "viewType": "Interior",
+      "caption": "Renault launch imagery · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+    },
+    {
+      "id": "duster-launch-4",
+      "type": "image",
+      "url": "/images/renault-duster-launch-4.webp",
+      "viewType": "Side",
+      "caption": "Renault launch imagery · Side",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+    },
+    {
+      "id": "duster-launch-5",
+      "type": "image",
+      "url": "/images/renault-duster-launch-5.webp",
+      "viewType": "Front",
+      "caption": "Renault launch imagery · Front",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.renault.co.in/events/duster-mega-reveal.html"
+    }
+  ],
+  "veh-tata-punch": [
+    {
+      "id": "tata-punch-p5-145.webp",
+      "type": "image",
+      "url": "/images/tata-punch-p5-145.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata punch · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=5"
+    },
+    {
+      "id": "tata-punch-p6-155.webp",
+      "type": "image",
+      "url": "/images/tata-punch-p6-155.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata punch · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=6"
+    },
+    {
+      "id": "tata-punch-p7-168.webp",
+      "type": "image",
+      "url": "/images/tata-punch-p7-168.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata punch · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=7"
+    },
+    {
+      "id": "tata-punch-p20-382.webp",
+      "type": "image",
+      "url": "/images/tata-punch-p20-382.webp",
+      "viewType": "Side",
+      "galleryCategory": "Exterior",
+      "caption": "Tata punch · Exterior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/punch/year-2026/ice/promoting-vc/brochures/november/new-tata-punch-brochure.pdf#page=20"
+    }
+  ],
+  "veh-tata-altroz": [
+    {
+      "id": "tata-altroz-p6-268.webp",
+      "type": "image",
+      "url": "/images/tata-altroz-p6-268.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata altroz · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=6"
+    },
+    {
+      "id": "tata-altroz-p5-27.webp",
+      "type": "image",
+      "url": "/images/tata-altroz-p5-27.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata altroz · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=5"
+    },
+    {
+      "id": "tata-altroz-p3-9.webp",
+      "type": "image",
+      "url": "/images/tata-altroz-p3-9.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata altroz · Interior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=3"
+    },
+    {
+      "id": "tata-altroz-p2-3.webp",
+      "type": "image",
+      "url": "/images/tata-altroz-p2-3.webp",
+      "viewType": "Side",
+      "galleryCategory": "Exterior",
+      "caption": "Tata altroz · Exterior",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "attributionAuthor": "Tata Motors",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/altroz/year-2025/ice/promoting-vc/brochure/january/main-brochure.pdf#page=2"
+    }
+  ],
+  "veh-honda-city": [
+    {
+      "id": "honda-city-exterior-01.webp",
+      "type": "image",
+      "url": "/images/honda-city-exterior-01.webp",
+      "viewType": "Front Three-Quarter",
+      "galleryCategory": "Exterior",
+      "caption": "Honda City · Exterior view 1",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.hondacarindia.com/honda-city"
+    },
+    {
+      "id": "honda-city-exterior-02.webp",
+      "type": "image",
+      "url": "/images/honda-city-exterior-02.webp",
+      "viewType": "Front Three-Quarter",
+      "galleryCategory": "Exterior",
+      "caption": "Honda City · Exterior view 2",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.hondacarindia.com/honda-city"
+    },
+    {
+      "id": "honda-city-exterior-03.webp",
+      "type": "image",
+      "url": "/images/honda-city-exterior-03.webp",
+      "viewType": "Front Three-Quarter",
+      "galleryCategory": "Exterior",
+      "caption": "Honda City · Exterior view 3",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.hondacarindia.com/honda-city"
+    }
+  ],
+  "veh-maruti-suzuki-wagon-r": [
+    {
+      "id": "maruti-suzuki-wagon-r-cabin-2.webp",
+      "type": "image",
+      "url": "/images/maruti-suzuki-wagon-r-cabin-2.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Manufacturer brochure · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/brochures/WagonR-Brochurepdf.pdf#page=2"
+    }
+  ],
+  "veh-tata-nexon": [
+    {
+      "id": "tata-nexon-cabin-1.webp",
+      "type": "image",
+      "url": "/images/tata-nexon-cabin-1.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata nexon · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=7"
+    },
+    {
+      "id": "tata-nexon-cabin-2.webp",
+      "type": "image",
+      "url": "/images/tata-nexon-cabin-2.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata nexon · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/nexon/year-2026/ice/promoting-vc/brochures/may/nexon-brochure-may.pdf#page=8"
+    }
+  ],
+  "veh-tata-harrier": [
+    {
+      "id": "tata-harrier-cabin-1.webp",
+      "type": "image",
+      "url": "/images/tata-harrier-cabin-1.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata harrier · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+    },
+    {
+      "id": "tata-harrier-cabin-2.webp",
+      "type": "image",
+      "url": "/images/tata-harrier-cabin-2.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata harrier · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/harrier/year-2026/ice/promoting-vc/brouchers/may/harrier-red-dark-brochure.pdf#page=2"
+    }
+  ],
+  "veh-tata-safari": [
+    {
+      "id": "tata-safari-cabin-1.webp",
+      "type": "image",
+      "url": "/images/tata-safari-cabin-1.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata safari · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+    },
+    {
+      "id": "tata-safari-cabin-2.webp",
+      "type": "image",
+      "url": "/images/tata-safari-cabin-2.webp",
+      "viewType": "Interior",
+      "galleryCategory": "Interior",
+      "caption": "Tata safari · Cabin",
+      "is3D": false,
+      "sourceType": "manufacturer",
+      "mediaKind": "Manufacturer promotional image",
+      "licenseInformation": "Manufacturer copyright; reuse permission not established",
+      "sourceUrl": "https://tatamotors-prod.adobecqms.net/content/dam/tml/pv/products/safari/year-2026/ice/promoting-vc/brouchers/may/safari-red-dark-brochure.pdf#page=2"
+    }
+  ]
+}

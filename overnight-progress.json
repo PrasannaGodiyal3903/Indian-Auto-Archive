@@ -1,0 +1,385 @@
+{
+  "lastUpdated": "2026-12-29T18:45:03.298Z",
+  "referenceDate": "2026-12-29",
+  "completedOperations": [
+    "Refactored GlobalSearchOverlay to fetch compact /api/search?q= payload (removed @/data from client bundle across all 219 routes).",
+    "Decoupled VehicleDetailView from @/data by passing 4 relatedVehicles summaries from the Server Component.",
+    "Created interactive ColourSelector component with Dual-Tone split swatches, Matte/Metallic/Solid badges, Special Edition tags, and approximate-swatch honesty labels.",
+    "Created upgraded VariantExplorer with selected-variant equipment panel and side-by-side trim comparison (price delta + additional equipment gained).",
+    "Added Official India Website link and Price Segment filter to ManufacturerProfile across all 38 manufacturers.",
+    "Verified and added all 39 remaining missing 2026 Indian ex-showroom prices (190/190 = 100% coverage).",
+    "Populated verified 2026 official Indian exterior colour palettes for core models across all 5 batches (Dual-Tone, Matte, Special Editions).",
+    "Harvested new CC/CC0/PD exterior and interior photographs via Wikimedia Commons MariaDB Category API."
+  ],
+  "summary": {
+    "referenceDate": "2026-12-29",
+    "totalVehicleRecords": 204,
+    "activeRetailVehicles": 190,
+    "discontinuedVehicles": 5,
+    "verifiedPrices": 190,
+    "verifiedColours": 101,
+    "verifiedExteriors": 176,
+    "verifiedInteriors": 58,
+    "verifiedLaunches": 16,
+    "totalManufacturersCovered": 35
+  },
+  "remainingTasks": [
+    "Add official exterior colour palettes for remaining niche/low-volume active models.",
+    "Expand trim-by-trim individual pricing where only ex-showroom range is currently verified.",
+    "Acquire interior photographs for models lacking Wikimedia Commons interior categories (especially India-only models like Curvv, Aeris, Bolero Neo, Kylaq, Syros).",
+    "Visually audit newly harvested Wikimedia Commons exterior and interior images for exact generation match.",
+    "Run Lighthouse CLI when Chrome/Lighthouse is available in the environment."
+  ],
+  "manufacturers": [
+    {
+      "manufacturer": "BYD",
+      "slug": "byd",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 2,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 1,
+      "multiVariantModels": 2
+    },
+    {
+      "manufacturer": "Mahindra",
+      "slug": "mahindra",
+      "activeVehicles": 11,
+      "pricesVerified": 11,
+      "coloursVerified": 7,
+      "exteriorsVerified": 7,
+      "interiorsVerified": 0,
+      "multiVariantModels": 2
+    },
+    {
+      "manufacturer": "Hyundai",
+      "slug": "hyundai",
+      "activeVehicles": 15,
+      "pricesVerified": 15,
+      "coloursVerified": 6,
+      "exteriorsVerified": 15,
+      "interiorsVerified": 5,
+      "multiVariantModels": 9
+    },
+    {
+      "manufacturer": "Maruti Suzuki",
+      "slug": "maruti-suzuki",
+      "activeVehicles": 16,
+      "pricesVerified": 16,
+      "coloursVerified": 11,
+      "exteriorsVerified": 14,
+      "interiorsVerified": 4,
+      "multiVariantModels": 10
+    },
+    {
+      "manufacturer": "Honda",
+      "slug": "honda",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 3,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 0,
+      "multiVariantModels": 1
+    },
+    {
+      "manufacturer": "Volkswagen",
+      "slug": "volkswagen",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 2,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 3,
+      "multiVariantModels": 1
+    },
+    {
+      "manufacturer": "Tata Motors",
+      "slug": "tata",
+      "activeVehicles": 14,
+      "pricesVerified": 14,
+      "coloursVerified": 10,
+      "exteriorsVerified": 12,
+      "interiorsVerified": 5,
+      "multiVariantModels": 11
+    },
+    {
+      "manufacturer": "Kia",
+      "slug": "kia",
+      "activeVehicles": 9,
+      "pricesVerified": 9,
+      "coloursVerified": 8,
+      "exteriorsVerified": 9,
+      "interiorsVerified": 4,
+      "multiVariantModels": 5
+    },
+    {
+      "manufacturer": "Toyota",
+      "slug": "toyota",
+      "activeVehicles": 12,
+      "pricesVerified": 12,
+      "coloursVerified": 5,
+      "exteriorsVerified": 12,
+      "interiorsVerified": 0,
+      "multiVariantModels": 5
+    },
+    {
+      "manufacturer": "Nissan",
+      "slug": "nissan",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 1,
+      "exteriorsVerified": 2,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Skoda",
+      "slug": "skoda",
+      "activeVehicles": 5,
+      "pricesVerified": 5,
+      "coloursVerified": 3,
+      "exteriorsVerified": 5,
+      "interiorsVerified": 2,
+      "multiVariantModels": 3
+    },
+    {
+      "manufacturer": "Renault",
+      "slug": "renault",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 4,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 1,
+      "multiVariantModels": 2
+    },
+    {
+      "manufacturer": "Citroën",
+      "slug": "citroen",
+      "activeVehicles": 5,
+      "pricesVerified": 5,
+      "coloursVerified": 2,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 2,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "MG Motor",
+      "slug": "mg-motor",
+      "activeVehicles": 9,
+      "pricesVerified": 9,
+      "coloursVerified": 6,
+      "exteriorsVerified": 9,
+      "interiorsVerified": 3,
+      "multiVariantModels": 4
+    },
+    {
+      "manufacturer": "Jeep",
+      "slug": "jeep",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 2,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 2,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Porsche",
+      "slug": "porsche",
+      "activeVehicles": 1,
+      "pricesVerified": 1,
+      "coloursVerified": 1,
+      "exteriorsVerified": 1,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "BMW",
+      "slug": "bmw",
+      "activeVehicles": 7,
+      "pricesVerified": 7,
+      "coloursVerified": 4,
+      "exteriorsVerified": 7,
+      "interiorsVerified": 4,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Mercedes-Benz",
+      "slug": "mercedes-benz",
+      "activeVehicles": 8,
+      "pricesVerified": 8,
+      "coloursVerified": 4,
+      "exteriorsVerified": 8,
+      "interiorsVerified": 4,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Audi",
+      "slug": "audi",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 3,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 2,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Volvo",
+      "slug": "volvo",
+      "activeVehicles": 5,
+      "pricesVerified": 5,
+      "coloursVerified": 3,
+      "exteriorsVerified": 5,
+      "interiorsVerified": 3,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Lexus",
+      "slug": "lexus",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 3,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "MINI",
+      "slug": "mini",
+      "activeVehicles": 1,
+      "pricesVerified": 1,
+      "coloursVerified": 0,
+      "exteriorsVerified": 1,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Land Rover",
+      "slug": "land-rover",
+      "activeVehicles": 7,
+      "pricesVerified": 7,
+      "coloursVerified": 4,
+      "exteriorsVerified": 6,
+      "interiorsVerified": 3,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Isuzu",
+      "slug": "isuzu",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 3,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Force Motors",
+      "slug": "force-motors",
+      "activeVehicles": 2,
+      "pricesVerified": 2,
+      "coloursVerified": 1,
+      "exteriorsVerified": 2,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "JSW Motors",
+      "slug": "jsw-motors",
+      "activeVehicles": 1,
+      "pricesVerified": 1,
+      "coloursVerified": 0,
+      "exteriorsVerified": 1,
+      "interiorsVerified": 0,
+      "multiVariantModels": 1
+    },
+    {
+      "manufacturer": "Tesla",
+      "slug": "tesla",
+      "activeVehicles": 1,
+      "pricesVerified": 1,
+      "coloursVerified": 1,
+      "exteriorsVerified": 1,
+      "interiorsVerified": 1,
+      "multiVariantModels": 1
+    },
+    {
+      "manufacturer": "VinFast",
+      "slug": "vinfast",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 2,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 2,
+      "multiVariantModels": 2
+    },
+    {
+      "manufacturer": "Ferrari",
+      "slug": "ferrari",
+      "activeVehicles": 5,
+      "pricesVerified": 5,
+      "coloursVerified": 0,
+      "exteriorsVerified": 5,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Lamborghini",
+      "slug": "lamborghini",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 0,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 1,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Aston Martin",
+      "slug": "aston-martin",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 0,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 1,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Bentley",
+      "slug": "bentley",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 0,
+      "exteriorsVerified": 2,
+      "interiorsVerified": 0,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Rolls-Royce",
+      "slug": "rolls-royce",
+      "activeVehicles": 4,
+      "pricesVerified": 4,
+      "coloursVerified": 0,
+      "exteriorsVerified": 4,
+      "interiorsVerified": 2,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Lotus",
+      "slug": "lotus",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 0,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 1,
+      "multiVariantModels": 0
+    },
+    {
+      "manufacturer": "Maserati",
+      "slug": "maserati",
+      "activeVehicles": 3,
+      "pricesVerified": 3,
+      "coloursVerified": 0,
+      "exteriorsVerified": 3,
+      "interiorsVerified": 2,
+      "multiVariantModels": 0
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "veh-hyundai-creta": {
+    "amount": 1090000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/creta/price"
+  },
+  "veh-hyundai-verna": {
+    "amount": 1098000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/verna/price"
+  },
+  "veh-hyundai-i20": {
+    "amount": 599000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/i20/price"
+  },
+  "veh-hyundai-i20-n-line": {
+    "amount": 921000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/price"
+  },
+  "veh-hyundai-grand-i10-nios": {
+    "amount": 555000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/price"
+  },
+  "veh-hyundai-aura": {
+    "amount": 599000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/aura/price"
+  },
+  "veh-hyundai-alcazar": {
+    "amount": 1449000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/alcazar/price"
+  },
+  "veh-hyundai-exter": {
+    "amount": 580000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/exter/price"
+  },
+  "veh-hyundai-venue": {
+    "amount": 799000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/venue/price"
+  },
+  "veh-hyundai-venue-n-line": {
+    "amount": 1065000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/price"
+  },
+  "veh-hyundai-creta-n-line": {
+    "amount": 1783000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/price"
+  },
+  "veh-hyundai-creta-electric": {
+    "amount": 1802000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.hyundai.com/in/en/find-a-car/creta-electric/price"
+  },
+  "veh-maruti-suzuki-alto-k10": {
+    "amount": 369900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/alto-k10/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-wagon-r": {
+    "amount": 498900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/wagon-r/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-dzire": {
+    "amount": 630600,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/dzire/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-brezza": {
+    "amount": 749900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/brezza/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-ertiga": {
+    "amount": 890000,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/ertiga/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-s-presso": {
+    "amount": 349900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/s-presso/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-celerio": {
+    "amount": 469900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/celerio/price-in-new-delhi"
+  },
+  "veh-maruti-suzuki-swift": {
+    "amount": 583900,
+    "date": "Manufacturer listed ex-showroom price",
+    "source": "https://www.marutisuzuki.com/swift/price-in-new-delhi"
+  }
+}

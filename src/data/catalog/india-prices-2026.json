@@ -1,0 +1,1206 @@
+{
+  "veh-maruti-suzuki-alto-k10": {
+    "min": 370000,
+    "max": 550000,
+    "sourceName": "CarDekho / Carbhartics India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-celerio": {
+    "min": 470000,
+    "max": 710000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-wagon-r": {
+    "min": 499000,
+    "max": 725000,
+    "sourceName": "Smartprix / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-swift": {
+    "min": 584000,
+    "max": 896000,
+    "sourceName": "HT Auto / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-baleno": {
+    "min": 599000,
+    "max": 980000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-dzire": {
+    "min": 634000,
+    "max": 950000,
+    "sourceName": "Smartprix / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-fronx": {
+    "min": 695000,
+    "max": 1300000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-brezza": {
+    "min": 755000,
+    "max": 1390000,
+    "sourceName": "Smartprix / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-ertiga": {
+    "min": 895000,
+    "max": 1300000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-grand-vitara": {
+    "min": 1077000,
+    "max": 1995000,
+    "sourceName": "HT Auto / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-xl6": {
+    "min": 1152000,
+    "max": 1475000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-jimny": {
+    "min": 1232000,
+    "max": 1479000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-e-vitara": {
+    "min": 1619000,
+    "max": 2021000,
+    "sourceName": "HT Auto / CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-invicto": {
+    "min": 2497000,
+    "max": 2895000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-tiago": {
+    "min": 480000,
+    "max": 867000,
+    "sourceName": "CarDekho / Tata India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-tiago-ev": {
+    "min": 699000,
+    "max": 1019000,
+    "sourceName": "CarDekho / Tata.ev India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-aeris": {
+    "min": 529000,
+    "max": 983000,
+    "sourceName": "CarDekho / V3Cars India 2026",
+    "sourceUrl": "https://www.v3cars.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-punch": {
+    "min": 559000,
+    "max": 1084000,
+    "sourceName": "CarDekho (2026 Punch Facelift)",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-altroz": {
+    "min": 600000,
+    "max": 1150000,
+    "sourceName": "CarDekho / Autocar India (2025/2026 Facelift)",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-nexon": {
+    "min": 745000,
+    "max": 1457000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-nexon-ev": {
+    "min": 1249000,
+    "max": 1799000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-curvv": {
+    "min": 1000000,
+    "max": 1910000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-curvv-ev": {
+    "min": 1729000,
+    "max": 1979000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-sierra": {
+    "min": 1149000,
+    "max": 2169000,
+    "sourceName": "CarDekho / Tata India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-harrier": {
+    "min": 1300000,
+    "max": 2613000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-harrier-ev": {
+    "min": 2189000,
+    "max": 3000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-tata-safari": {
+    "min": 1340000,
+    "max": 2699000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-xuv-3xo": {
+    "min": 779000,
+    "max": 1504000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-bolero": {
+    "min": 857000,
+    "max": 999000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-bolero-neo": {
+    "min": 906000,
+    "max": 1085000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-thar": {
+    "min": 1032000,
+    "max": 1899000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-scorpio-classic": {
+    "min": 1343000,
+    "max": 1748000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-thar-roxx": {
+    "min": 1252000,
+    "max": 2352000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-scorpio-n": {
+    "min": 1369000,
+    "max": 2549000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-xuv-7xo": {
+    "min": 1399000,
+    "max": 2579000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-be6": {
+    "min": 1945000,
+    "max": 2695000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-xev-9s": {
+    "min": 2065000,
+    "max": 3015000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mahindra-xev-9e": {
+    "min": 2275000,
+    "max": 3219000,
+    "sourceName": "Mahindra / CarDekho (STILUXE 2026)",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-exter": {
+    "min": 581000,
+    "max": 968000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-i20": {
+    "min": 600000,
+    "max": 1184000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-i20-n-line": {
+    "min": 999000,
+    "max": 1184000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-venue": {
+    "min": 800000,
+    "max": 1591000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-venue-n-line": {
+    "min": 1200000,
+    "max": 1591000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-verna": {
+    "min": 1099000,
+    "max": 1848000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-creta": {
+    "min": 1096000,
+    "max": 2048000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-creta-n-line": {
+    "min": 1682000,
+    "max": 2252000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-alcazar": {
+    "min": 1453000,
+    "max": 2250000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-creta-electric": {
+    "min": 1803000,
+    "max": 2650000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-tucson": {
+    "min": 2732000,
+    "max": 3367000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-ioniq5": {
+    "min": 5571000,
+    "max": 5571000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-sonet": {
+    "min": 745000,
+    "max": 1436000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-syros": {
+    "min": 842000,
+    "max": 2000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-carens": {
+    "min": 1112000,
+    "max": 2179000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-carens-clavis": {
+    "min": 1112000,
+    "max": 2179000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-carens-clavis-ev": {
+    "min": 1799000,
+    "max": 2500000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-seltos": {
+    "min": 1125000,
+    "max": 2182000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-carnival": {
+    "min": 5965000,
+    "max": 5965000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-ev6": {
+    "min": 6598000,
+    "max": 6598000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-kia-ev9": {
+    "min": 13000000,
+    "max": 13000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-glanza": {
+    "min": 831000,
+    "max": 1000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-rumion": {
+    "min": 979000,
+    "max": 1378000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-urban-cruiser-taisor": {
+    "min": 774000,
+    "max": 1304000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-hycross": {
+    "min": 1959000,
+    "max": 3100000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-innova-crysta": {
+    "min": 1995000,
+    "max": 2696000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-fortuner": {
+    "min": 3476000,
+    "max": 5194000,
+    "sourceName": "Toyota India Official 2026",
+    "sourceUrl": "https://tweb.toyotabharat.com/fortuner.html",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-legender": {
+    "min": 4411000,
+    "max": 5194000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-vellfire": {
+    "min": 12000000,
+    "max": 13200000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-land-cruiser-300": {
+    "min": 21800000,
+    "max": 21800000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-honda-amaze": {
+    "min": 695000,
+    "max": 980000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-honda-city": {
+    "min": 1200000,
+    "max": 2100000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-honda-elevate": {
+    "min": 1180000,
+    "max": 1840000,
+    "sourceName": "Honda India / CarDekho 2026",
+    "sourceUrl": "https://www.hondacarindia.com/honda-elevate/faq",
+    "date": "2026-12-29"
+  },
+  "veh-nissan-gravite": {
+    "min": 573000,
+    "max": 850000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-nissan-magnite": {
+    "min": 600000,
+    "max": 1150000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-renault-kwid": {
+    "min": 470000,
+    "max": 645000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-renault-triber": {
+    "min": 600000,
+    "max": 898000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-renault-kiger": {
+    "min": 600000,
+    "max": 1123000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-citroen-c3x": {
+    "min": 616000,
+    "max": 1000000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-citroen-aircrossx": {
+    "min": 889000,
+    "max": 1455000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-citroen-basalt": {
+    "min": 799000,
+    "max": 1499000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-skoda-kylaq": {
+    "min": 759000,
+    "max": 1309000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-skoda-slavia": {
+    "min": 1000000,
+    "max": 1884000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-skoda-kushaq": {
+    "min": 1069000,
+    "max": 1919000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-skoda-kodiaq": {
+    "min": 3699000,
+    "max": 4699000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-vw-taigun": {
+    "min": 1170000,
+    "max": 2000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-vw-virtus": {
+    "min": 1080000,
+    "max": 1970000,
+    "sourceName": "CarDekho / V3Cars (Dec 2026 Facelift)",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-comet-ev": {
+    "min": 700000,
+    "max": 1000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-windsor-ev": {
+    "min": 1350000,
+    "max": 1550000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-hector": {
+    "min": 1399000,
+    "max": 2250000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-zs-ev": {
+    "min": 1799000,
+    "max": 2075000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-gloster": {
+    "min": 3880000,
+    "max": 4389000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-byd-atto3": {
+    "min": 2499000,
+    "max": 3449000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-byd-emax-7": {
+    "min": 2690000,
+    "max": 2990000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-byd-seal": {
+    "min": 4150000,
+    "max": 5365000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-byd-sealion7": {
+    "min": 4190000,
+    "max": 5590000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-jeep-compass": {
+    "min": 1829000,
+    "max": 3241000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-jeep-meridian": {
+    "min": 2499000,
+    "max": 3800000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-jeep-wrangler": {
+    "min": 6770000,
+    "max": 7165000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bmw-x1": {
+    "min": 4590000,
+    "max": 5390000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bmw-ix1-lwb": {
+    "min": 4900000,
+    "max": 4900000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-e-class": {
+    "min": 8200000,
+    "max": 9250000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-audi-a6": {
+    "min": 6480000,
+    "max": 7150000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volvo-ex30": {
+    "min": 4100000,
+    "max": 4100000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volvo-xc60": {
+    "min": 6960000,
+    "max": 6960000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volvo-xc90": {
+    "min": 10300000,
+    "max": 10300000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volvo-ex90": {
+    "min": 12600000,
+    "max": 12600000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lexus-es": {
+    "min": 6610000,
+    "max": 7250000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lexus-lm-350h": {
+    "min": 22000000,
+    "max": 27500000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lexus-lx-500d": {
+    "min": 26400000,
+    "max": 29300000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mini-cooper-se": {
+    "min": 4750000,
+    "max": 5500000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-defender-110": {
+    "min": 9900000,
+    "max": 14800000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-force-motors-gurkha": {
+    "min": 1675000,
+    "max": 1899000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-ferrari-roma": {
+    "min": 37600000,
+    "max": 43200000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-ferrari-296-gtb": {
+    "min": 59000000,
+    "max": 62100000,
+    "sourceName": "CarDekho / CarWale India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-ferrari-sf90-stradale": {
+    "min": 86200000,
+    "max": 86200000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lamborghini-urus-se": {
+    "min": 44700000,
+    "max": 52500000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lamborghini-temerario": {
+    "min": 58700000,
+    "max": 58700000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lamborghini-revuelto": {
+    "min": 87000000,
+    "max": 102100000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-aston-martin-vantage": {
+    "min": 31500000,
+    "max": 33500000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-aston-martin-db12": {
+    "min": 40000000,
+    "max": 45900000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-aston-martin-dbx707": {
+    "min": 41500000,
+    "max": 43700000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-aston-martin-vanquish": {
+    "min": 64000000,
+    "max": 73500000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bentley-bentayga-ewb": {
+    "min": 38300000,
+    "max": 60000000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bentley-continental-gt": {
+    "min": 50000000,
+    "max": 64600000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bentley-flying-spur": {
+    "min": 52500000,
+    "max": 52500000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-rolls-royce-cullinan": {
+    "min": 65700000,
+    "max": 122500000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-rolls-royce-spectre": {
+    "min": 75000000,
+    "max": 75000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-rolls-royce-ghost": {
+    "min": 102800000,
+    "max": 102800000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-rolls-royce-phantom": {
+    "min": 89900000,
+    "max": 103300000,
+    "sourceName": "CarDekho / CarWale India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lotus-emeya": {
+    "min": 23400000,
+    "max": 23400000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lotus-eletre": {
+    "min": 25500000,
+    "max": 31400000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lotus-emira": {
+    "min": 30500000,
+    "max": 37100000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maserati-grecale": {
+    "min": 12900000,
+    "max": 20500000,
+    "sourceName": "CarWale / CarDekho India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maserati-granturismo": {
+    "min": 19000000,
+    "max": 33000000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maruti-suzuki-victoris": {
+    "min": 1050000,
+    "max": 2022000,
+    "sourceName": "Autocar India / ZigWheels 2026",
+    "sourceUrl": "https://www.autocarindia.com/",
+    "date": "2026-12-29"
+  },
+  "veh-hyundai-bayon": {
+    "min": 999000,
+    "max": 2099000,
+    "sourceName": "Hyundai India / CarDekho 2026",
+    "sourceUrl": "https://www.hyundai.com/in/en",
+    "date": "2026-12-29"
+  },
+  "veh-nissan-tekton": {
+    "min": 1049000,
+    "max": 1879000,
+    "sourceName": "Nissan India / CarWale 2026",
+    "sourceUrl": "https://www.nissan.in/",
+    "date": "2026-12-29"
+  },
+  "veh-citroen-e-c3x": {
+    "min": 1199000,
+    "max": 1326000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-skoda-octavia-rs": {
+    "min": 5669000,
+    "max": 5669000,
+    "sourceName": "Skoda Auto India 2026",
+    "sourceUrl": "https://www.skoda-auto.co.in/",
+    "date": "2026-12-29"
+  },
+  "veh-volkswagen-tiguan-r-line": {
+    "min": 4711000,
+    "max": 4711000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volkswagen-tayron-r-line": {
+    "min": 4699000,
+    "max": 4774000,
+    "sourceName": "Volkswagen India / CarDekho 2026",
+    "sourceUrl": "https://www.volkswagen.co.in/",
+    "date": "2026-12-29"
+  },
+  "veh-citroen-c5-aircross": {
+    "min": 3732000,
+    "max": 3732000,
+    "sourceName": "Autocar India / Citroen India 2026",
+    "sourceUrl": "https://www.citroen.in/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-hector-plus": {
+    "min": 1729000,
+    "max": 2015000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-astor": {
+    "min": 979000,
+    "max": 1530000,
+    "sourceName": "Autocar India 2026",
+    "sourceUrl": "https://www.autocarindia.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mg-motor-majestor": {
+    "min": 4099000,
+    "max": 4599000,
+    "sourceName": "MG Motor India / CarDekho 2026",
+    "sourceUrl": "https://www.mgmotor.co.in/",
+    "date": "2026-12-29"
+  },
+  "veh-force-motors-urbania": {
+    "min": 2634000,
+    "max": 3603000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-isuzu-hi-lander": {
+    "min": 2150000,
+    "max": 2360000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-isuzu-v-cross": {
+    "min": 2600000,
+    "max": 3050000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-isuzu-mu-x": {
+    "min": 3453000,
+    "max": 3771000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-urban-cruiser-hyryder": {
+    "min": 1282000,
+    "max": 2031000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-toyota-hilux": {
+    "min": 3199000,
+    "max": 3669000,
+    "sourceName": "Autocar India / Overdrive 2026",
+    "sourceUrl": "https://www.autocarindia.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bmw-i5": {
+    "min": 7960000,
+    "max": 12000000,
+    "sourceName": "Autocar India / CarDekho 2026",
+    "sourceUrl": "https://www.autocarindia.com/",
+    "date": "2026-12-29"
+  },
+  "veh-bmw-ix": {
+    "min": 14000000,
+    "max": 14000000,
+    "sourceName": "CarWale India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-volvo-ec40": {
+    "min": 5900000,
+    "max": 5900000,
+    "sourceName": "CarWale / Autocar India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lexus-nx": {
+    "min": 6759000,
+    "max": 8591000,
+    "sourceName": "CarDekho / CarWale 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-lexus-rx": {
+    "min": 8999000,
+    "max": 12700000,
+    "sourceName": "CarDekho / Autocar India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-benz-gla": {
+    "min": 5180000,
+    "max": 5500000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-benz-glc": {
+    "min": 7700000,
+    "max": 7800000,
+    "sourceName": "CarDekho / ZigWheels 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-benz-gle": {
+    "min": 10000000,
+    "max": 11700000,
+    "sourceName": "Hindustan Times Auto 2026",
+    "sourceUrl": "https://auto.hindustantimes.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-benz-gls": {
+    "min": 13800000,
+    "max": 14300000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-mercedes-benz-eqs-suv": {
+    "min": 13400000,
+    "max": 14900000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-audi-q5": {
+    "min": 6555000,
+    "max": 8158000,
+    "sourceName": "CarDekho / CarWale 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-audi-q7": {
+    "min": 8717000,
+    "max": 9615000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-audi-q8": {
+    "min": 11300000,
+    "max": 23200000,
+    "sourceName": "CarDekho / Autocar India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-discovery-sport": {
+    "min": 6337000,
+    "max": 6337000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-range-rover-evoque": {
+    "min": 6486000,
+    "max": 6490000,
+    "sourceName": "CarWale / CarDekho 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-range-rover-velar": {
+    "min": 8750000,
+    "max": 8850000,
+    "sourceName": "CarWale / CarDekho 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-discovery": {
+    "min": 12500000,
+    "max": 12500000,
+    "sourceName": "CarDekho / ZigWheels 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-range-rover-sport": {
+    "min": 14300000,
+    "max": 23500000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-land-rover-range-rover": {
+    "min": 24000000,
+    "max": 49000000,
+    "sourceName": "CarDekho India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-ferrari-purosangue": {
+    "min": 75900000,
+    "max": 99300000,
+    "sourceName": "CarWale / Autocar India 2026",
+    "sourceUrl": "https://www.carwale.com/",
+    "date": "2026-12-29"
+  },
+  "veh-maserati-mc20": {
+    "min": 34500000,
+    "max": 50200000,
+    "sourceName": "CarJade India 2026",
+    "sourceUrl": "https://www.cardekho.com/",
+    "date": "2026-12-29"
+  },
+  "veh-ferrari-12cilindri": {
+    "min": 85000000,
+    "max": 91500000,
+    "sourceName": "CarHP India 2026",
+    "sourceUrl": "https://www.ferrari.com/en-IN",
+    "date": "2026-12-29"
+  }
+}

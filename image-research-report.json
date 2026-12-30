@@ -1,0 +1,847 @@
+{
+  "generatedAt": "2026-12-29",
+  "summary": {
+    "auditDate": "2026-12-29",
+    "strictHighResThreshold": "1600x900",
+    "activeVehicles": 158,
+    "displayedHighResVehicles": 103,
+    "meetsHighRes1600x900": 103,
+    "verifiedExactMatch": 30,
+    "verifiedGlobalTwin": 46,
+    "manufacturerRender": 1,
+    "imageFoundRightsReview": 50,
+    "candidateFoundDownloadFailed": 0,
+    "searchExhausted": 28,
+    "missingImage": 3,
+    "multiImageGalleries": 3,
+    "totalImagesRejectedDuringVisualReview": 45,
+    "totalFailedDownloads": 0,
+    "statusBreakdown": {
+      "Verified Global Twin": 46,
+      "Verified Exact Match": 30,
+      "Image Found — Rights Review": 50,
+      "Manufacturer Render": 1,
+      "Missing Image": 3,
+      "Search Exhausted": 28
+    }
+  },
+  "downloaderDiagnostics": [
+    {
+      "source": "Tata Motors",
+      "url": "https://cars.tatamotors.com/suv/nexon",
+      "status": 200,
+      "contentType": "text/html;charset=utf-8",
+      "finalUrl": "https://tata.cars/nexon/ice.html",
+      "bytes": 200000,
+      "error": null,
+      "note": "Bot-protection / WAF challenge detected"
+    },
+    {
+      "source": "Mahindra",
+      "url": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html",
+      "status": 200,
+      "contentType": "text/html;charset=UTF-8",
+      "finalUrl": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html",
+      "bytes": 200000,
+      "error": null,
+      "note": "Client-side JS/SPA rendered page; static HTML img parsing misses dynamic galleries"
+    },
+    {
+      "source": "Maruti Suzuki",
+      "url": "https://www.marutisuzuki.com/arena/swift",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://www.marutisuzuki.com/arena/swift",
+      "bytes": 87957,
+      "error": null,
+      "note": "HTML reachable"
+    },
+    {
+      "source": "Hyundai India",
+      "url": "https://www.hyundai.com/in/en/find-a-car/creta/exterior",
+      "status": 200,
+      "contentType": "text/html",
+      "finalUrl": "https://www.hyundai.com/in/en/find-a-car/creta/exterior",
+      "bytes": 200000,
+      "error": null,
+      "note": "Bot-protection / WAF challenge detected"
+    },
+    {
+      "source": "MG Motor India",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector",
+      "status": 200,
+      "contentType": "text/html;charset=utf-8",
+      "finalUrl": "https://www.mgmotor.co.in/vehicles/mghector",
+      "bytes": 200000,
+      "error": null,
+      "note": "HTML reachable"
+    },
+    {
+      "source": "BMW India",
+      "url": "https://www.bmw.in/en/all-models.html",
+      "status": null,
+      "contentType": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "note": "Connection / TLS / timeout failure"
+    },
+    {
+      "source": "Mercedes-Benz India",
+      "url": "https://www.mercedes-benz.co.in/passengercars/models.html",
+      "status": 403,
+      "contentType": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden",
+      "note": "Blocked by bot protection / WAF / User-Agent policy"
+    },
+    {
+      "source": "Toyota India Brochure",
+      "url": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "finalUrl": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf",
+      "bytes": 200000,
+      "error": null,
+      "note": "PDF brochure reachable; requires PDF image extraction / rasterization"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "id": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "batch": "batch3",
+      "reason": "1981 1st-gen Honda City E-AA"
+    },
+    {
+      "id": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "batch": "batch3",
+      "reason": "2020 pre-facelift SP2 Kia Seltos"
+    },
+    {
+      "id": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "batch": "batch1",
+      "reason": "Instrument cluster photo only, not exterior"
+    },
+    {
+      "id": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "batch": "batch3",
+      "reason": "Distant lot photo featuring Camaro"
+    },
+    {
+      "id": "veh-skoda-kushaq",
+      "manufacturer": "Skoda",
+      "model": "Kushaq",
+      "batch": "batch1",
+      "reason": "2021 pre-2026 refresh Kushaq; check newer reference"
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "batch": "batch1",
+      "reason": "Pre-facelift 2020 G05 X5; India sells 2023+ LCI facelift"
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "batch": "batch2",
+      "reason": "2020 pre-LCI G05 X5; India sells 2023+ LCI"
+    },
+    {
+      "id": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "batch": "batch3",
+      "reason": "Duplicate of Harrier.ev photo"
+    },
+    {
+      "id": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "batch": "batch2",
+      "reason": "Older Tata Safari Storme"
+    },
+    {
+      "id": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "batch": "batch3",
+      "reason": "Duplicate of ICE Tata Tiago photo"
+    },
+    {
+      "id": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "batch": "batch2",
+      "reason": "2020 pre-facelift Nexon EV"
+    },
+    {
+      "id": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "batch": "batch3",
+      "reason": "1990s Suzuki Wagon R+"
+    },
+    {
+      "id": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "batch": "batch3",
+      "reason": "2020 1st-gen Celerio"
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "batch": "batch1",
+      "reason": "2021 pre-facelift Alcazar; India sells 2024 facelift"
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "batch": "batch2",
+      "reason": "2021 pre-facelift Alcazar"
+    },
+    {
+      "id": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "batch": "batch2",
+      "reason": "European i10 rear three-quarter; differs from India Grand i10 Nios"
+    },
+    {
+      "id": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "batch": "batch1",
+      "reason": "2020 pre-facelift Aura rear close-up"
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "batch": "batch1",
+      "reason": "Russian/pre-facelift Creta II body, not 2024 India Creta N Line"
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "batch": "batch2",
+      "reason": "Shows standard 2024 Creta, not Creta N Line"
+    },
+    {
+      "id": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "batch": "batch2",
+      "reason": "2020 pre-facelift Venue SE, not Venue N Line"
+    },
+    {
+      "id": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "batch": "batch3",
+      "reason": "Duplicate of standard Hyundai i20 photo"
+    },
+    {
+      "id": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "batch": "batch3",
+      "reason": "Duplicate of ICE Kia Carens photo"
+    },
+    {
+      "id": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "batch": "batch2",
+      "reason": "Combi/wagon body style; India sells Octavia RS sedan"
+    },
+    {
+      "id": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "batch": "batch3",
+      "reason": "2019 pre-facelift MG Hector"
+    },
+    {
+      "id": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "batch": "batch2",
+      "reason": "Shows XUV700, not XUV 7XO"
+    },
+    {
+      "id": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "batch": "batch3",
+      "reason": "Shows XEV 9e, not XEV 9S"
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "batch": "batch1",
+      "reason": "Bolero Camper pickup variant, not Bolero SUV"
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "batch": "batch2",
+      "reason": "Older Bolero GLX generation"
+    },
+    {
+      "id": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "batch": "batch3",
+      "reason": "Older Bolero GLX"
+    },
+    {
+      "id": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "batch": "batch3",
+      "reason": "1st-gen Scorpio, not Scorpio Classic"
+    },
+    {
+      "id": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "batch": "batch2",
+      "reason": "Pre-facelift rear three-quarter"
+    },
+    {
+      "id": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "batch": "batch2",
+      "reason": "Shows Nissan Magnite (mis-tagged in Commons), not Gravite"
+    },
+    {
+      "id": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "batch": "batch3",
+      "reason": "1st-gen China FAW-VW Tayron, not global 2nd-gen Tayron R-Line"
+    },
+    {
+      "id": "veh-bmw-i5",
+      "manufacturer": "BMW",
+      "model": "i5",
+      "batch": "batch1",
+      "reason": "Badge close-up only, not full vehicle exterior"
+    },
+    {
+      "id": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "batch": "batch3",
+      "reason": "Electric GLC IAA concept/EV, not X254 ICE GLC"
+    },
+    {
+      "id": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "batch": "batch3",
+      "reason": "EQS sedan, not EQS SUV"
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "batch": "batch1",
+      "reason": "High-angle rooftop photo with surrounding traffic; seek eye-level front 3/4"
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "batch": "batch2",
+      "reason": "2020 1st-facelift Q7; India sells 2024+ 2nd-facelift grille"
+    },
+    {
+      "id": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "batch": "batch3",
+      "reason": "1st-gen Volvo XC60"
+    },
+    {
+      "id": "veh-lexus-nx",
+      "manufacturer": "Lexus",
+      "model": "NX",
+      "batch": "batch1",
+      "reason": "Downloaded file truncated at 20MB cap; re-fetch cleanly"
+    },
+    {
+      "id": "veh-land-rover-range-rover",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "batch": "batch1",
+      "reason": "Vintage Range Rover Classic, not current L460"
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "batch": "batch1",
+      "reason": "Previous-gen L494 Range Rover Sport, not current L461"
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "batch": "batch3",
+      "reason": "1990s P38 Range Rover"
+    },
+    {
+      "id": "veh-land-rover-discovery",
+      "manufacturer": "Land Rover",
+      "model": "Discovery",
+      "batch": "batch1",
+      "reason": "Older 1990s Discovery 2, not current Discovery 5"
+    },
+    {
+      "id": "veh-land-rover-discovery-sport",
+      "manufacturer": "Land Rover",
+      "model": "Discovery Sport",
+      "batch": "batch1",
+      "reason": "Pre-facelift Discovery Sport; seek 2020–2025 facelift"
+    }
+  ],
+  "failedDownloads": [],
+  "vehiclesWithoutHighResPhoto": [
+    {
+      "id": "veh-mahindra-scorpio-n",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio-N",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (mahindra-scorpio-n-manufacturer.webp) is 360x202, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 4
+    },
+    {
+      "id": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (honda-city-manufacturer.webp) is 1264x843, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 10
+    },
+    {
+      "id": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (kia-seltos-manufacturer.webp) is 1920x833, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 7
+    },
+    {
+      "id": "veh-toyota-hycross",
+      "manufacturer": "Toyota",
+      "model": "Innova Hycross",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-hycross-manufacturer.webp) is 1920x754, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-toyota-camry",
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-camry-manufacturer.webp) is 1241x718, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-lexus-lm",
+      "manufacturer": "Lexus",
+      "model": "LM 350h",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (lexus-lm-manufacturer.webp) is 1227x1027, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (maruti-grand-vitara-manufacturer.webp) is 1427x803, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-vellfire-manufacturer.webp) is 1558x877, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 8
+    },
+    {
+      "id": "veh-toyota-lc300",
+      "manufacturer": "Toyota",
+      "model": "Land Cruiser 300",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-lc300-manufacturer.webp) is 800x514, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Pre-facelift 2020 G05 X5; India sells 2023+ LCI facelift; Rejected: 2020 pre-LCI G05 X5; India sells 2023+ LCI",
+      "queriesAttempted": 4
+    },
+    {
+      "id": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Duplicate of Harrier.ev photo",
+      "queriesAttempted": 4
+    },
+    {
+      "id": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Older Tata Safari Storme",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-tata-curvv",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-tata-aeris",
+      "manufacturer": "Tata Motors",
+      "model": "Aeris",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Duplicate of ICE Tata Tiago photo",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "status": "Search Exhausted",
+      "reason": "Rejected: 2020 pre-facelift Nexon EV",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (maruti-suzuki-wagon-r-manufacturer.webp) is 800x515, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-maruti-suzuki-ertiga",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Ertiga",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 7
+    },
+    {
+      "id": "veh-maruti-suzuki-invicto",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Invicto",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 5
+    },
+    {
+      "id": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "status": "Search Exhausted",
+      "reason": "Rejected: 2020 1st-gen Celerio",
+      "queriesAttempted": 6
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-alcazar-manufacturer.webp) is 1113x839, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-grand-i10-nios-manufacturer.webp) is 1409x940, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-aura-manufacturer.webp) is 1600x580, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-creta-n-line-manufacturer.webp) is 460x250, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 4
+    },
+    {
+      "id": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-venue-n-line-manufacturer.webp) is 460x250, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (hyundai-i20-n-line-manufacturer.webp) is 1508x980, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (kia-carens-clavis-ev-manufacturer.webp) is 1298x974, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Combi/wagon body style; India sells Octavia RS sedan",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "status": "Search Exhausted",
+      "reason": "Rejected: 2019 pre-facelift MG Hector",
+      "queriesAttempted": 7
+    },
+    {
+      "id": "veh-force-motors-urbania",
+      "manufacturer": "Force Motors",
+      "model": "Urbania",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (mahindra-xuv-7xo-manufacturer.webp) is 360x202, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Shows XEV 9e, not XEV 9S",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Bolero Camper pickup variant, not Bolero SUV; Rejected: Older Bolero GLX generation",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Older Bolero GLX",
+      "queriesAttempted": 5
+    },
+    {
+      "id": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (mahindra-scorpio-classic-manufacturer.webp) is 360x202, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 7
+    },
+    {
+      "id": "veh-toyota-rumion",
+      "manufacturer": "Toyota",
+      "model": "Rumion",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-rumion-manufacturer.webp) is 948x609, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-toyota-innova-crysta",
+      "manufacturer": "Toyota",
+      "model": "Innova Crysta",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-innova-crysta-manufacturer.webp) is 1357x878, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 9
+    },
+    {
+      "id": "veh-toyota-legender",
+      "manufacturer": "Toyota",
+      "model": "Legender",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (toyota-legender-manufacturer.webp) is 800x514, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 5
+    },
+    {
+      "id": "veh-citroen-c3x",
+      "manufacturer": "Citroën",
+      "model": "C3X",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 3
+    },
+    {
+      "id": "veh-citroen-e-c3x",
+      "manufacturer": "Citroën",
+      "model": "ë-C3X",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Pre-facelift rear three-quarter",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (nissan-gravite-manufacturer.webp) is 1200x675, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-nissan-tekton",
+      "manufacturer": "Nissan",
+      "model": "Tekton",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 4
+    },
+    {
+      "id": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "status": "Search Exhausted",
+      "reason": "Rejected: 1st-gen China FAW-VW Tayron, not global 2nd-gen Tayron R-Line",
+      "queriesAttempted": 8
+    },
+    {
+      "id": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "status": "Image Found — Rights Review",
+      "reason": "Existing manufacturer image (mercedes-benz-glc-manufacturer.webp) is 1193x578, below strict 1600x900 minimum; Commons search exhausted or candidates rejected.",
+      "queriesAttempted": 8
+    },
+    {
+      "id": "veh-mercedes-benz-gle",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLE",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 5
+    },
+    {
+      "id": "veh-mercedes-benz-gls",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLS",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 6
+    },
+    {
+      "id": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "status": "Search Exhausted",
+      "reason": "Rejected: EQS sedan, not EQS SUV",
+      "queriesAttempted": 7
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "status": "Search Exhausted",
+      "reason": "Rejected: High-angle rooftop photo with surrounding traffic; seek eye-level front 3/4; Rejected: 2020 1st-facelift Q7; India sells 2024+ 2nd-facelift grille",
+      "queriesAttempted": 2
+    },
+    {
+      "id": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "status": "Search Exhausted",
+      "reason": "Rejected: 1st-gen Volvo XC60",
+      "queriesAttempted": 8
+    },
+    {
+      "id": "veh-lexus-lx-500d",
+      "manufacturer": "Lexus",
+      "model": "LX 500d",
+      "status": "Search Exhausted",
+      "reason": "No >=1600x900 licensed current-generation exterior photograph found on Wikimedia Commons; official site blocked/SPA/PDF-only.",
+      "queriesAttempted": 8
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "status": "Search Exhausted",
+      "reason": "Rejected: Previous-gen L494 Range Rover Sport, not current L461; Rejected: 1990s P38 Range Rover",
+      "queriesAttempted": 8
+    }
+  ],
+  "note": "All Wikimedia Commons photographs were visually inspected on contact sheets and strictly verified for >=1600x900 resolution, valid decoding, and CC/CC0/Public-Domain licenses. Older-generation, duplicate, close-up, and mismatched candidates were rejected rather than mislabeled."
+}

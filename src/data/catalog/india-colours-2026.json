@@ -1,0 +1,4448 @@
+{
+  "veh-tata-nexon": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Royal Blue",
+      "hex": "#1B3F78",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grassland Beige",
+      "hex": "#B9AC96",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ocean Blue",
+      "hex": "#2F6C8F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Coorg Clouds",
+      "hex": "#B8C1C6",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Munnar Mist",
+      "hex": "#7D9186",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Black (Dark Edition)",
+      "hex": "#191B1E",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey with Black Roof",
+      "hex": "#5C6066",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Royal Blue with Black Roof",
+      "hex": "#1B3F78",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grassland Beige with Black Roof",
+      "hex": "#B9AC96",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-punch": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Coorg Clouds",
+      "hex": "#B8C1C6",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cyantafic Blue",
+      "hex": "#2E7D96",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bengal Rouge",
+      "hex": "#9E2B2A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Caramel",
+      "hex": "#A8744F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey with Black Roof",
+      "hex": "#5C6066",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cyantafic Blue with White Roof",
+      "hex": "#2E7D96",
+      "dualToneRoofHex": "#F2F2EF",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bengal Rouge with White Roof",
+      "hex": "#9E2B2A",
+      "dualToneRoofHex": "#F2F2EF",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-altroz": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Royal Blue",
+      "hex": "#1B3F78",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ember Glow",
+      "hex": "#C44D32",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Dune Glow",
+      "hex": "#C6B196",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Royal Blue with Black Roof",
+      "hex": "#1B3F78",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ember Glow with Black Roof",
+      "hex": "#C44D32",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-harrier": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sunlit Yellow with Black Roof",
+      "hex": "#D4AE2F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fearless Red with Black Roof",
+      "hex": "#A62626",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nitro Crimson with Black Roof",
+      "hex": "#851D27",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Seaweed Green with Black Roof",
+      "hex": "#4B6353",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Oberon Black (Stealth Matte)",
+      "hex": "#202226",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-safari": [
+    {
+      "name": "Cosmic Gold",
+      "hex": "#A3916D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Supernova Copper",
+      "hex": "#8C523E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Frost White",
+      "hex": "#EFEFED",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Royal Blue",
+      "hex": "#1B3F78",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmic Gold with Black Roof",
+      "hex": "#A3916D",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Matte Black",
+      "hex": "#1E2023",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-curvv": [
+    {
+      "name": "Gold Essence",
+      "hex": "#A89265",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Flame Red",
+      "hex": "#A82A26",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opera Blue",
+      "hex": "#1F447C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nitro Crimson",
+      "hex": "#851D27",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Black (Dark Edition)",
+      "hex": "#1A1C1F",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-curvv-ev": [
+    {
+      "name": "Virtual Sunrise",
+      "hex": "#D2A15F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Empowered Oxide",
+      "hex": "#B4B9BC",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Flame Red",
+      "hex": "#A82A26",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-scorpio-n": [
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#2E4339",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galaxy Grey",
+      "hex": "#5A5F66",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Oceanic",
+      "hex": "#294D6D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-thar-roxx": [
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tango Red",
+      "hex": "#9E2422",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#2E4339",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nebula Blue",
+      "hex": "#1E3A5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Battleship Grey",
+      "hex": "#62686E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Burnt Sienna",
+      "hex": "#7D4832",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Citrine Yellow",
+      "hex": "#C9A227",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-xuv-3xo": [
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tango Red",
+      "hex": "#9E2422",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nebula Blue",
+      "hex": "#1E3A5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galaxy Grey",
+      "hex": "#5A5F66",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Dune Beige",
+      "hex": "#B7A68C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Citrine Yellow",
+      "hex": "#C9A227",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#2E4339",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tango Red with Black Roof",
+      "hex": "#9E2422",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Citrine Yellow with Black Roof",
+      "hex": "#C9A227",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-be6": [
+    {
+      "name": "Desert Myst",
+      "hex": "#C2B59F",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tango Red",
+      "hex": "#9E2422",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#2E4339",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Firestorm Orange",
+      "hex": "#C44A24",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-xev-9e": [
+    {
+      "name": "Desert Myst",
+      "hex": "#C2B59F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ruby Velvet",
+      "hex": "#7D202A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tango Red",
+      "hex": "#9E2422",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#2E4339",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Blu Velluto (Satin)",
+      "hex": "#244369",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Storm (Satin)",
+      "hex": "#454A50",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-swift": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red",
+      "hex": "#B52524",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Luster Blue",
+      "hex": "#204A87",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Novel Orange",
+      "hex": "#CC652E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey",
+      "hex": "#54595E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red with Bluish Black Roof",
+      "hex": "#B52524",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Luster Blue with Bluish Black Roof",
+      "hex": "#204A87",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl Arctic White with Bluish Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-baleno": [
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Enigmatic Teal Green",
+      "hex": "#275E62",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red",
+      "hex": "#92262A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grandeur Grey",
+      "hex": "#5E6369",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-brezza": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red",
+      "hex": "#B52524",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lustrous Beige",
+      "hex": "#B5A58E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vivacious Orange",
+      "hex": "#C65D28",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey",
+      "hex": "#54595E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red with Bluish Black Roof",
+      "hex": "#B52524",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lustrous Beige with Bluish Black Roof",
+      "hex": "#B5A58E",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-fronx": [
+    {
+      "name": "Nexa Blue (Celestial)",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grandeur Grey",
+      "hex": "#5E6369",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Earthen Brown",
+      "hex": "#6E523F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red",
+      "hex": "#92262A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Earthen Brown with Bluish Black Roof",
+      "hex": "#6E523F",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red with Bluish Black Roof",
+      "hex": "#92262A",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-grand-vitara": [
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grandeur Grey",
+      "hex": "#5E6369",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Chestnut Brown",
+      "hex": "#5A4336",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red",
+      "hex": "#92262A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Midnight Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic White with Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red with Black Roof",
+      "hex": "#92262A",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-ertiga": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey",
+      "hex": "#54595E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl Metallic Auburn Red",
+      "hex": "#8B2C2D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Prime Oxford Blue",
+      "hex": "#1F3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl Metallic Dignity Brown",
+      "hex": "#5E463A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-dzire": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey",
+      "hex": "#54595E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gallant Red",
+      "hex": "#9E2A2B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Alluring Blue",
+      "hex": "#284B7A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nutmeg Brown",
+      "hex": "#6E523F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-creta": [
+    {
+      "name": "Robust Emerald Pearl",
+      "hex": "#1F443A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fiery Red",
+      "hex": "#B12423",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ranger Khaki",
+      "hex": "#6C6A52",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Night",
+      "hex": "#1B2840",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey Matte",
+      "hex": "#5E6268",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White with Abyss Black Roof",
+      "hex": "#F2F2EF",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-venue": [
+    {
+      "name": "Dragon Red",
+      "hex": "#9E2124",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Hazel Blue",
+      "hex": "#335473",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mystic Sapphire",
+      "hex": "#21355C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Hazel Blue Matte",
+      "hex": "#335473",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White with Black Roof",
+      "hex": "#F2F2EF",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-exter": [
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Night",
+      "hex": "#1B2840",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Golden Bronze",
+      "hex": "#8B7553",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ranger Khaki",
+      "hex": "#6C6A52",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ecotronic Grey Matte",
+      "hex": "#4E5358",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ranger Khaki with Black Roof",
+      "hex": "#6C6A52",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-i20": [
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fiery Red",
+      "hex": "#B12423",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Typhoon Silver",
+      "hex": "#B4B9BE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Night",
+      "hex": "#1B2840",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Amazon Grey",
+      "hex": "#7D857B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White with Abyss Black Roof",
+      "hex": "#F2F2EF",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fiery Red with Abyss Black Roof",
+      "hex": "#B12423",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-verna": [
+    {
+      "name": "Abyss Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fiery Red",
+      "hex": "#B12423",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Night",
+      "hex": "#1B2840",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tellurian Brown",
+      "hex": "#5C473B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-hyundai-alcazar": [
+    {
+      "name": "Atlas White",
+      "hex": "#F2F2EF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Night",
+      "hex": "#1B2840",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Titan Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Robust Emerald Pearl",
+      "hex": "#1F443A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Robust Emerald Matte",
+      "hex": "#1F443A",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlas White with Black Roof",
+      "hex": "#F2F2EF",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-seltos": [
+    {
+      "name": "Glacier White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Imperial Blue",
+      "hex": "#1E3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pewter Olive",
+      "hex": "#5B604C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Intense Red",
+      "hex": "#A62324",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Matte Graphite (X-Line)",
+      "hex": "#45494F",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glacier White Pearl with Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#15171A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-sonet": [
+    {
+      "name": "Glacier White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Imperial Blue",
+      "hex": "#1E3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pewter Olive",
+      "hex": "#5B604C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Intense Red",
+      "hex": "#A62324",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Matte Graphite (X-Line)",
+      "hex": "#45494F",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-syros": [
+    {
+      "name": "Frost Blue",
+      "hex": "#6E91AE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glacier White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Imperial Blue",
+      "hex": "#1E3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Intense Red",
+      "hex": "#A62324",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ivory Silver Matte",
+      "hex": "#CBCBC6",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-carens": [
+    {
+      "name": "Clear White",
+      "hex": "#F4F4F1",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Imperial Blue",
+      "hex": "#1E3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pewter Olive",
+      "hex": "#5B604C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-carens-clavis": [
+    {
+      "name": "Glacier White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Imperial Blue",
+      "hex": "#1E3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pewter Olive",
+      "hex": "#5B604C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-carens-clavis-ev": [
+    {
+      "name": "Frost Blue",
+      "hex": "#6E91AE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glacier White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#5E646B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-ev6": [
+    {
+      "name": "Snow White Pearl",
+      "hex": "#F2F3F2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Wolf Grey",
+      "hex": "#7D8287",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Runway Red",
+      "hex": "#9E1F24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Yacht Blue Matte",
+      "hex": "#284B70",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-kia-ev9": [
+    {
+      "name": "Snow White Pearl",
+      "hex": "#F2F3F2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Panthera Metal",
+      "hex": "#45494F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pebble Grey",
+      "hex": "#8D9094",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ocean Blue Matte",
+      "hex": "#2C5570",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-toyota-fortuner": [
+    {
+      "name": "Super White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#ECEDE8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Avant-Garde Bronze",
+      "hex": "#7D6F5B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Attitude Black",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sparkling Black Crystal Shine",
+      "hex": "#202226",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-toyota-legender": [
+    {
+      "name": "Platinum White Pearl with Black Roof",
+      "hex": "#ECEDE8",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Attitude Black",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-toyota-urban-cruiser-hyryder": [
+    {
+      "name": "Cafe White",
+      "hex": "#F2F2EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Enticing Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gaming Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sportin Red",
+      "hex": "#A82424",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Speedy Blue",
+      "hex": "#224A85",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Midnight Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sportin Red with Midnight Black Roof",
+      "hex": "#A82424",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Speedy Blue with Midnight Black Roof",
+      "hex": "#224A85",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-toyota-hycross": [
+    {
+      "name": "Super White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#ECEDE8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Attitude Black Mica",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Blackish Ageha Glass Flake",
+      "hex": "#22343D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-toyota-glanza": [
+    {
+      "name": "Cafe White",
+      "hex": "#F2F2EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Insta Blue",
+      "hex": "#1F4275",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Enticing Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gaming Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sportin Red",
+      "hex": "#A82424",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-honda-city": [
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#F0F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red Metallic",
+      "hex": "#9C2424",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Blue Pearl",
+      "hex": "#1E304F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Meteoroid Grey Metallic",
+      "hex": "#575B60",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lunar Silver Metallic",
+      "hex": "#B7BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Crystal Black Pearl",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-honda-elevate": [
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#F0F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red Metallic",
+      "hex": "#9C2424",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Blue Pearl",
+      "hex": "#1E304F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Meteoroid Grey Metallic",
+      "hex": "#575B60",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lunar Silver Metallic",
+      "hex": "#B7BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Crystal Black Pearl",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nordic Forest Pearl",
+      "hex": "#30483C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red with Black Roof",
+      "hex": "#9C2424",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Platinum White with Black Roof",
+      "hex": "#F0F1EE",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-honda-amaze": [
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#F0F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red Metallic",
+      "hex": "#9C2424",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Blue Pearl",
+      "hex": "#1E304F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Meteoroid Grey Metallic",
+      "hex": "#575B60",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lunar Silver Metallic",
+      "hex": "#B7BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Golden Brown Metallic",
+      "hex": "#6E5A44",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-nissan-magnite": [
+    {
+      "name": "Storm White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Blade Silver",
+      "hex": "#BCC1C5",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Flare Garnet Red",
+      "hex": "#9E2528",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sunrise Copper Orange",
+      "hex": "#C25E34",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vivid Blue",
+      "hex": "#214E87",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sunrise Copper with Onyx Black Roof",
+      "hex": "#C25E34",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Flare Garnet Red with Onyx Black Roof",
+      "hex": "#9E2528",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-vw-virtus": [
+    {
+      "name": "Candy White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Reflex Silver Metallic",
+      "hex": "#BFC3C7",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Wild Cherry Red",
+      "hex": "#8F1D24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lava Blue",
+      "hex": "#1F4269",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel Grey",
+      "hex": "#4B5056",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel Grey Matte",
+      "hex": "#4B5056",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sapphire Blue",
+      "hex": "#214E82",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Avocado Pearl",
+      "hex": "#4D6048",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-vw-taigun": [
+    {
+      "name": "Candy White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Wild Cherry Red",
+      "hex": "#8F1D24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Black Pearl",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lava Blue",
+      "hex": "#1F4269",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel Grey",
+      "hex": "#4B5056",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel Matte",
+      "hex": "#4B5056",
+      "finish": "Matte",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Reflex Silver Metallic",
+      "hex": "#BFC3C7",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Avocado Pearl",
+      "hex": "#4D6048",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-skoda-slavia": [
+    {
+      "name": "Candy White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brilliant Silver",
+      "hex": "#BCC0C4",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel",
+      "hex": "#4E5258",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lava Blue",
+      "hex": "#1F4269",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cherry Red",
+      "hex": "#921F24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Shimla Green",
+      "hex": "#4D6B53",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cappuccino Beige",
+      "hex": "#A89A86",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cherry Red with Black Roof",
+      "hex": "#921F24",
+      "dualToneRoofHex": "#15171A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-skoda-kylaq": [
+    {
+      "name": "Candy White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brilliant Silver",
+      "hex": "#BCC0C4",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lava Blue",
+      "hex": "#1F4269",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Steel",
+      "hex": "#4E5258",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Deep Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cherry Red",
+      "hex": "#921F24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cappuccino Beige",
+      "hex": "#A89A86",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-skoda-kodiaq": [
+    {
+      "name": "Moon White Metallic",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magic Black Metallic",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Grey Metallic",
+      "hex": "#54585E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Velvet Red Metallic",
+      "hex": "#961E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Race Blue Metallic",
+      "hex": "#1E5192",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bronx Gold Metallic (L&K)",
+      "hex": "#8F7C54",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-renault-duster": [
+    {
+      "name": "Pearl White",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sunset Red",
+      "hex": "#A32A24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mountain Jade Green",
+      "hex": "#4E6352",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "River Blue",
+      "hex": "#284F78",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mountain Jade with Stealth Black Roof",
+      "hex": "#4E6352",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-renault-kiger": [
+    {
+      "name": "Ice Cool White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Shadow Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Oasis Yellow",
+      "hex": "#C9A630",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Caspian Blue",
+      "hex": "#204A7A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red with Mystery Black Roof",
+      "hex": "#A32826",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-citroen-basalt": [
+    {
+      "name": "Polar White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmo Blue",
+      "hex": "#1E3F6E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Garnet Red",
+      "hex": "#8F2428",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Perla Nera Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Steel Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Garnet Red with Perla Nera Black Roof",
+      "hex": "#8F2428",
+      "dualToneRoofHex": "#17191C",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-motor-windsor-ev": [
+    {
+      "name": "Clay Beige",
+      "hex": "#BFB29E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Turquoise Green",
+      "hex": "#3B706B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glaze Red",
+      "hex": "#A22628",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Celadon Blue",
+      "hex": "#5A7D92",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-motor-hector": [
+    {
+      "name": "Celadon Blue",
+      "hex": "#5A7D92",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glaze Red",
+      "hex": "#A22628",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White with Starry Black Roof",
+      "hex": "#F1F1EE",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-cyberster": [
+    {
+      "name": "Irises Cyan",
+      "hex": "#3E8B94",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Flare Red with Black Roof",
+      "hex": "#B52524",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nuclear Yellow with Black Roof",
+      "hex": "#D4AE2F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Andes Grey with Flare Red Roof",
+      "hex": "#6C7176",
+      "dualToneRoofHex": "#B52524",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-byd-seal": [
+    {
+      "name": "Atlantis Gray",
+      "hex": "#5D6976",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#6B92AE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-byd-atto-3": [
+    {
+      "name": "Harbour Grey",
+      "hex": "#696E75",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ski White",
+      "hex": "#F3F4F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlantis Gray",
+      "hex": "#5D6976",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-byd-sealion7": [
+    {
+      "name": "Cosmos Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Atlantis Gray",
+      "hex": "#5D6976",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Shark Gray",
+      "hex": "#7D8287",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tesla-model-y": [
+    {
+      "name": "Stealth Grey",
+      "hex": "#50545A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White Multi-Coat",
+      "hex": "#F2F3F1",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Diamond Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glacier Blue",
+      "hex": "#6D8FA8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Quicksilver",
+      "hex": "#B5BAC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ultra Red",
+      "hex": "#9E1C22",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-vinfast-vf-6": [
+    {
+      "name": "Infinity Blanc",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Jet Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Desat Silver",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Zenith Grey",
+      "hex": "#62666C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Solar Ruby",
+      "hex": "#9C2428",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ivy Green",
+      "hex": "#3B5946",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Ocean",
+      "hex": "#2A4D73",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-vinfast-vf-7": [
+    {
+      "name": "Infinity Blanc",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Jet Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Desat Silver",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Zenith Grey",
+      "hex": "#62666C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Solar Ruby",
+      "hex": "#9C2428",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ivy Green",
+      "hex": "#3B5946",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Ocean",
+      "hex": "#2A4D73",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-bmw-x1": [
+    {
+      "name": "Alpine White",
+      "hex": "#F2F3F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "M Portimao Blue Metallic",
+      "hex": "#1F447C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Space Silver Metallic",
+      "hex": "#B6BCC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cape York Green Metallic",
+      "hex": "#4E6860",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-bmw-x5": [
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#EFEFED",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Black Metallic",
+      "hex": "#181F29",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "M Brooklyn Grey Metallic",
+      "hex": "#9EA3A8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#6E7378",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tanzanite Blue Metallic",
+      "hex": "#1D2C4D",
+      "finish": "Metallic",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-bmw-i7": [
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#EFEFED",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Oxide Grey Metallic",
+      "hex": "#7D7A72",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "M Brooklyn Grey Metallic",
+      "hex": "#9EA3A8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Frozen Deep Grey",
+      "hex": "#5C6066",
+      "finish": "Matte",
+      "specialEdition": true,
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-bmw-i5": [
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#EFEFED",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sophisto Grey Brilliant Effect",
+      "hex": "#4A4E54",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Phytonic Blue Metallic",
+      "hex": "#1E426D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fire Red Metallic",
+      "hex": "#9E1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "M Brooklyn Grey Metallic",
+      "hex": "#9EA3A8",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mercedes-e-class": [
+    {
+      "name": "Polar White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "High-Tech Silver",
+      "hex": "#B7BCC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Grey",
+      "hex": "#4E5258",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nautic Blue",
+      "hex": "#1E304F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Verde Silver",
+      "hex": "#8B968F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mercedes-benz-glc": [
+    {
+      "name": "Polar White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "High-Tech Silver",
+      "hex": "#B7BCC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Grey",
+      "hex": "#4E5258",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Spectral Blue",
+      "hex": "#214E82",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mojave Silver",
+      "hex": "#A69E92",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mercedes-benz-gle": [
+    {
+      "name": "Polar White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Selenite Grey Metallic",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "High-Tech Silver Metallic",
+      "hex": "#B7BCC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sodalite Blue Metallic",
+      "hex": "#1E2F4A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Alpine Grey",
+      "hex": "#8D9196",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mercedes-benz-gls": [
+    {
+      "name": "Polar White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Obsidian Black",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Selenite Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sodalite Blue",
+      "hex": "#1E2F4A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Alpine Grey",
+      "hex": "#8D9196",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-audi-q5": [
+    {
+      "name": "Glacier White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mythos Black Metallic",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Manhattan Gray Metallic",
+      "hex": "#54585E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Navarra Blue Metallic",
+      "hex": "#1F3B68",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "District Green Metallic",
+      "hex": "#3B4F43",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-audi-q7": [
+    {
+      "name": "Glacier White Metallic",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mythos Black Metallic",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sakhir Gold Metallic",
+      "hex": "#A88C54",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Samurai Gray Metallic",
+      "hex": "#54585E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Waitomo Blue Metallic",
+      "hex": "#2B4C73",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-audi-q8": [
+    {
+      "name": "Glacier White Metallic",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mythos Black Metallic",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sakhir Gold Metallic",
+      "hex": "#A88C54",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Samurai Gray Metallic",
+      "hex": "#54585E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Satellite Silver Metallic",
+      "hex": "#B7BCC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tamarind Brown Metallic",
+      "hex": "#5E463A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-volvo-ex30": [
+    {
+      "name": "Crystal White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#91AFC4",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vapour Grey",
+      "hex": "#A8ACB0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sand Dune",
+      "hex": "#BFA98B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-volvo-xc60": [
+    {
+      "name": "Crystal White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Denim Blue",
+      "hex": "#2F4562",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bright Dusk",
+      "hex": "#9C9289",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vapour Grey",
+      "hex": "#A8ACB0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Forest Lake",
+      "hex": "#3B5248",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-volvo-xc90": [
+    {
+      "name": "Crystal White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Denim Blue",
+      "hex": "#2F4562",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bright Dusk",
+      "hex": "#9C9289",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mulberry Red",
+      "hex": "#5C2230",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vapour Grey",
+      "hex": "#A8ACB0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-defender-110": [
+    {
+      "name": "Fuji White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Santorini Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gondwana Stone",
+      "hex": "#8F826C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tasman Blue",
+      "hex": "#3E5B73",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carpathian Grey",
+      "hex": "#45494F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Eiger Grey",
+      "hex": "#7D8287",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Woolstone Green",
+      "hex": "#3C4F43",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-land-rover-range-rover-sport": [
+    {
+      "name": "Fuji White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Santorini Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Eiger Grey",
+      "hex": "#7D8287",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Firenze Red",
+      "hex": "#8C1F26",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Varesine Blue",
+      "hex": "#1E3A5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carpathian Grey",
+      "hex": "#45494F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Giola Green",
+      "hex": "#5E6B5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-land-rover-range-rover-velar": [
+    {
+      "name": "Fuji White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Santorini Black Metallic",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Varesine Blue Metallic",
+      "hex": "#1E3A5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Zadar Grey Metallic",
+      "hex": "#54585E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Batumi Gold",
+      "hex": "#9E875B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-land-rover-range-rover-evoque": [
+    {
+      "name": "Fuji White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Santorini Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carpathian Grey",
+      "hex": "#45494F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Tribeca Blue",
+      "hex": "#284B73",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Corinthian Bronze",
+      "hex": "#7A5E48",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-lexus-nx": [
+    {
+      "name": "Sonic Titanium",
+      "hex": "#9EA2A6",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sonic Chrome",
+      "hex": "#6E7378",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Black Glass Flake",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Radiant Red",
+      "hex": "#9E1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moon Desert",
+      "hex": "#B5A894",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Heat Blue Contrast Layering",
+      "hex": "#1E4C8A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-lexus-rx": [
+    {
+      "name": "Sonic Chrome",
+      "hex": "#6E7378",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sonic Iridium",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Black",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sonic Copper",
+      "hex": "#9E5E42",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "White Nova Glass Flake",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-lexus-lm": [
+    {
+      "name": "Sonic Quartz",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sonic Titanium",
+      "hex": "#9EA2A6",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Graphite Black Glass Flake",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sonic Agate",
+      "hex": "#5E1F28",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-porsche-911": [
+    {
+      "name": "GT Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Guards Red",
+      "hex": "#C41E22",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Jet Black Metallic",
+      "hex": "#15171A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gentian Blue Metallic",
+      "hex": "#1D3B6E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Vanadium Grey Metallic",
+      "hex": "#5A5F66",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ice Grey Metallic",
+      "hex": "#DDE0E2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Lugano Blue",
+      "hex": "#2A6096",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-tiago": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey",
+      "hex": "#8B9097",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sobo Surge",
+      "hex": "#2D6D8C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pangong Pulse",
+      "hex": "#265A7D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Varanasi Vibrance",
+      "hex": "#B96D33",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pristine White with Black Roof",
+      "hex": "#F1F1EE",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Varanasi Vibrance with Black Roof",
+      "hex": "#B96D33",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-tata-nexon-ev": [
+    {
+      "name": "Pristine White",
+      "hex": "#F1F1EE",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Daytona Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey with Black Roof",
+      "hex": "#8B9097",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Ocean Blue with Black Roof",
+      "hex": "#2F6C8F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Empowered Oxide with Black Roof",
+      "hex": "#B4B9BC",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fearless Purple with Black Roof",
+      "hex": "#5C436D",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Carbon Black (Dark Edition)",
+      "hex": "#191B1E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true,
+      "specialEdition": true
+    }
+  ],
+  "veh-tata-punch-ev": [
+    {
+      "name": "Fearless Yellow with Black Roof",
+      "hex": "#D4AE2F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Supernova Copper with Black Roof",
+      "hex": "#8C523E",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bengal Rouge with Black Roof",
+      "hex": "#9E2B2A",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Caramel with Black Roof",
+      "hex": "#A8744F",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Empowered Oxide with Black Roof",
+      "hex": "#B4B9BC",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pure Grey with Black Roof",
+      "hex": "#8B9097",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pristine White with Black Roof",
+      "hex": "#F1F1EE",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-bolero": [
+    {
+      "name": "Diamond White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Dsat Silver",
+      "hex": "#B4B9BE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Rocky Beige",
+      "hex": "#B29E82",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mahindra-scorpio-classic": [
+    {
+      "name": "Diamond White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Everest White",
+      "hex": "#ECEEEF",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galaxy Grey",
+      "hex": "#5A5F66",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-alto-k10": [
+    {
+      "name": "Solid White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silky Silver",
+      "hex": "#BCC0C4",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red",
+      "hex": "#B52524",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Speedy Blue",
+      "hex": "#224A85",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Granite Grey",
+      "hex": "#5D6167",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Earth Gold",
+      "hex": "#B59A6B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-wagon-r": [
+    {
+      "name": "Solid White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silky Silver",
+      "hex": "#BCC0C4",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey",
+      "hex": "#54595E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Poolside Blue",
+      "hex": "#2E6D99",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gallant Red",
+      "hex": "#9E2A2B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nutmeg Brown",
+      "hex": "#6E523F",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magma Grey with Black Roof",
+      "hex": "#54595E",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Gallant Red with Bluish Black Roof",
+      "hex": "#9E2A2B",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-celerio": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glistening Grey",
+      "hex": "#62666C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silky Silver",
+      "hex": "#BCC0C4",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Speedy Blue",
+      "hex": "#224A85",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Solid Fire Red",
+      "hex": "#B52524",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Caffeine Brown",
+      "hex": "#544137",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-xl6": [
+    {
+      "name": "Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grandeur Grey",
+      "hex": "#5E6369",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brave Khaki",
+      "hex": "#6D6852",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red",
+      "hex": "#92262A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red with Midnight Black Roof",
+      "hex": "#92262A",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brave Khaki with Midnight Black Roof",
+      "hex": "#6D6852",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-jimny": [
+    {
+      "name": "Pearl Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Granite Grey",
+      "hex": "#5D6167",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red",
+      "hex": "#B52524",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Kinetic Yellow with Bluish Black Roof",
+      "hex": "#CFD133",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sizzling Red with Bluish Black Roof",
+      "hex": "#B52524",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-invicto": [
+    {
+      "name": "Mystic White",
+      "hex": "#F0F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Majestic Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stellar Bronze",
+      "hex": "#7D6E5C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-maruti-suzuki-e-vitara": [
+    {
+      "name": "Arctic White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splendid Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grandeur Grey",
+      "hex": "#5E6369",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Opulent Red",
+      "hex": "#92262A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nexa Blue",
+      "hex": "#1C3664",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Bluish Black",
+      "hex": "#1A1E24",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Land Breeze Green with Bluish Black Roof",
+      "hex": "#5C7362",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Arctic White with Bluish Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#1A1E24",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-isuzu-v-cross": [
+    {
+      "name": "Silky White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Mica",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Red Spinel Mica",
+      "hex": "#8F2224",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nautilus Blue",
+      "hex": "#1E4368",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galena Grey",
+      "hex": "#5D6167",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splash White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-isuzu-hi-lander": [
+    {
+      "name": "Silky White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Mica",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Red Spinel Mica",
+      "hex": "#8F2224",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nautilus Blue",
+      "hex": "#1E4368",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galena Grey",
+      "hex": "#5D6167",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Splash White",
+      "hex": "#F4F5F2",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-isuzu-mu-x": [
+    {
+      "name": "Silky White Pearl",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black Mica",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Red Spinel Mica",
+      "hex": "#8F2224",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Nautilus Blue",
+      "hex": "#1E4368",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galena Grey",
+      "hex": "#5D6167",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silver Metallic",
+      "hex": "#B8BDC2",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-force-motors-gurkha": [
+    {
+      "name": "Force Green",
+      "hex": "#39573C",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Red",
+      "hex": "#A82624",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black",
+      "hex": "#17191C",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-motor-astor": [
+    {
+      "name": "Candy White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glaze Red",
+      "hex": "#A22628",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Havana Grey",
+      "hex": "#5A5E64",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Candy White with Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-motor-hector-plus": [
+    {
+      "name": "Pearl White",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Starry Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Glaze Red",
+      "hex": "#A22628",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Aurora Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Celadon Blue",
+      "hex": "#5A7D92",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White with Starry Black Roof",
+      "hex": "#F1F1EE",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-mg-motor-majestor": [
+    {
+      "name": "Metal Black",
+      "hex": "#181A1C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F1F1EE",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Concrete Grey",
+      "hex": "#7B7F84",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Metal Ash",
+      "hex": "#5D6166",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-citroen-aircrossx": [
+    {
+      "name": "Polar White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Steel Grey",
+      "hex": "#5C6066",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Platino Grey",
+      "hex": "#7E8287",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmo Blue",
+      "hex": "#1E3F6E",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Polar White with Black Roof",
+      "hex": "#F2F3F0",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cosmo Blue with White Roof",
+      "hex": "#1E3F6E",
+      "dualToneRoofHex": "#F2F3F0",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-renault-triber": [
+    {
+      "name": "Ice Cool White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Cedar Brown",
+      "hex": "#6B5242",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Metal Mustard",
+      "hex": "#BA922C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Stealth Black",
+      "hex": "#17191C",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Metal Mustard with Mystery Black Roof",
+      "hex": "#BA922C",
+      "dualToneRoofHex": "#16181A",
+      "finish": "Dual-Tone",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-renault-kwid": [
+    {
+      "name": "Ice Cool White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Moonlight Silver",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Fiery Red",
+      "hex": "#B12423",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Outback Bronze",
+      "hex": "#7D6048",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Zanskar Blue",
+      "hex": "#234D7B",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-jeep-compass": [
+    {
+      "name": "Techno Metallic Green",
+      "hex": "#2E473D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brilliant Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Exotica Red",
+      "hex": "#9C2022",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Grigio Magnesio Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silvery Moon",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galaxy Blue",
+      "hex": "#1E3654",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-jeep-meridian": [
+    {
+      "name": "Techno Metallic Green",
+      "hex": "#2E473D",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Brilliant Black",
+      "hex": "#16181A",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F2F3F0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Velvet Red",
+      "hex": "#7D1F28",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Magnesio Grey",
+      "hex": "#5E6268",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Galaxy Blue",
+      "hex": "#1E3654",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Silvery Moon",
+      "hex": "#B7BCC0",
+      "finish": "Metallic",
+      "isApproximateSwatch": true
+    }
+  ],
+  "veh-jeep-wrangler": [
+    {
+      "name": "Bright White",
+      "hex": "#F2F3F0",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Black",
+      "hex": "#16181A",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Anvil Clear Coat",
+      "hex": "#667178",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Sarge Green",
+      "hex": "#414C3A",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Firecracker Red",
+      "hex": "#A82022",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    },
+    {
+      "name": "Mojito Green",
+      "hex": "#479E3F",
+      "finish": "Solid",
+      "isApproximateSwatch": true
+    }
+  ]
+}

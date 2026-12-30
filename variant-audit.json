@@ -1,0 +1,1912 @@
+{
+  "summary": {
+    "referenceDate": "2026-12-29",
+    "activeRetailVehicles": 190,
+    "totalVariantRecords": 346,
+    "multiVariantVehicles": 59,
+    "singleOrSummaryVehicles": 131,
+    "vehiclesWithPowertrainMetrics": 137
+  },
+  "records": [
+    {
+      "id": "veh-byd-seal",
+      "manufacturer": "BYD",
+      "model": "Seal",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mahindra-thar-roxx",
+      "manufacturer": "Mahindra",
+      "model": "Thar ROXX",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-scorpio-n",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio-N",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-creta",
+      "manufacturer": "Hyundai",
+      "model": "Creta",
+      "variantCount": 5,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-i20",
+      "manufacturer": "Hyundai",
+      "model": "i20",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-swift",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Swift",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-honda-city",
+      "manufacturer": "Honda",
+      "model": "City",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-vw-virtus",
+      "manufacturer": "Volkswagen",
+      "model": "Virtus",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tata-altroz",
+      "manufacturer": "Tata Motors",
+      "model": "Altroz",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-curvv-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv.ev",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mahindra-be6",
+      "manufacturer": "Mahindra",
+      "model": "BE 6",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-xev-9e",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9e",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mahindra-xuv-3xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 3XO",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-fronx",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Fronx",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-jimny",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Jimny 5-Door",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-kia-seltos",
+      "manufacturer": "Kia",
+      "model": "Seltos",
+      "variantCount": 6,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-kia-ev9",
+      "manufacturer": "Kia",
+      "model": "EV9",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-hycross",
+      "manufacturer": "Toyota",
+      "model": "Innova Hycross",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-fortuner",
+      "manufacturer": "Toyota",
+      "model": "Fortuner",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-camry",
+      "manufacturer": "Toyota",
+      "model": "Camry",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-honda-elevate",
+      "manufacturer": "Honda",
+      "model": "Elevate",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-nissan-magnite",
+      "manufacturer": "Nissan",
+      "model": "Magnite",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-skoda-slavia",
+      "manufacturer": "Skoda",
+      "model": "Slavia",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-vw-taigun",
+      "manufacturer": "Volkswagen",
+      "model": "Taigun",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-renault-kiger",
+      "manufacturer": "Renault",
+      "model": "Kiger",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-citroen-basalt",
+      "manufacturer": "Citroën",
+      "model": "Basalt",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mg-cyberster",
+      "manufacturer": "MG Motor",
+      "model": "Cyberster",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-jeep-wrangler",
+      "manufacturer": "Jeep",
+      "model": "Wrangler",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-porsche-911",
+      "manufacturer": "Porsche",
+      "model": "911",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-m2",
+      "manufacturer": "BMW",
+      "model": "M2",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-e-class",
+      "manufacturer": "Mercedes-Benz",
+      "model": "E-Class LWB",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-audi-rsq8",
+      "manufacturer": "Audi",
+      "model": "RS Q8 Performance",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volvo-ex30",
+      "manufacturer": "Volvo",
+      "model": "EX30",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lexus-lm",
+      "manufacturer": "Lexus",
+      "model": "LM 350h",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mini-cooper-se",
+      "manufacturer": "MINI",
+      "model": "Cooper SE",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-defender-110",
+      "manufacturer": "Land Rover",
+      "model": "Defender 110",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tata-punch-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Punch.ev",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tata-nexon",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon",
+      "variantCount": 7,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-baleno",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Baleno",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-grand-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-e-vitara",
+      "manufacturer": "Maruti Suzuki",
+      "model": "e Vitara",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-ioniq5",
+      "manufacturer": "Hyundai",
+      "model": "Ioniq 5",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-verna",
+      "manufacturer": "Hyundai",
+      "model": "Verna",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-venue",
+      "manufacturer": "Hyundai",
+      "model": "Venue",
+      "variantCount": 5,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-kia-sonet",
+      "manufacturer": "Kia",
+      "model": "Sonet",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-kia-carens",
+      "manufacturer": "Kia",
+      "model": "Carens",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-kia-ev6",
+      "manufacturer": "Kia",
+      "model": "EV6",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-vellfire",
+      "manufacturer": "Toyota",
+      "model": "Vellfire",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-lc300",
+      "manufacturer": "Toyota",
+      "model": "Land Cruiser 300",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-skoda-kushaq",
+      "manufacturer": "Skoda",
+      "model": "Kushaq",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-skoda-kodiaq",
+      "manufacturer": "Skoda",
+      "model": "Kodiaq",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-renault-triber",
+      "manufacturer": "Renault",
+      "model": "Triber",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mg-comet-ev",
+      "manufacturer": "MG Motor",
+      "model": "Comet EV",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mg-zs-ev",
+      "manufacturer": "MG Motor",
+      "model": "ZS EV",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-byd-atto3",
+      "manufacturer": "BYD",
+      "model": "Atto 3",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-byd-sealion7",
+      "manufacturer": "BYD",
+      "model": "Sealion 7",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-jeep-compass",
+      "manufacturer": "Jeep",
+      "model": "Compass",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-jeep-grand-cherokee",
+      "manufacturer": "Jeep",
+      "model": "Grand Cherokee",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-x5",
+      "manufacturer": "BMW",
+      "model": "X5",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-i7",
+      "manufacturer": "BMW",
+      "model": "i7",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-sclass",
+      "manufacturer": "Mercedes-Benz",
+      "model": "S-Class",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volvo-ex90",
+      "manufacturer": "Volvo",
+      "model": "EX90",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tata-tiago",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-punch",
+      "manufacturer": "Tata Motors",
+      "model": "Punch",
+      "variantCount": 5,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-harrier",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-safari",
+      "manufacturer": "Tata Motors",
+      "model": "Safari",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-curvv",
+      "manufacturer": "Tata Motors",
+      "model": "Curvv",
+      "variantCount": 6,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-sierra",
+      "manufacturer": "Tata Motors",
+      "model": "Sierra",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-aeris",
+      "manufacturer": "Tata Motors",
+      "model": "Aeris",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-tiago-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Tiago.ev",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-tata-nexon-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Nexon.ev",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tata-harrier-ev",
+      "manufacturer": "Tata Motors",
+      "model": "Harrier.ev",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-suzuki-alto-k10",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Alto K10",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-wagon-r",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Wagon R",
+      "variantCount": 5,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-dzire",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Dzire",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-brezza",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Brezza",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-ertiga",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Ertiga",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-invicto",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Invicto",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maruti-suzuki-s-presso",
+      "manufacturer": "Maruti Suzuki",
+      "model": "S-Presso",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-celerio",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Celerio",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-xl6",
+      "manufacturer": "Maruti Suzuki",
+      "model": "XL6",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-maruti-suzuki-victoris",
+      "manufacturer": "Maruti Suzuki",
+      "model": "Victoris",
+      "variantCount": 5,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-exter",
+      "manufacturer": "Hyundai",
+      "model": "Exter",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-alcazar",
+      "manufacturer": "Hyundai",
+      "model": "Alcazar",
+      "variantCount": 7,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-grand-i10-nios",
+      "manufacturer": "Hyundai",
+      "model": "Grand i10 Nios",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-aura",
+      "manufacturer": "Hyundai",
+      "model": "Aura",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-creta-electric",
+      "manufacturer": "Hyundai",
+      "model": "Creta Electric",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-hyundai-tucson",
+      "manufacturer": "Hyundai",
+      "model": "Tucson",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-bayon",
+      "manufacturer": "Hyundai",
+      "model": "Bayon",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-creta-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Creta N Line",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-venue-n-line",
+      "manufacturer": "Hyundai",
+      "model": "Venue N Line",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-hyundai-i20-n-line",
+      "manufacturer": "Hyundai",
+      "model": "i20 N Line",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-kia-syros",
+      "manufacturer": "Kia",
+      "model": "Syros",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-kia-carens-clavis",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis",
+      "variantCount": 7,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-kia-carens-clavis-ev",
+      "manufacturer": "Kia",
+      "model": "Carens Clavis EV",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-kia-carnival",
+      "manufacturer": "Kia",
+      "model": "Carnival",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-skoda-kylaq",
+      "manufacturer": "Skoda",
+      "model": "Kylaq",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-skoda-octavia-rs",
+      "manufacturer": "Skoda",
+      "model": "Octavia RS",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mg-motor-windsor-ev",
+      "manufacturer": "MG Motor",
+      "model": "Windsor EV",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mg-motor-hector",
+      "manufacturer": "MG Motor",
+      "model": "Hector",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mg-motor-hector-plus",
+      "manufacturer": "MG Motor",
+      "model": "Hector Plus",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mg-motor-astor",
+      "manufacturer": "MG Motor",
+      "model": "Astor",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mg-motor-majestor",
+      "manufacturer": "MG Motor",
+      "model": "Majestor",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mg-motor-m9",
+      "manufacturer": "MG Motor",
+      "model": "M9",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-byd-emax-7",
+      "manufacturer": "BYD",
+      "model": "eMAX 7",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-isuzu-v-cross",
+      "manufacturer": "Isuzu",
+      "model": "V-Cross",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-isuzu-hi-lander",
+      "manufacturer": "Isuzu",
+      "model": "Hi-Lander",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-isuzu-mu-x",
+      "manufacturer": "Isuzu",
+      "model": "mu-X",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-force-motors-gurkha",
+      "manufacturer": "Force Motors",
+      "model": "Gurkha",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-force-motors-urbania",
+      "manufacturer": "Force Motors",
+      "model": "Urbania",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-thar",
+      "manufacturer": "Mahindra",
+      "model": "Thar",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-xuv-7xo",
+      "manufacturer": "Mahindra",
+      "model": "XUV 7XO",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mahindra-xev-9s",
+      "manufacturer": "Mahindra",
+      "model": "XEV 9S",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-bolero",
+      "manufacturer": "Mahindra",
+      "model": "Bolero",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-bolero-neo",
+      "manufacturer": "Mahindra",
+      "model": "Bolero Neo",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mahindra-scorpio-classic",
+      "manufacturer": "Mahindra",
+      "model": "Scorpio Classic",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-glanza",
+      "manufacturer": "Toyota",
+      "model": "Glanza",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-rumion",
+      "manufacturer": "Toyota",
+      "model": "Rumion",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-taisor",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Taisor",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-urban-cruiser-hyryder",
+      "manufacturer": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "variantCount": 4,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-toyota-innova-crysta",
+      "manufacturer": "Toyota",
+      "model": "Innova Crysta",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-hilux",
+      "manufacturer": "Toyota",
+      "model": "Hilux",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-toyota-legender",
+      "manufacturer": "Toyota",
+      "model": "Legender",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-renault-kwid",
+      "manufacturer": "Renault",
+      "model": "Kwid",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-renault-duster",
+      "manufacturer": "Renault",
+      "model": "Duster",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-citroen-c3x",
+      "manufacturer": "Citroën",
+      "model": "C3X",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-citroen-e-c3x",
+      "manufacturer": "Citroën",
+      "model": "ë-C3X",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-citroen-aircrossx",
+      "manufacturer": "Citroën",
+      "model": "AircrossX",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-citroen-c5-aircross",
+      "manufacturer": "Citroën",
+      "model": "C5 Aircross",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-nissan-gravite",
+      "manufacturer": "Nissan",
+      "model": "Gravite",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-nissan-tekton",
+      "manufacturer": "Nissan",
+      "model": "Tekton",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-honda-amaze",
+      "manufacturer": "Honda",
+      "model": "Amaze",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volkswagen-tiguan-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan R-Line",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volkswagen-tayron-r-line",
+      "manufacturer": "Volkswagen",
+      "model": "Tayron R-Line",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-x1",
+      "manufacturer": "BMW",
+      "model": "X1",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-ix1-lwb",
+      "manufacturer": "BMW",
+      "model": "iX1 LWB",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-i5",
+      "manufacturer": "BMW",
+      "model": "i5",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bmw-ix",
+      "manufacturer": "BMW",
+      "model": "iX",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-benz-gla",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLA",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-benz-glc",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-benz-gle",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLE",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-benz-gls",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLS",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-mercedes-benz-eqs-suv",
+      "manufacturer": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-audi-q5",
+      "manufacturer": "Audi",
+      "model": "Q5",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-audi-q7",
+      "manufacturer": "Audi",
+      "model": "Q7",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-audi-q8",
+      "manufacturer": "Audi",
+      "model": "Q8",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volvo-xc60",
+      "manufacturer": "Volvo",
+      "model": "XC60",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volvo-xc90",
+      "manufacturer": "Volvo",
+      "model": "XC90",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-volvo-ec40",
+      "manufacturer": "Volvo",
+      "model": "EC40",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lexus-lx-500d",
+      "manufacturer": "Lexus",
+      "model": "LX 500d",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lexus-nx",
+      "manufacturer": "Lexus",
+      "model": "NX",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lexus-rx",
+      "manufacturer": "Lexus",
+      "model": "RX",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-range-rover",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-range-rover-sport",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Sport",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-range-rover-velar",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Velar",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-range-rover-evoque",
+      "manufacturer": "Land Rover",
+      "model": "Range Rover Evoque",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-discovery",
+      "manufacturer": "Land Rover",
+      "model": "Discovery",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-land-rover-discovery-sport",
+      "manufacturer": "Land Rover",
+      "model": "Discovery Sport",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-honda-alpha",
+      "manufacturer": "Honda",
+      "model": "Alpha",
+      "variantCount": 3,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-jsw-combat",
+      "manufacturer": "JSW Motors",
+      "model": "Combat",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-mercedes-benz-glc-electric",
+      "manufacturer": "Mercedes-Benz",
+      "model": "GLC Electric",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-tesla-model-y",
+      "manufacturer": "Tesla",
+      "model": "Model Y",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": false,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-vinfast-vf-6",
+      "manufacturer": "VinFast",
+      "model": "VF 6",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-vinfast-vf-7",
+      "manufacturer": "VinFast",
+      "model": "VF 7",
+      "variantCount": 2,
+      "hasMultipleVariants": true,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "multi-variant"
+    },
+    {
+      "id": "veh-vinfast-vf-mpv-7",
+      "manufacturer": "VinFast",
+      "model": "VF MPV 7",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-ferrari-purosangue",
+      "manufacturer": "Ferrari",
+      "model": "Purosangue",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-ferrari-296-gtb",
+      "manufacturer": "Ferrari",
+      "model": "296 GTB",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-ferrari-roma",
+      "manufacturer": "Ferrari",
+      "model": "Roma",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-ferrari-sf90-stradale",
+      "manufacturer": "Ferrari",
+      "model": "SF90 Stradale",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-ferrari-12cilindri",
+      "manufacturer": "Ferrari",
+      "model": "12Cilindri",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lamborghini-revuelto",
+      "manufacturer": "Lamborghini",
+      "model": "Revuelto",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lamborghini-temerario",
+      "manufacturer": "Lamborghini",
+      "model": "Temerario",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lamborghini-urus-se",
+      "manufacturer": "Lamborghini",
+      "model": "Urus SE",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-aston-martin-vantage",
+      "manufacturer": "Aston Martin",
+      "model": "Vantage",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-aston-martin-db12",
+      "manufacturer": "Aston Martin",
+      "model": "DB12",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-aston-martin-vanquish",
+      "manufacturer": "Aston Martin",
+      "model": "Vanquish",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-aston-martin-dbx707",
+      "manufacturer": "Aston Martin",
+      "model": "DBX707",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bentley-continental-gt",
+      "manufacturer": "Bentley",
+      "model": "Continental GT",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bentley-flying-spur",
+      "manufacturer": "Bentley",
+      "model": "Flying Spur",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-bentley-bentayga-ewb",
+      "manufacturer": "Bentley",
+      "model": "Bentayga EWB",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-rolls-royce-phantom",
+      "manufacturer": "Rolls-Royce",
+      "model": "Phantom",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-rolls-royce-ghost",
+      "manufacturer": "Rolls-Royce",
+      "model": "Ghost",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-rolls-royce-cullinan",
+      "manufacturer": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-rolls-royce-spectre",
+      "manufacturer": "Rolls-Royce",
+      "model": "Spectre",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lotus-eletre",
+      "manufacturer": "Lotus",
+      "model": "Eletre",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lotus-emeya",
+      "manufacturer": "Lotus",
+      "model": "Emeya",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-lotus-emira",
+      "manufacturer": "Lotus",
+      "model": "Emira",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maserati-grecale",
+      "manufacturer": "Maserati",
+      "model": "Grecale",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maserati-granturismo",
+      "manufacturer": "Maserati",
+      "model": "GranTurismo",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    },
+    {
+      "id": "veh-maserati-mc20",
+      "manufacturer": "Maserati",
+      "model": "MC20",
+      "variantCount": 1,
+      "hasMultipleVariants": false,
+      "hasTrimList": false,
+      "hasPowertrainMetrics": true,
+      "status": "single-or-summary"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "referenceDate": "2026-12-29",
+  "networkAvailableOutsideSandbox": true,
+  "summary": {
+    "totalSourcesProbed": 13,
+    "reachableOk": 9,
+    "wafOrSpaLimited": 4,
+    "errors": 0
+  },
+  "rootCauses": [
+    "Sandbox environment blocks direct external HTTPS (SEC_E_UNTRUSTED_ROOT); live fetches must run outside sandbox.",
+    "Several OEM sites (Tata, Hyundai, Mercedes) use WAF/bot-protection or client-side SPAs that hide gallery DOMs from static HTML scrapers.",
+    "Wikimedia Commons CirrusSearch intermittently returns cirrussearch-too-busy-error; MariaDB Category API works reliably.",
+    "Old UI displayed dark SVG placeholders and hid 12+ valid 1200\u20131599px official images.",
+    "Listing pages loaded full 2400px JPEGs (106 MB total across public/images/) instead of 720px WebP card thumbnails (11.1 MB \u2014 90% smaller)."
+  ],
+  "sources": [
+    {
+      "source": "Wikimedia Commons API",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&meta=siteinfo",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "extractionResult": "ok-json",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Wikimedia Commons CirrusSearch",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=3&srsearch=Tata+Punch+2026",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "extractionResult": "throttled",
+      "recordsExtracted": 0,
+      "missingFields": [],
+      "failureReason": "Wikimedia CirrusSearch returned cirrussearch-too-busy-error",
+      "retryResult": "switched-to-category-api"
+    },
+    {
+      "source": "Tata Motors",
+      "url": "https://cars.tatamotors.com/suv/punch",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Mahindra Auto",
+      "url": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=UTF-8",
+      "extractionResult": "waf-blocked",
+      "recordsExtracted": 0,
+      "missingFields": [],
+      "failureReason": "WAF / bot-protection challenge in HTML",
+      "retryResult": "use-search-or-commons-api"
+    },
+    {
+      "source": "Maruti Suzuki",
+      "url": "https://www.marutisuzuki.com/arena/swift",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Hyundai India",
+      "url": "https://www.hyundai.com/in/en/find-a-car/creta/exterior",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Kia India",
+      "url": "https://www.kia.com/in/",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "extractionResult": "waf-blocked",
+      "recordsExtracted": 0,
+      "missingFields": [],
+      "failureReason": "WAF / bot-protection challenge in HTML",
+      "retryResult": "use-search-or-commons-api"
+    },
+    {
+      "source": "CarDekho",
+      "url": "https://www.cardekho.com/",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "CarWale",
+      "url": "https://www.carwale.com/",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "extractionResult": "spa-js-rendered",
+      "recordsExtracted": 0,
+      "missingFields": [],
+      "failureReason": "Client-side JS rendering hides image/price DOM from static fetch",
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "V3Cars",
+      "url": "https://www.v3cars.com/",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "Mercedes-Benz India",
+      "url": "https://www.mercedes-benz.co.in/passengercars/models.html",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    },
+    {
+      "source": "BMW India",
+      "url": "https://www.bmw.in/en/all-models.html",
+      "httpStatus": 200,
+      "contentType": "text/html;charset=utf-8",
+      "extractionResult": "ok-html",
+      "recordsExtracted": 1,
+      "missingFields": [],
+      "failureReason": null,
+      "retryResult": "not-needed"
+    }
+  ]
+}

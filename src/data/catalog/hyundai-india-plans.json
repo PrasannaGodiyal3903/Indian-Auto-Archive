@@ -1,0 +1,364 @@
+{
+  "creta": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+    "options": [
+      {
+        "engine": "1.5 l Mpi Petrol",
+        "gearbox": "MT",
+        "trims": [
+          "E",
+          "EX",
+          "EX(O)",
+          "S(O)",
+          "S(O) Knight",
+          "SX",
+          "SX Premium",
+          "King"
+        ]
+      },
+      {
+        "engine": "1.5 l Mpi Petrol",
+        "gearbox": "IVT",
+        "trims": [
+          "EX(O)",
+          "S(O)",
+          "SX Premium",
+          "King",
+          "King Knight",
+          "Lounge Edition"
+        ]
+      },
+      {
+        "engine": "1.5 l U2 CRDi diesel",
+        "gearbox": "MT",
+        "trims": [
+          "E",
+          "EX",
+          "EX(O)",
+          "S(O)",
+          "S(O) Knight",
+          "SX Premium",
+          "King"
+        ]
+      },
+      {
+        "engine": "1.5 l U2 CRDi diesel",
+        "gearbox": "AT",
+        "trims": [
+          "EX(O)",
+          "S(O)",
+          "King",
+          "King Knight",
+          "Lounge Edition"
+        ]
+      },
+      {
+        "engine": "1.5 l turbo GDi petrol",
+        "gearbox": "DCT",
+        "trims": [
+          "King"
+        ]
+      }
+    ]
+  },
+  "venue": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/venue/features",
+    "options": [
+      {
+        "engine": "Kappa 1.2 l MPi petrol",
+        "gearbox": "MT",
+        "trims": [
+          "HX2",
+          "HX4",
+          "HX5",
+          "HX5+",
+          "HX5 Knight",
+          "HX6T",
+          "HX6T Knight"
+        ]
+      },
+      {
+        "engine": "Kappa 1.0 l Turbo GDi petrol",
+        "gearbox": "MT",
+        "trims": [
+          "HX2",
+          "HX5",
+          "HX8"
+        ]
+      },
+      {
+        "engine": "Kappa 1.0 l Turbo GDi petrol",
+        "gearbox": "DCT",
+        "trims": [
+          "HX5",
+          "HX6",
+          "HX8",
+          "HX10",
+          "HX10 Knight"
+        ]
+      },
+      {
+        "engine": "U2 1.5 l CRDi diesel",
+        "gearbox": "MT",
+        "trims": [
+          "HX2",
+          "HX5",
+          "HX5 Knight",
+          "HX7"
+        ]
+      },
+      {
+        "engine": "U2 1.5 l CRDi diesel",
+        "gearbox": "AT",
+        "trims": [
+          "HX5",
+          "HX8",
+          "HX8 Knight",
+          "HX10"
+        ]
+      }
+    ]
+  },
+  "verna": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/verna/features",
+    "options": [
+      {
+        "engine": "1.5 l MPi petrol",
+        "gearbox": "MT",
+        "trims": [
+          "HX 2",
+          "HX 4",
+          "HX 6",
+          "HX 6+",
+          "HX 8"
+        ]
+      },
+      {
+        "engine": "1.5 l MPi petrol",
+        "gearbox": "iVT",
+        "trims": [
+          "HX 6",
+          "HX 6+",
+          "HX 8",
+          "HX 10"
+        ]
+      },
+      {
+        "engine": "1.5 l Turbo GDi Petrol",
+        "gearbox": "MT",
+        "trims": [
+          "HX 8"
+        ]
+      },
+      {
+        "engine": "1.5 l Turbo GDi Petrol",
+        "gearbox": "DCT",
+        "trims": [
+          "HX 8",
+          "HX 10"
+        ]
+      }
+    ]
+  },
+  "i20": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/i20/features",
+    "options": [
+      {
+        "engine": "1.2 l Kappa Petrol",
+        "gearbox": "MT",
+        "trims": [
+          "Era",
+          "Magna Executive",
+          "Magna",
+          "Sportz",
+          "Sportz(O)",
+          "Sportz(O) Knight",
+          "Asta",
+          "Asta (O)"
+        ]
+      },
+      {
+        "engine": "1.2 l Kappa Petrol",
+        "gearbox": "IVT",
+        "trims": [
+          "Sportz",
+          "Sportz(O)",
+          "Asta (O)",
+          "Asta(O) Knight"
+        ]
+      }
+    ]
+  },
+  "grand-i10-nios": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/features",
+    "options": [
+      {
+        "engine": "1.2 l Kappa petrol manual",
+        "gearbox": "MT",
+        "trims": [
+          "Era",
+          "Magna",
+          "Corporate",
+          "Sportz",
+          "Sportz VIBE",
+          "Sportz(O)",
+          "Asta"
+        ]
+      },
+      {
+        "engine": "1.2 Kappa Petrol AMT",
+        "gearbox": "AMT",
+        "trims": [
+          "Corporate",
+          "Sportz",
+          "Sportz VIBE",
+          "Sportz(O)",
+          "Sportz(O) VIBE",
+          "Asta"
+        ]
+      },
+      {
+        "engine": "1.2 l Bi-fuel Kappa petrol with Hy-CNG Duo MT",
+        "gearbox": "MT",
+        "trims": [
+          "Magna",
+          "Sportz"
+        ]
+      }
+    ]
+  },
+  "aura": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/aura/features",
+    "options": [
+      {
+        "engine": "1.2 l Kappa petrol manual",
+        "gearbox": "MT",
+        "trims": [
+          "E",
+          "S",
+          "SX",
+          "SX(O)"
+        ]
+      },
+      {
+        "engine": "1.2 l Kappa petrol AMT",
+        "gearbox": "AMT",
+        "trims": [
+          "SX+"
+        ]
+      },
+      {
+        "engine": "1.2",
+        "gearbox": "Bi-fuel Kappa petrol with Hy-CNG MT",
+        "trims": [
+          "S",
+          "SX"
+        ]
+      }
+    ]
+  },
+  "alcazar": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/alcazar/features",
+    "options": [
+      {
+        "engine": "1.5l Turbo GDi petrol",
+        "gearbox": "DCT",
+        "trims": [
+          "Signature"
+        ]
+      },
+      {
+        "engine": "1.5l Turbo GDi petrol",
+        "gearbox": "MT",
+        "trims": [
+          "Executive",
+          "Prestige",
+          "Platinum"
+        ]
+      },
+      {
+        "engine": "1.5l Turbo GDi petrol",
+        "gearbox": "DCT",
+        "trims": [
+          "Prestige",
+          "Signature",
+          "Signature Knight"
+        ]
+      },
+      {
+        "engine": "1.5l U2 CRDi diesel",
+        "gearbox": "AT",
+        "trims": [
+          "Lounge Edition"
+        ]
+      },
+      {
+        "engine": "1.5l U2 CRDi diesel",
+        "gearbox": "MT",
+        "trims": [
+          "Executive",
+          "Corporate",
+          "Platinum"
+        ]
+      },
+      {
+        "engine": "1.5l U2 CRDi diesel",
+        "gearbox": "AT",
+        "trims": [
+          "Corporate",
+          "Signature",
+          "Signature Knight"
+        ]
+      },
+      {
+        "engine": "1.5l U2 CRDi diesel",
+        "gearbox": "AT",
+        "trims": [
+          "Signature"
+        ]
+      }
+    ]
+  },
+  "exter": {
+    "source": "https://www.hyundai.com/in/en/find-a-car/exter/features",
+    "options": [
+      {
+        "engine": "1.2 Kappa petrol",
+        "gearbox": "MT",
+        "trims": [
+          "HX 2",
+          "HX 3",
+          "HX 4",
+          "HX 6",
+          "HX 6 Knight",
+          "HX 8"
+        ]
+      },
+      {
+        "engine": "1.2 Kappa petrol",
+        "gearbox": "AMT",
+        "trims": [
+          "HX 3",
+          "HX 4+",
+          "HX 6",
+          "HX 6 Knight",
+          "HX 8",
+          "HX 10",
+          "HX 10 Knight"
+        ]
+      },
+      {
+        "engine": "1.2 l Bi-fuel Kappa petrol with CNG",
+        "gearbox": "MT",
+        "trims": [
+          "HX 2",
+          "HX 3",
+          "HX 4",
+          "HX 6",
+          "HX 6 Knight",
+          "HX 8"
+        ]
+      }
+    ]
+  }
+}

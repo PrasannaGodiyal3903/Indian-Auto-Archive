@@ -1,0 +1,66 @@
+{
+  "mode": "daily",
+  "lastRunAt": "2026-12-29T17:17:45.252Z",
+  "policy": "Proposed updates only — verified records in src/data/market/ are never overwritten automatically.",
+  "summary": {
+    "totalChecked": 4,
+    "reachable": 3,
+    "blocked": 0,
+    "unreachable": 1
+  },
+  "sourceChecks": [
+    {
+      "id": "autocar-rss",
+      "tier": 2,
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news",
+      "scope": "launches",
+      "checkedAt": "2026-12-29T17:17:45.252Z",
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.autocarindia.com/car-news",
+      "bytes": 601856,
+      "error": null
+    },
+    {
+      "id": "carwale-in",
+      "tier": 2,
+      "name": "CarWale",
+      "url": "https://www.carwale.com/new-cars/",
+      "scope": "prices",
+      "checkedAt": "2026-12-29T17:17:45.252Z",
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.carwale.com/new-cars/",
+      "bytes": 421539,
+      "error": null
+    },
+    {
+      "id": "cardekho-in",
+      "tier": 2,
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/upcomingcars",
+      "scope": "launches",
+      "checkedAt": "2026-12-29T17:17:45.252Z",
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cardekho.com/upcomingcars",
+      "bytes": 528154,
+      "error": null
+    },
+    {
+      "id": "v3cars-in",
+      "tier": 2,
+      "name": "V3Cars",
+      "url": "https://www.v3cars.com/car-launches",
+      "scope": "launches",
+      "checkedAt": "2026-12-29T17:17:45.252Z",
+      "status": "error",
+      "httpStatus": 404,
+      "finalUrl": "https://www.v3cars.com/car-launches",
+      "bytes": 28039,
+      "error": null
+    }
+  ],
+  "proposedUpdates": []
+}

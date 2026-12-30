@@ -1,0 +1,739 @@
+[
+  {
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "id": "honda",
+        "title": "New City India launch and pricing",
+        "publisher": "Honda Cars India",
+        "url": "https://www.hondacarindia.com/press-release/new-honda-city-marks-india-debut-of-its-global-sporty-hybrid-suv-all-new-zrv",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "city-brochure",
+        "title": "City India brochure · specifications and equipment",
+        "publisher": "Honda Cars India",
+        "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "vw",
+        "title": "New Virtus India brochure · December 2026",
+        "publisher": "Volkswagen India",
+        "url": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "vw-price",
+        "title": "New Virtus India variant prices",
+        "publisher": "Volkswagen India",
+        "url": "https://www.volkswagen.co.in/en/purchase-and-financing/offers/current-offers.html/__layer/layers/price/virtus/virtus-chrome-price.layer",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "city-check",
+        "title": "City specifications cross-check",
+        "publisher": "Autocar India",
+        "url": "https://www.autocarindia.com/cars/honda/city/specifications",
+        "checked": "2026-12-29",
+        "kind": "Cross-check"
+      },
+      {
+        "id": "vw-check",
+        "title": "Virtus facelift specifications cross-check",
+        "publisher": "Autocar India",
+        "url": "https://www.autocarindia.com/cars/volkswagen/virtus-facelift",
+        "checked": "2026-12-29",
+        "kind": "Cross-check"
+      }
+    ],
+    "facts": [
+      {
+        "id": "city-power",
+        "text": "City 1.5 petrol: 121 PS and 145 Nm; 6-speed manual or CVT. e:HEV: 126 PS combined, 253 Nm, e-CVT.",
+        "sources": [
+          "honda",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-power",
+        "text": "New Virtus 1.0 TSI: 115 PS, 178 Nm, 6-speed manual or 8-speed automatic. 1.5 TSI: 150 PS, 250 Nm, 7-speed DSG.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-size",
+        "text": "City wheelbase 2,600 mm, width 1,748 mm, height 1,489 mm. Petrol boot 506 L.",
+        "sources": [
+          "city-brochure",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-size",
+        "text": "Virtus length 4,561 mm, width 1,752 mm, height 1,507 mm, wheelbase 2,651 mm, boot 521 L.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-price",
+        "text": "City launch Delhi ex-showroom: SV MT ₹11,99,900; V CVT ₹14,29,900; ZX+ e:HEV ₹20,99,900 on 22 May 2026.",
+        "sources": [
+          "honda",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-price",
+        "text": "Volkswagen lists the new Virtus from ₹10,70,900 to ₹18,84,900 ex-showroom. Prices vary by variant and location.",
+        "sources": [
+          "vw-price",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "safety",
+        "text": "City offers Honda Sensing on V and higher grades. New Virtus lists six airbags and ESC, with extended driver assistance on selected Tech grades.",
+        "sources": [
+          "city-brochure",
+          "city-check",
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-variants",
+        "text": "New Virtus Chrome: Comfortline, Highline, Highline Plus, Topline, Topline Tech, GT Plus Chrome and GT Plus Chrome Tech. Sport: GT Line, GT Plus Sport and GT Plus Sport Tech.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-variants",
+        "text": "City grades include SV, V, ZX and ZX+. e:HEV is offered in ZX+. Transmission availability varies by grade.",
+        "sources": [
+          "city-brochure",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      }
+    ],
+    "direction": "Cinematic",
+    "size": "Portrait",
+    "reviewed": false,
+    "id": "city-virtus",
+    "topic": "Honda City vs Volkswagen Virtus",
+    "format": "Comparison",
+    "vehicleIds": [
+      "veh-honda-city",
+      "veh-vw-virtus"
+    ],
+    "caption": "City and the new Virtus compared. City prices shown are Delhi launch references from May 2026; the Virtus entry price is VW’s December listing. Check current dealer pricing.",
+    "hashtags": [
+      "IndianAutoArchive",
+      "HondaCity",
+      "VolkswagenVirtus",
+      "SedanComparison"
+    ],
+    "slides": [
+      {
+        "layout": "cover",
+        "title": "City vs Virtus",
+        "copy": "Two approaches to the midsize sedan.",
+        "images": [
+          {
+            "url": "/images/studio/city-hero.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=1",
+            "label": "Honda City · hero",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/virtus-road.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=1",
+            "label": "Volkswagen Virtus · hero",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": [
+          "city-brochure",
+          "vw"
+        ]
+      },
+      {
+        "layout": "design",
+        "title": "The exterior study",
+        "copy": "City’s blade-eye LED signature meets the Virtus’s longer wheelbase. The profiles are shown in manufacturer imagery.",
+        "images": [
+          {
+            "url": "/images/studio/city-rear.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+            "label": "Honda City · rear",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/virtus-motion.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=10",
+            "label": "Volkswagen Virtus · side",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "vw-size"
+        ],
+        "sourceIds": [
+          "city-brochure",
+          "vw"
+        ]
+      },
+      {
+        "layout": "cabin",
+        "title": "Inside the cabins",
+        "copy": "City’s updated cabin includes a 10.1-inch touchscreen on higher grades. Virtus equipment varies by trim.",
+        "images": [
+          {
+            "url": "/images/studio/city-dash.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=7",
+            "label": "Honda City · dash",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/virtus-cabin.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=4",
+            "label": "Volkswagen Virtus · cabin",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "safety"
+        ],
+        "sourceIds": [
+          "city-brochure",
+          "vw",
+          "city-check"
+        ]
+      },
+      {
+        "layout": "power",
+        "title": "Petrol power, compared",
+        "copy": "Peak engine output in PS. City e:HEV is a separate hybrid system.",
+        "images": [
+          {
+            "url": "/images/studio/city-front.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+            "label": "Honda City · front",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "city-power",
+          "vw-power"
+        ],
+        "sourceIds": [
+          "honda",
+          "vw",
+          "city-check",
+          "vw-check"
+        ],
+        "metrics": [
+          {
+            "name": "City 1.5 petrol",
+            "value": 121,
+            "unit": "PS"
+          },
+          {
+            "name": "Virtus 1.0 TSI",
+            "value": 115,
+            "unit": "PS"
+          },
+          {
+            "name": "Virtus 1.5 TSI",
+            "value": 150,
+            "unit": "PS"
+          }
+        ]
+      },
+      {
+        "layout": "price",
+        "title": "The entry-price gap",
+        "copy": "Ex-showroom reference in ₹ lakh. City: Delhi launch, 22 May 2026. New Virtus: VW listed entry price, checked 29 Dec 2026.",
+        "images": [
+          {
+            "url": "/images/studio/virtus-hero.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=2",
+            "label": "Volkswagen Virtus · motion",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "city-price",
+          "vw-price"
+        ],
+        "sourceIds": [
+          "honda",
+          "vw-price",
+          "city-check",
+          "vw-check"
+        ],
+        "metrics": [
+          {
+            "name": "City SV MT",
+            "value": 11.999,
+            "unit": "₹ lakh",
+            "display": "₹11.999 lakh"
+          },
+          {
+            "name": "Virtus entry",
+            "value": 10.709,
+            "unit": "₹ lakh",
+            "display": "₹10.709 lakh"
+          }
+        ]
+      },
+      {
+        "layout": "features",
+        "title": "Safety & technology",
+        "copy": "Driver assistance varies by grade. Virtus Tech grades add extended assistance.",
+        "images": [
+          {
+            "url": "/images/studio/city-screen.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=8",
+            "label": "Honda City · screen",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/virtus-rear.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=3",
+            "label": "Volkswagen Virtus · rear",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "safety"
+        ],
+        "sourceIds": [
+          "city-brochure",
+          "vw",
+          "city-check",
+          "vw-check"
+        ],
+        "matrix": {
+          "columns": [
+            "Honda City",
+            "Virtus"
+          ],
+          "rows": [
+            {
+              "label": "Airbags",
+              "values": [
+                "6 standard",
+                "6 standard"
+              ]
+            },
+            {
+              "label": "Stability",
+              "values": [
+                "VSA",
+                "ESC"
+              ]
+            },
+            {
+              "label": "Driver assist",
+              "values": [
+                "Honda Sensing, V+",
+                "ADAS on Tech"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "layout": "verdict",
+        "title": "Which fits your drive?",
+        "copy": "Compare the powertrain and equipment that fit your driving needs.",
+        "images": [
+          {
+            "url": "/images/studio/city-motion.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=10",
+            "label": "Honda City · motion",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/virtus-motion.webp",
+            "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf#page=10",
+            "label": "Volkswagen Virtus · side",
+            "credit": "Volkswagen India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "city-power",
+          "vw-power"
+        ],
+        "sourceIds": [
+          "honda",
+          "vw",
+          "city-check",
+          "vw-check"
+        ]
+      },
+      {
+        "layout": "closing",
+        "title": "Want to know more about these cars?",
+        "copy": "Explore detailed vehicle specifications, variants, prices, colours, comparisons, photographs and the latest automotive updates.",
+        "images": [
+          {
+            "url": "/images/studio/city-motion.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=10",
+            "label": "Honda City · motion",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": []
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "id": "honda",
+        "title": "New City India launch and pricing",
+        "publisher": "Honda Cars India",
+        "url": "https://www.hondacarindia.com/press-release/new-honda-city-marks-india-debut-of-its-global-sporty-hybrid-suv-all-new-zrv",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "city-brochure",
+        "title": "City India brochure · specifications and equipment",
+        "publisher": "Honda Cars India",
+        "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "vw",
+        "title": "New Virtus India brochure · December 2026",
+        "publisher": "Volkswagen India",
+        "url": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/the-new-virtus/brochure.pdf",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "vw-price",
+        "title": "New Virtus India variant prices",
+        "publisher": "Volkswagen India",
+        "url": "https://www.volkswagen.co.in/en/purchase-and-financing/offers/current-offers.html/__layer/layers/price/virtus/virtus-chrome-price.layer",
+        "checked": "2026-12-29",
+        "kind": "Manufacturer"
+      },
+      {
+        "id": "city-check",
+        "title": "City specifications cross-check",
+        "publisher": "Autocar India",
+        "url": "https://www.autocarindia.com/cars/honda/city/specifications",
+        "checked": "2026-12-29",
+        "kind": "Cross-check"
+      },
+      {
+        "id": "vw-check",
+        "title": "Virtus facelift specifications cross-check",
+        "publisher": "Autocar India",
+        "url": "https://www.autocarindia.com/cars/volkswagen/virtus-facelift",
+        "checked": "2026-12-29",
+        "kind": "Cross-check"
+      }
+    ],
+    "facts": [
+      {
+        "id": "city-power",
+        "text": "City 1.5 petrol: 121 PS and 145 Nm; 6-speed manual or CVT. e:HEV: 126 PS combined, 253 Nm, e-CVT.",
+        "sources": [
+          "honda",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-power",
+        "text": "New Virtus 1.0 TSI: 115 PS, 178 Nm, 6-speed manual or 8-speed automatic. 1.5 TSI: 150 PS, 250 Nm, 7-speed DSG.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-size",
+        "text": "City wheelbase 2,600 mm, width 1,748 mm, height 1,489 mm. Petrol boot 506 L.",
+        "sources": [
+          "city-brochure",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-size",
+        "text": "Virtus length 4,561 mm, width 1,752 mm, height 1,507 mm, wheelbase 2,651 mm, boot 521 L.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-price",
+        "text": "City launch Delhi ex-showroom: SV MT ₹11,99,900; V CVT ₹14,29,900; ZX+ e:HEV ₹20,99,900 on 22 May 2026.",
+        "sources": [
+          "honda",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-price",
+        "text": "Volkswagen lists the new Virtus from ₹10,70,900 to ₹18,84,900 ex-showroom. Prices vary by variant and location.",
+        "sources": [
+          "vw-price",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "safety",
+        "text": "City offers Honda Sensing on V and higher grades. New Virtus lists six airbags and ESC, with extended driver assistance on selected Tech grades.",
+        "sources": [
+          "city-brochure",
+          "city-check",
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "vw-variants",
+        "text": "New Virtus Chrome: Comfortline, Highline, Highline Plus, Topline, Topline Tech, GT Plus Chrome and GT Plus Chrome Tech. Sport: GT Line, GT Plus Sport and GT Plus Sport Tech.",
+        "sources": [
+          "vw",
+          "vw-check"
+        ],
+        "checked": "2026-12-29"
+      },
+      {
+        "id": "city-variants",
+        "text": "City grades include SV, V, ZX and ZX+. e:HEV is offered in ZX+. Transmission availability varies by grade.",
+        "sources": [
+          "city-brochure",
+          "city-check"
+        ],
+        "checked": "2026-12-29"
+      }
+    ],
+    "direction": "Cinematic",
+    "size": "Portrait",
+    "reviewed": false,
+    "id": "city-study",
+    "topic": "Honda City · Design study",
+    "format": "Carousel",
+    "vehicleIds": [
+      "veh-honda-city"
+    ],
+    "caption": "A closer look at the updated Honda City in India. Specifications and launch prices are sourced from Honda’s May announcement.",
+    "hashtags": [
+      "IndianAutoArchive",
+      "HondaCity",
+      "AutomotiveDesign"
+    ],
+    "slides": [
+      {
+        "layout": "cover",
+        "title": "Honda City",
+        "copy": "The 2026 India update, in focus.",
+        "images": [
+          {
+            "url": "/images/studio/city-hero.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=1",
+            "label": "Honda City · hero",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": [
+          "honda",
+          "city-brochure"
+        ]
+      },
+      {
+        "layout": "design",
+        "title": "A sharper signature",
+        "copy": "Honda highlights blade-eye LED lighting and a revised lower bumper garnish.",
+        "images": [
+          {
+            "url": "/images/studio/city-motion.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=10",
+            "label": "Honda City · motion",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/city-rear.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+            "label": "Honda City · rear",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": [
+          "city-brochure",
+          "city-check"
+        ]
+      },
+      {
+        "layout": "cabin",
+        "title": "A closer cabin view",
+        "copy": "The upper grades add a 10.1-inch touchscreen. Equipment varies by grade.",
+        "images": [
+          {
+            "url": "/images/studio/city-dash.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=7",
+            "label": "Honda City · dash",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          },
+          {
+            "url": "/images/studio/city-seats.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=7",
+            "label": "Honda City · seats",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": [
+          "city-brochure",
+          "city-check"
+        ]
+      },
+      {
+        "layout": "power",
+        "title": "Petrol or e:HEV",
+        "copy": "The 1.5-litre petrol offers 121 PS. The e:HEV delivers 126 PS combined.",
+        "images": [
+          {
+            "url": "/images/studio/city-front.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+            "label": "Honda City · front",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "city-power"
+        ],
+        "sourceIds": [
+          "honda",
+          "city-check"
+        ],
+        "metrics": [
+          {
+            "name": "Petrol",
+            "value": 121,
+            "unit": "PS"
+          },
+          {
+            "name": "e:HEV combined",
+            "value": 126,
+            "unit": "PS"
+          }
+        ]
+      },
+      {
+        "layout": "price",
+        "title": "The City price ladder",
+        "copy": "Delhi ex-showroom launch prices, 22 May 2026. Pearl colours cost extra.",
+        "images": [
+          {
+            "url": "/images/studio/city-rear.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=4",
+            "label": "Honda City · rear",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [
+          "city-price"
+        ],
+        "sourceIds": [
+          "honda"
+        ],
+        "metrics": [
+          {
+            "name": "SV MT",
+            "value": 11.999,
+            "unit": "₹ lakh"
+          },
+          {
+            "name": "V CVT",
+            "value": 14.299,
+            "unit": "₹ lakh"
+          },
+          {
+            "name": "ZX+ e:HEV",
+            "value": 20.999,
+            "unit": "₹ lakh"
+          }
+        ]
+      },
+      {
+        "layout": "closing",
+        "title": "Want to know more about these cars?",
+        "copy": "Explore detailed vehicle specifications, variants, prices, colours, comparisons, photographs and the latest automotive updates.",
+        "images": [
+          {
+            "url": "/images/studio/city-motion.webp",
+            "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=10",
+            "label": "Honda City · motion",
+            "credit": "Honda Cars India",
+            "media": "Manufacturer promotional imagery; may include CGI"
+          }
+        ],
+        "factIds": [],
+        "sourceIds": []
+      }
+    ]
+  }
+]
